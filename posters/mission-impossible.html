@@ -13177,7 +13177,656 @@ class Component extends DCLogic {
         "Release order isn't story order: Clayface and the 2016 half of Lanterns both happen before Creature Commandos.",
         "Every series hands something to the next film: Lex in prison, Flag Sr. at A.R.G.U.S., Kara and Krypto, Guy Gardner's Earth."
       ]
-    }
+    },
+    bond: {
+      "id": "bond",
+      "title": "James Bond",
+      "accent": "#9FB3C8",
+      "tagline": "25 films, six actors with a seventh just cast, two continuities, and one agent who never aged until he died.",
+      "blurb": "Two continuities, one floating timeline: how Connery to Brosnan connects, why Casino Royale starts over, and what Pattinson's casting means.",
+      "meta": "25 films · 5 branches · 2 continuities",
+      "framing": "Bond is two timelines, not one. From Dr. No (1962) to Die Another Day (2002), five actors play one man who never ages and keeps the same history: Spectre, Blofeld and his wife Tracy, killed in 1969 and remembered as late as 1989. Casino Royale (2006) throws that away and starts again at Bond's first mission, and Daniel Craig's five films tell one story that ends with his death. The first three branches are the eras of the original continuity, the fourth is the Craig reboot, and the fifth is the newly announced Bond 26.",
+      "forkLabel": "Casino Royale resets the clock",
+      "films": [
+        "Dr. No (1962)",
+        "From Russia with Love (1963)",
+        "Goldfinger (1964)",
+        "Thunderball (1965)",
+        "You Only Live Twice (1967)",
+        "On Her Majesty's Secret Service (1969)",
+        "Diamonds Are Forever (1971)",
+        "Live and Let Die (1973)",
+        "The Man with the Golden Gun (1974)",
+        "The Spy Who Loved Me (1977)",
+        "Moonraker (1979)",
+        "For Your Eyes Only (1981)",
+        "Octopussy (1983)",
+        "A View to a Kill (1985)",
+        "The Living Daylights (1987)",
+        "Licence to Kill (1989)",
+        "GoldenEye (1995)",
+        "Tomorrow Never Dies (1997)",
+        "The World Is Not Enough (1999)",
+        "Die Another Day (2002)",
+        "Casino Royale (2006)",
+        "Quantum of Solace (2008)",
+        "Skyfall (2012)",
+        "Spectre (2015)",
+        "No Time to Die (2021)"
+      ],
+      "branches": [
+        {
+          "id": "b1",
+          "title": "Continuity One: The Spectre Years",
+          "color": "#ffb02e",
+          "films": [
+            "Dr. No",
+            "From Russia with Love",
+            "Goldfinger",
+            "Thunderball",
+            "You Only Live Twice",
+            "On Her Majesty's Secret Service",
+            "Diamonds Are Forever"
+          ],
+          "summary": "Sean Connery and George Lazenby: Bond meets Spectre, finally sees Blofeld's face, marries Tracy and loses her.",
+          "nodes": [
+            {
+              "era": "1962",
+              "type": "turning-point",
+              "text": "In Jamaica, Bond investigates the murder of agent Strangways with help from Felix Leiter, then sails with Quarrel to Dr. No's island, Crab Key, where they meet Honey Ryder. No, a Spectre member, is toppling American rockets with a radio beam.",
+              "tags": [
+                {
+                  "label": "Spectre",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "1962",
+              "type": "death",
+              "text": "Quarrel is burned alive by No's flamethrower 'dragon'. Bond overloads the reactor and Dr. No, unable to grip with his metal hands, slides into the cooling pool."
+            },
+            {
+              "era": "1963",
+              "type": "event",
+              "text": "Spectre's revenge for Dr. No: Kronsteen and Rosa Klebb use Tatiana Romanova to lure Bond to Istanbul with the Lektor decoding machine as bait.",
+              "tags": [
+                {
+                  "label": "Lektor",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1963",
+              "type": "death",
+              "text": "On the Orient Express, Red Grant kills Kerim Bey, then dies to Bond's trick briefcase and his own garrotte. In Venice, Tatiana shoots Klebb."
+            },
+            {
+              "era": "1963",
+              "type": "event",
+              "text": "Spectre's leader appears for the first time, but only as a pair of hands stroking a white cat. Desmond Llewelyn's Q also starts here.",
+              "tags": [
+                {
+                  "label": "Blofeld",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1964",
+              "type": "turning-point",
+              "text": "Goldfinger plans Operation Grand Slam: a dirty bomb inside Fort Knox to make America's gold worthless and his own priceless. Bond kills Oddjob and the bomb is switched off with its counter on 007.",
+              "tags": [
+                {
+                  "label": "Aston Martin DB5",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1965",
+              "type": "event",
+              "text": "Spectre steals two atomic bombs and demands £100 million in diamonds. Domino learns Emilio Largo killed her brother and kills Largo with a spear gun.",
+              "tags": [
+                {
+                  "label": "Thunderball",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "1967",
+              "type": "turning-point",
+              "text": "Bond fakes his own death in Hong Kong, then finds Spectre's hollow-volcano rocket base in Japan and sees Ernst Stavro Blofeld's face for the first time. Blofeld escapes.",
+              "tags": [
+                {
+                  "label": "Blofeld",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1969",
+              "type": "paradox",
+              "text": "With a new face (Lazenby), Bond meets Blofeld at Piz Gloria posing as a genealogist, and Blofeld fails to recognise the man he met in Japan. Fans still argue about it.",
+              "tags": [
+                {
+                  "label": "Continuity crack",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "1969",
+              "type": "death",
+              "text": "Bond marries Tracy, daughter of Marc-Ange Draco. As they drive away, Blofeld's car pulls alongside, Irma Bunt opens fire, and Tracy is killed. \"We have all the time in the world.\"",
+              "tags": [
+                {
+                  "label": "Tracy",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1971",
+              "type": "event",
+              "text": "Connery returns, hunting Blofeld across the world. The diamond-smuggling trail through Las Vegas leads back to Blofeld, who has taken over Willard Whyte's empire to build a laser satellite."
+            },
+            {
+              "era": "1971",
+              "type": "resolution",
+              "text": "Bond wrecks Blofeld's oil-rig base off Mexico. Blofeld's fate is left unclear. It is his last named appearance in Continuity One."
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "title": "Continuity One: The Moore Years",
+          "color": "#28d7e0",
+          "films": [
+            "Live and Let Die",
+            "The Man with the Golden Gun",
+            "The Spy Who Loved Me",
+            "Moonraker",
+            "For Your Eyes Only",
+            "Octopussy",
+            "A View to a Kill"
+          ],
+          "summary": "Roger Moore's seven films: lighter, standalone adventures, but the same man, who still remembers Tracy.",
+          "nodes": [
+            {
+              "era": "1973",
+              "type": "event",
+              "text": "Roger Moore's first: Dr. Kananga, posing as the gangster Mr. Big, plans to flood America with free heroin. Bond escapes across crocodiles' backs and kills him with a gas pellet."
+            },
+            {
+              "era": "1974",
+              "type": "event",
+              "text": "A golden bullet engraved 007 brings Bond up against Scaramanga, the million-dollar assassin, and the stolen Solex Agitator. Bond wins their duel in the funhouse.",
+              "tags": [
+                {
+                  "label": "Solex Agitator",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1977",
+              "type": "turning-point",
+              "text": "Bond teams up with Soviet agent Anya Amasova against Stromberg and his steel-toothed henchman Jaws, who are stealing nuclear submarines to start a world war. Anya's file says Bond was married once: the first mention of Tracy since her death.",
+              "tags": [
+                {
+                  "label": "Tracy",
+                  "kind": "character"
+                },
+                {
+                  "label": "Jaws",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1977",
+              "type": "event",
+              "text": "Anya learns Bond killed her lover on the ski slope and vows to kill him after the mission. She doesn't."
+            },
+            {
+              "era": "1979",
+              "type": "event",
+              "text": "Hugo Drax plans to wipe out humanity with nerve gas fired from a hidden space station. Jaws switches sides and Bond shoots down the gas globes.",
+              "tags": [
+                {
+                  "label": "Moonraker shuttle",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1981",
+              "type": "turning-point",
+              "text": "Bond visits Tracy's grave: 'Teresa Bond, 1943 to 1969, We have all the time in the world.' The timeline remembers.",
+              "tags": [
+                {
+                  "label": "Tracy",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1981",
+              "type": "death",
+              "text": "A bald, unnamed man in a wheelchair with a white cat hijacks Bond's helicopter. Bond drops him down a chimney: Continuity One's Blofeld story ends without the name being spoken.",
+              "tags": [
+                {
+                  "label": "Blofeld",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1981",
+              "type": "event",
+              "text": "Bond and Melina Havelock recover the ATAC from a sunken spy ship. When the Soviets come to collect it, Bond throws it off a cliff.",
+              "tags": [
+                {
+                  "label": "ATAC",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1983",
+              "type": "event",
+              "text": "A rogue Soviet general, Orlov, hides a nuclear bomb in Octopussy's circus at a US air base in West Germany. Bond, disguised as a clown, defuses it."
+            },
+            {
+              "era": "1983",
+              "type": "paradox",
+              "text": "The same year, Connery plays Bond again in Never Say Never Again, a Thunderball remake made outside the official series. It sits outside both continuities.",
+              "tags": [
+                {
+                  "label": "Non-Eon",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "1985",
+              "type": "resolution",
+              "text": "Moore's last: Max Zorin plans to flood Silicon Valley through the San Andreas Fault. May Day turns on him and Zorin falls from the Golden Gate Bridge."
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "title": "Continuity One: Dalton and Brosnan",
+          "color": "#b07cff",
+          "films": [
+            "The Living Daylights",
+            "Licence to Kill",
+            "GoldenEye",
+            "Tomorrow Never Dies",
+            "The World Is Not Enough",
+            "Die Another Day"
+          ],
+          "summary": "Darker missions, a post-Cold War MI6 and a new M, ending with the 20th film and a 40th-anniversary goodbye.",
+          "nodes": [
+            {
+              "era": "1987",
+              "type": "event",
+              "text": "Timothy Dalton's first: Bond spares the cellist sniper Kara, fakes General Pushkin's death with Pushkin's help, then exposes Koskov's fake defection and his arms deal with Brad Whitaker in Afghanistan."
+            },
+            {
+              "era": "1989",
+              "type": "death",
+              "text": "On Felix Leiter's wedding night, drug lord Franz Sanchez has his bride Della murdered and Felix fed to a shark. Felix tells Della that Bond was married once.",
+              "tags": [
+                {
+                  "label": "Felix Leiter",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1989",
+              "type": "turning-point",
+              "text": "M revokes Bond's licence to kill and he goes rogue. He sets Sanchez alight with the lighter Felix gave him as a wedding gift."
+            },
+            {
+              "era": "Nine years before GoldenEye",
+              "type": "death",
+              "text": "Bond and Alec Trevelyan, 006, raid a Soviet chemical weapons plant. Trevelyan is apparently executed; Bond escapes.",
+              "tags": [
+                {
+                  "label": "006",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1995",
+              "type": "turning-point",
+              "text": "Pierce Brosnan's first, and the first M played by Judi Dench. Trevelyan is alive and runs Janus, which steals the GoldenEye satellite weapon to rob the Bank of England.",
+              "tags": [
+                {
+                  "label": "GoldenEye",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1995",
+              "type": "resolution",
+              "text": "Bond and Natalya Simonova track Trevelyan to a hidden dish in Cuba. Trevelyan falls from the antenna."
+            },
+            {
+              "era": "1997",
+              "type": "event",
+              "text": "Media baron Elliot Carver sinks a British warship with a stealth ship to start a war with China for exclusive broadcast rights. Bond and Wai Lin stop him."
+            },
+            {
+              "era": "1999",
+              "type": "event",
+              "text": "Sir Robert King is killed inside MI6. His daughter Elektra turns out to be working with Renard, and she kidnaps M. Bond shoots Elektra and kills Renard aboard a submarine."
+            },
+            {
+              "era": "1999",
+              "type": "event",
+              "text": "Desmond Llewelyn's 17th and last film as Q: he introduces his replacement and tells Bond to always have an escape plan.",
+              "tags": [
+                {
+                  "label": "Q",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "2002",
+              "type": "turning-point",
+              "text": "Captured in North Korea, Bond is held and tortured for 14 months. Colonel Moon returns with a new face as Gustav Graves, with the Icarus sun-beam satellite.",
+              "tags": [
+                {
+                  "label": "Icarus",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "2002",
+              "type": "resolution",
+              "text": "Graves is pulled into his plane's engine. Q's workshop is full of gadgets from 40 years of films. Continuity One ends here: 20 films and a Bond who never aged."
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "title": "Continuity Two: Craig's Bond",
+          "color": "#ff2a1f",
+          "films": [
+            "Casino Royale",
+            "Quantum of Solace",
+            "Skyfall",
+            "Spectre",
+            "No Time to Die"
+          ],
+          "summary": "A reboot to Bond's first mission, told as one serialised five-film story that ends with his death.",
+          "nodes": [
+            {
+              "era": "Bond's first mission",
+              "type": "turning-point",
+              "text": "The clock resets. In black and white, Bond makes the two kills that earn his 00 status. Judi Dench's M is the only face carried over from the old continuity.",
+              "tags": [
+                {
+                  "label": "Reboot",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Casino Royale",
+              "type": "event",
+              "text": "Bond stops a bombing at Miami Airport, ruining terrorist banker Le Chiffre, then beats him at poker in Montenegro with CIA money from Felix Leiter. Mr. White kills Le Chiffre."
+            },
+            {
+              "era": "Casino Royale",
+              "type": "death",
+              "text": "Bond resigns for Vesper Lynd, but she was being blackmailed into betraying him. She drowns in Venice, leaving him Mr. White's number. \"The name's Bond. James Bond.\"",
+              "tags": [
+                {
+                  "label": "Vesper",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Straight after Casino Royale",
+              "type": "event",
+              "text": "The first direct sequel: Mr. White escapes interrogation and M's own bodyguard turns traitor, revealing an organisation called Quantum.",
+              "tags": [
+                {
+                  "label": "Quantum",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Quantum of Solace",
+              "type": "resolution",
+              "text": "Bond leaves Dominic Greene in the desert with motor oil, hands Vesper's lover to MI6 and drops her necklace in the snow."
+            },
+            {
+              "era": "Skyfall",
+              "type": "event",
+              "text": "Eve's shot knocks Bond off a train and he is presumed dead. Raul Silva, a former agent M gave up to the Chinese, is behind the theft of the list of undercover NATO agents and the bombing of MI6."
+            },
+            {
+              "era": "Skyfall",
+              "type": "event",
+              "text": "Bond returns, out of shape, and meets a young new Q at the National Gallery.",
+              "tags": [
+                {
+                  "label": "Q",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Skyfall",
+              "type": "turning-point",
+              "text": "At his childhood home, Skyfall, we see his parents' grave: Andrew Bond and Monique Delacroix. In this continuity James Bond is a real man's name, not a code name.",
+              "tags": [
+                {
+                  "label": "Code-name theory",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Skyfall",
+              "type": "death",
+              "text": "Bond kills Silva, but M dies in his arms. Mallory becomes M, and Eve reveals her surname: Moneypenny.",
+              "tags": [
+                {
+                  "label": "M",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Spectre",
+              "type": "turning-point",
+              "text": "With the rights back, Spectre returns: Franz Oberhauser, Bond's foster brother, killed his father, faked his death and became Blofeld. Every Craig villain worked for him.",
+              "tags": [
+                {
+                  "label": "Spectre",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Spectre",
+              "type": "death",
+              "text": "Bond finds Mr. White dying. White asks him to protect his daughter Madeleine Swann, then kills himself."
+            },
+            {
+              "era": "Spectre",
+              "type": "event",
+              "text": "Madeleine leads Bond to Blofeld's desert base. Bond downs Blofeld's helicopter over the Thames, spares him, and leaves with Madeleine."
+            },
+            {
+              "era": "No Time to Die",
+              "type": "event",
+              "text": "In Italy, Bond tells Madeleine \"we have all the time in the world\". A Spectre ambush at Vesper's grave makes him believe she betrayed him, and he leaves her.",
+              "tags": [
+                {
+                  "label": "Tracy echo",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Five years later",
+              "type": "event",
+              "text": "Retired in Jamaica, Bond finds 007 reassigned to Nomi. Safin has hijacked Heracles, DNA-targeted nanobots that wipe out Spectre in Cuba.",
+              "tags": [
+                {
+                  "label": "Heracles",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "No Time to Die",
+              "type": "death",
+              "text": "Felix is killed by a CIA traitor and Blofeld dies in prison. Bond learns Madeleine's daughter Mathilde is his."
+            },
+            {
+              "era": "No Time to Die",
+              "type": "death",
+              "text": "Infected with nanobots coded to Madeleine and Mathilde, Bond can never touch them again. He opens the silo doors and stays as the missiles hit. Bond dies.",
+              "tags": [
+                {
+                  "label": "Bond's death",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "title": "Continuity Three: Bond 26",
+          "color": "#39d98a",
+          "films": [],
+          "summary": "Announced, not yet made: a new Bond under Amazon MGM, with no title or release date yet.",
+          "nodes": [
+            {
+              "era": "End of No Time to Die",
+              "type": "event",
+              "text": "Even after Bond's death, the end credits promise: \"James Bond will return.\""
+            },
+            {
+              "era": "2025",
+              "type": "turning-point",
+              "text": "Amazon MGM takes creative control of the series from Barbara Broccoli and Michael G. Wilson, and hires Denis Villeneuve to direct the 26th film.",
+              "tags": [
+                {
+                  "label": "Amazon MGM",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "16 Nov 2026",
+              "type": "resolution",
+              "text": "Robert Pattinson is announced as the seventh James Bond. With Craig's Bond dead on screen, whatever comes next is a new continuity.",
+              "tags": [
+                {
+                  "label": "Pattinson",
+                  "kind": "character"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "James Bond",
+          "role": "Agent 007. Six actors so far, Robert Pattinson the seventh; ageless across Continuity One, a rookie again in Continuity Two.",
+          "color": "#9FB3C8"
+        },
+        {
+          "name": "Ernst Stavro Blofeld",
+          "role": "Head of Spectre. Only his hands at first, then fully seen, then an unnamed man dropped down a chimney; reborn as Bond's foster brother in Spectre.",
+          "color": "#ff2a1f"
+        },
+        {
+          "name": "Tracy Bond",
+          "role": "Bond's wife, killed on their wedding day in 1969 and remembered in three later films.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Vesper Lynd",
+          "role": "The Continuity Two love whose betrayal and death shape Craig's Bond to the end.",
+          "color": "#ff2a1f"
+        },
+        {
+          "name": "M",
+          "role": "Bond's boss. Bernard Lee, Robert Brown, Judi Dench (in both continuities), then Ralph Fiennes.",
+          "color": "#28d7e0"
+        },
+        {
+          "name": "Q",
+          "role": "The gadget master. Desmond Llewelyn played him in 17 films; Ben Whishaw in the Craig era.",
+          "color": "#39d98a"
+        },
+        {
+          "name": "Felix Leiter",
+          "role": "Bond's CIA friend in both continuities. Maimed in Licence to Kill, killed in No Time to Die.",
+          "color": "#b07cff"
+        },
+        {
+          "name": "Madeleine Swann",
+          "role": "Mr. White's daughter, mother of Bond's only child, Mathilde.",
+          "color": "#39d98a"
+        }
+      ],
+      "items": [
+        {
+          "name": "Spectre",
+          "desc": "The organisation behind Dr. No, From Russia with Love, Thunderball, You Only Live Twice, OHMSS and Diamonds Are Forever, and behind every Craig-era villain."
+        },
+        {
+          "name": "Quantum",
+          "desc": "Mr. White's network in Casino Royale and Quantum of Solace, later revealed as part of Spectre."
+        },
+        {
+          "name": "Aston Martin DB5",
+          "desc": "Goldfinger's gadget car, which keeps coming back across both continuities, up to No Time to Die."
+        },
+        {
+          "name": "The Lektor",
+          "desc": "The Soviet decoding machine used as bait in From Russia with Love."
+        },
+        {
+          "name": "GoldenEye",
+          "desc": "Soviet satellite weapon that fires an EMP at a city."
+        },
+        {
+          "name": "Heracles",
+          "desc": "DNA-targeted nanobots that kill Spectre, Blofeld, and finally keep Bond from his family."
+        }
+      ],
+      "themes": [
+        "The floating timeline: Continuity One spans 40 years of real time, yet Bond never ages and keeps the same history, from Tracy's death in 1969 to Licence to Kill in 1989.",
+        "The code-name theory: fans long suggested 'James Bond' is a name passed between agents. Skyfall's gravestone shows it is a real man's name, at least in Continuity Two.",
+        "The rights war: Kevin McClory's claim to Spectre and Blofeld is why the bald man in For Your Eyes Only is never named, why Never Say Never Again exists, and why Spectre only returns in 2015.",
+        "All the time in the world: Bond says it over Tracy's body in 1969 and to Madeleine in No Time to Die, half a century apart and in different continuities.",
+        "Outside the official series: the 1967 Casino Royale spoof and 1983's Never Say Never Again were not made by Eon and belong to neither continuity."
+      ]
+    },
   };
 
   comingSoon = [
@@ -13188,7 +13837,6 @@ class Component extends DCLogic {
     { id:'monsterverse', title:'MonsterVerse', accent:'#2E8FA0', tagline:'Godzilla and Kong collide in one shared monster timeline.', meta:'Shared universe · Titans' },
     { id:'halloween', title:'Halloween', accent:'#E07B1F', tagline:'Multiple competing continuities reboot the same slasher night.', meta:'13 films · several timelines' },
     { id:'mib', title:'Men in Black', accent:'#5A6B8C', tagline:'Alien cover-ups and a time-jump that rewrites the past.', meta:'4 films · time-jump branch' },
-    { id:'bond', title:'James Bond', accent:'#9FB3C8', tagline:'A floating timeline where 007 never ages, until Casino Royale resets him.', meta:'25 Eon films · 2 continuities' },
     { id:'middleearth', title:'Middle-earth', accent:'#E8C15A', tagline:'Three ages, from the forging of the Rings to the War of the Ring.', meta:'7 films · 1 series · 3 ages' },
     { id:'pirates', title:'Pirates of the Caribbean', accent:'#2BB3A3', tagline:'Cursed crews, a ten-year bargain and a flashback that rewrites Jack.', meta:'5 films · curses & time-skips' },
     { id:'minions', title:'Despicable Me & Minions', accent:'#F2D23C', tagline:'Prequels that run from the dawn of life to Gru going good.', meta:'7 films · prequel era' },
@@ -13526,7 +14174,7 @@ class Component extends DCLogic {
   };
 
   // ---------- watch order ----------
-  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc'];
+  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond'];
   WO_NOUN = { dune: 'read and watch' };
   WO_NOUN_TITLE = { dune: 'Read and Watch' };
   // Public URL slugs: the searched phrase (Ahrefs US, keywords/ CSV), lowercase + hyphens.
@@ -13555,6 +14203,7 @@ class Component extends DCLogic {
     twilight:     { wo: 'twilight-movies-in-order',           map: 'twilight-timeline' },
     conjuring:    { wo: 'conjuring-movies-in-order',          map: 'conjuring-timeline' },
     fast:         { wo: 'fast-and-furious-movies-in-order',   map: 'fast-and-furious-timeline' },
+    bond:         { wo: 'james-bond-movies-in-order',         map: 'james-bond-timeline' },
   };
   woPath = (id) => { const s = this.SLUGS[id]; return s && s.wo ? '/' + s.wo : '/'; };
   mapPath = (id) => { const s = this.SLUGS[id]; return s && s.map ? '/' + s.map : '/timeline'; };
@@ -13586,7 +14235,7 @@ class Component extends DCLogic {
     if (this.state.woData || this.state.woLoading) return;
     this.setState({ woLoading: true });
     try {
-      const res = await fetch('/assets/watch-orders.json?v=117e8c8a14');
+      const res = await fetch('/assets/watch-orders.json?v=911566f046');
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const json = await res.json();
       this.setState({ woData: json, woLoading: false });
@@ -14355,7 +15004,7 @@ class Component extends DCLogic {
     tron: 'grid', matrix: 'grid', terminator: 'grid', transformers: 'grid', bttf: 'grid', tenet: 'grid', xmen: 'grid',
     starwars: 'stars', startrek: 'stars', alien: 'stars', dune: 'stars', marvel: 'stars', dc: 'stars',
     conjuring: 'mist', twilight: 'mist', predator: 'mist', apes: 'mist',
-    fast: 'speed', johnwick: 'speed', bourne: 'speed', rambo: 'speed',
+    fast: 'speed', johnwick: 'speed', bourne: 'speed', rambo: 'speed', bond: 'speed',
   };
   initMotion = () => {
     if (this._moObs || typeof MutationObserver === 'undefined' || typeof IntersectionObserver === 'undefined') return;

@@ -6309,5 +6309,676 @@
     "ch": "HBO Max"
    }
   }
+ },
+ "bond": {
+  "id": "bond",
+  "intro": "25 official films and two continuities. Release order is story order; the only real choice is whether to start with Sean Connery in 1962 or Daniel Craig in 2006.",
+  "orders": {
+   "first": {
+    "note": "Two good ways in. Daniel Craig's five films are one continuous story with a beginning and an end, so they are the easiest place to start. Then go back to the classics: the essentials below give you Spectre, Blofeld and Tracy, which later films keep referring to. The rest are standalone adventures you can dip into in any order.",
+    "groups": [
+     {
+      "label": "Start here: Craig's five",
+      "items": [
+       {
+        "id": "casinoroyale",
+        "title": "Casino Royale",
+        "year": 2006,
+        "branch": "Continuity Two: Craig's Bond",
+        "why": "Bond's first mission, from scratch. <b>Start here, no homework needed.</b>"
+       },
+       {
+        "id": "quantum",
+        "title": "Quantum of Solace",
+        "year": 2008,
+        "branch": "Continuity Two: Craig's Bond",
+        "why": "Picks up straight after Casino Royale's last scene."
+       },
+       {
+        "id": "skyfall",
+        "title": "Skyfall",
+        "year": 2012,
+        "branch": "Continuity Two: Craig's Bond",
+        "why": "A standalone-feeling story about M, and the one that reveals Bond's childhood."
+       },
+       {
+        "id": "spectre",
+        "title": "Spectre",
+        "year": 2015,
+        "branch": "Continuity Two: Craig's Bond",
+        "why": "Ties every Craig villain together and brings back Blofeld."
+       },
+       {
+        "id": "nttd",
+        "title": "No Time to Die",
+        "year": 2021,
+        "branch": "Continuity Two: Craig's Bond",
+        "why": "The ending. Watch Casino Royale first or it loses most of its weight."
+       }
+      ]
+     },
+     {
+      "label": "Then: the classic essentials",
+      "items": [
+       {
+        "id": "drno",
+        "title": "Dr. No",
+        "year": 1962,
+        "branch": "Continuity One: The Spectre Years",
+        "why": "Where it all began: the first Bond, the first Spectre plot."
+       },
+       {
+        "id": "russia",
+        "title": "From Russia with Love",
+        "year": 1963,
+        "branch": "Continuity One: The Spectre Years",
+        "why": "Spectre's revenge for Dr. No, and the first glimpse of its leader."
+       },
+       {
+        "id": "goldfinger",
+        "title": "Goldfinger",
+        "year": 1964,
+        "branch": "Continuity One: The Spectre Years",
+        "why": "The template every later film follows: gadgets, the Aston Martin, a grand plan."
+       },
+       {
+        "id": "ohmss",
+        "title": "On Her Majesty's Secret Service",
+        "year": 1969,
+        "branch": "Continuity One: The Spectre Years",
+        "why": "Lazenby's one film, and Bond's marriage. Its ending echoes through three later films and No Time to Die."
+       },
+       {
+        "id": "spywholovedme",
+        "title": "The Spy Who Loved Me",
+        "year": 1977,
+        "branch": "Continuity One: The Moore Years",
+        "why": "Peak Roger Moore, and the first film to mention Tracy again."
+       },
+       {
+        "id": "eyesonly",
+        "title": "For Your Eyes Only",
+        "year": 1981,
+        "branch": "Continuity One: The Moore Years",
+        "why": "Opens at Tracy's grave and closes the original Blofeld story."
+       },
+       {
+        "id": "livingdaylights",
+        "title": "The Living Daylights",
+        "year": 1987,
+        "branch": "Continuity One: Dalton and Brosnan",
+        "why": "Dalton's harder-edged debut."
+       },
+       {
+        "id": "licencetokill",
+        "title": "Licence to Kill",
+        "year": 1989,
+        "branch": "Continuity One: Dalton and Brosnan",
+        "why": "Bond goes rogue to avenge Felix Leiter."
+       },
+       {
+        "id": "goldeneye",
+        "title": "GoldenEye",
+        "year": 1995,
+        "branch": "Continuity One: Dalton and Brosnan",
+        "why": "Brosnan's debut and Judi Dench's first turn as M."
+       }
+      ]
+     },
+     {
+      "label": "Optional: the rest, in any order",
+      "items": [
+       {
+        "id": "thunderball",
+        "title": "Thunderball",
+        "year": 1965,
+        "branch": "Continuity One: The Spectre Years",
+        "why": "Spectre steals two atomic bombs. The rights fight over it shaped the whole series."
+       },
+       {
+        "id": "twice",
+        "title": "You Only Live Twice",
+        "year": 1967,
+        "branch": "Continuity One: The Spectre Years",
+        "why": "Blofeld's face, finally, and the volcano lair."
+       },
+       {
+        "id": "diamonds",
+        "title": "Diamonds Are Forever",
+        "year": 1971,
+        "branch": "Continuity One: The Spectre Years",
+        "why": "Connery's return and Bond's revenge for Tracy."
+       },
+       {
+        "id": "liveletdie",
+        "title": "Live and Let Die",
+        "year": 1973,
+        "branch": "Continuity One: The Moore Years",
+        "why": "Roger Moore's first."
+       },
+       {
+        "id": "goldengun",
+        "title": "The Man with the Golden Gun",
+        "year": 1974,
+        "branch": "Continuity One: The Moore Years",
+        "why": "Christopher Lee as the million-dollar assassin."
+       },
+       {
+        "id": "moonraker",
+        "title": "Moonraker",
+        "year": 1979,
+        "branch": "Continuity One: The Moore Years",
+        "why": "Bond in space."
+       },
+       {
+        "id": "octopussy",
+        "title": "Octopussy",
+        "year": 1983,
+        "branch": "Continuity One: The Moore Years",
+        "why": "A circus, a stolen Faberge egg and a nuclear bomb."
+       },
+       {
+        "id": "viewtoakill",
+        "title": "A View to a Kill",
+        "year": 1985,
+        "branch": "Continuity One: The Moore Years",
+        "why": "Moore's last, with Christopher Walken."
+       },
+       {
+        "id": "tomorrow",
+        "title": "Tomorrow Never Dies",
+        "year": 1997,
+        "branch": "Continuity One: Dalton and Brosnan",
+        "why": "A media baron who starts a war for ratings."
+       },
+       {
+        "id": "worldnotenough",
+        "title": "The World Is Not Enough",
+        "year": 1999,
+        "branch": "Continuity One: Dalton and Brosnan",
+        "why": "M kidnapped, and Desmond Llewelyn's goodbye as Q."
+       },
+       {
+        "id": "dieanotherday",
+        "title": "Die Another Day",
+        "year": 2002,
+        "branch": "Continuity One: Dalton and Brosnan",
+        "why": "The 20th film and 40th-anniversary farewell to Continuity One."
+       }
+      ]
+     }
+    ]
+   },
+   "release": {
+    "note": "All 25 official Eon films in the order they came out. Release order is also story order: Continuity One runs from Dr. No to Die Another Day, and Continuity Two starts over with Casino Royale.",
+    "items": [
+     {
+      "id": "drno",
+      "title": "Dr. No",
+      "year": 1962,
+      "branch": "Continuity One: The Spectre Years"
+     },
+     {
+      "id": "russia",
+      "title": "From Russia with Love",
+      "year": 1963,
+      "branch": "Continuity One: The Spectre Years"
+     },
+     {
+      "id": "goldfinger",
+      "title": "Goldfinger",
+      "year": 1964,
+      "branch": "Continuity One: The Spectre Years"
+     },
+     {
+      "id": "thunderball",
+      "title": "Thunderball",
+      "year": 1965,
+      "branch": "Continuity One: The Spectre Years"
+     },
+     {
+      "id": "twice",
+      "title": "You Only Live Twice",
+      "year": 1967,
+      "branch": "Continuity One: The Spectre Years"
+     },
+     {
+      "id": "ohmss",
+      "title": "On Her Majesty's Secret Service",
+      "year": 1969,
+      "branch": "Continuity One: The Spectre Years",
+      "why": "George Lazenby's only film."
+     },
+     {
+      "id": "diamonds",
+      "title": "Diamonds Are Forever",
+      "year": 1971,
+      "branch": "Continuity One: The Spectre Years"
+     },
+     {
+      "id": "liveletdie",
+      "title": "Live and Let Die",
+      "year": 1973,
+      "branch": "Continuity One: The Moore Years",
+      "why": "Roger Moore takes over."
+     },
+     {
+      "id": "goldengun",
+      "title": "The Man with the Golden Gun",
+      "year": 1974,
+      "branch": "Continuity One: The Moore Years"
+     },
+     {
+      "id": "spywholovedme",
+      "title": "The Spy Who Loved Me",
+      "year": 1977,
+      "branch": "Continuity One: The Moore Years"
+     },
+     {
+      "id": "moonraker",
+      "title": "Moonraker",
+      "year": 1979,
+      "branch": "Continuity One: The Moore Years"
+     },
+     {
+      "id": "eyesonly",
+      "title": "For Your Eyes Only",
+      "year": 1981,
+      "branch": "Continuity One: The Moore Years"
+     },
+     {
+      "id": "octopussy",
+      "title": "Octopussy",
+      "year": 1983,
+      "branch": "Continuity One: The Moore Years"
+     },
+     {
+      "id": "viewtoakill",
+      "title": "A View to a Kill",
+      "year": 1985,
+      "branch": "Continuity One: The Moore Years"
+     },
+     {
+      "id": "livingdaylights",
+      "title": "The Living Daylights",
+      "year": 1987,
+      "branch": "Continuity One: Dalton and Brosnan",
+      "why": "Timothy Dalton takes over."
+     },
+     {
+      "id": "licencetokill",
+      "title": "Licence to Kill",
+      "year": 1989,
+      "branch": "Continuity One: Dalton and Brosnan"
+     },
+     {
+      "id": "goldeneye",
+      "title": "GoldenEye",
+      "year": 1995,
+      "branch": "Continuity One: Dalton and Brosnan",
+      "why": "Pierce Brosnan takes over, after a six-year gap."
+     },
+     {
+      "id": "tomorrow",
+      "title": "Tomorrow Never Dies",
+      "year": 1997,
+      "branch": "Continuity One: Dalton and Brosnan"
+     },
+     {
+      "id": "worldnotenough",
+      "title": "The World Is Not Enough",
+      "year": 1999,
+      "branch": "Continuity One: Dalton and Brosnan"
+     },
+     {
+      "id": "dieanotherday",
+      "title": "Die Another Day",
+      "year": 2002,
+      "branch": "Continuity One: Dalton and Brosnan"
+     },
+     {
+      "id": "casinoroyale",
+      "title": "Casino Royale",
+      "year": 2006,
+      "branch": "Continuity Two: Craig's Bond",
+      "why": "Daniel Craig, and a full reboot to Bond's first mission."
+     },
+     {
+      "id": "quantum",
+      "title": "Quantum of Solace",
+      "year": 2008,
+      "branch": "Continuity Two: Craig's Bond"
+     },
+     {
+      "id": "skyfall",
+      "title": "Skyfall",
+      "year": 2012,
+      "branch": "Continuity Two: Craig's Bond"
+     },
+     {
+      "id": "spectre",
+      "title": "Spectre",
+      "year": 2015,
+      "branch": "Continuity Two: Craig's Bond"
+     },
+     {
+      "id": "nttd",
+      "title": "No Time to Die",
+      "year": 2021,
+      "branch": "Continuity Two: Craig's Bond",
+      "why": "Craig's last, and Bond's death."
+     }
+    ]
+   },
+   "chrono": {
+    "note": "There is no single chronology: Casino Royale reboots Bond to his first mission, so the two continuities never share a timeline. Within each one, story order is release order.",
+    "items": [
+     {
+      "id": "drno",
+      "title": "Dr. No",
+      "year": 1962,
+      "branch": "Continuity One: The Spectre Years",
+      "setLabel": "The first mission we see",
+      "why": "Continuity One floats: Bond never ages, so its films run in release order."
+     },
+     {
+      "id": "russia",
+      "title": "From Russia with Love",
+      "year": 1963,
+      "branch": "Continuity One: The Spectre Years",
+      "setLabel": "After Dr. No"
+     },
+     {
+      "id": "goldfinger",
+      "title": "Goldfinger",
+      "year": 1964,
+      "branch": "Continuity One: The Spectre Years",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "thunderball",
+      "title": "Thunderball",
+      "year": 1965,
+      "branch": "Continuity One: The Spectre Years",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "twice",
+      "title": "You Only Live Twice",
+      "year": 1967,
+      "branch": "Continuity One: The Spectre Years",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "ohmss",
+      "title": "On Her Majesty's Secret Service",
+      "year": 1969,
+      "branch": "Continuity One: The Spectre Years",
+      "setLabel": "After You Only Live Twice",
+      "why": "Bond meets Blofeld again, though Blofeld does not recognise him."
+     },
+     {
+      "id": "diamonds",
+      "title": "Diamonds Are Forever",
+      "year": 1971,
+      "branch": "Continuity One: The Spectre Years",
+      "setLabel": "After Tracy's death"
+     },
+     {
+      "id": "liveletdie",
+      "title": "Live and Let Die",
+      "year": 1973,
+      "branch": "Continuity One: The Moore Years",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "goldengun",
+      "title": "The Man with the Golden Gun",
+      "year": 1974,
+      "branch": "Continuity One: The Moore Years",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "spywholovedme",
+      "title": "The Spy Who Loved Me",
+      "year": 1977,
+      "branch": "Continuity One: The Moore Years",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "moonraker",
+      "title": "Moonraker",
+      "year": 1979,
+      "branch": "Continuity One: The Moore Years",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "eyesonly",
+      "title": "For Your Eyes Only",
+      "year": 1981,
+      "branch": "Continuity One: The Moore Years",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "octopussy",
+      "title": "Octopussy",
+      "year": 1983,
+      "branch": "Continuity One: The Moore Years",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "viewtoakill",
+      "title": "A View to a Kill",
+      "year": 1985,
+      "branch": "Continuity One: The Moore Years",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "livingdaylights",
+      "title": "The Living Daylights",
+      "year": 1987,
+      "branch": "Continuity One: Dalton and Brosnan",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "licencetokill",
+      "title": "Licence to Kill",
+      "year": 1989,
+      "branch": "Continuity One: Dalton and Brosnan",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "goldeneye",
+      "title": "GoldenEye",
+      "year": 1995,
+      "branch": "Continuity One: Dalton and Brosnan",
+      "setLabel": "After the Cold War",
+      "why": "Its prologue is set nine years before the main story."
+     },
+     {
+      "id": "tomorrow",
+      "title": "Tomorrow Never Dies",
+      "year": 1997,
+      "branch": "Continuity One: Dalton and Brosnan",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "worldnotenough",
+      "title": "The World Is Not Enough",
+      "year": 1999,
+      "branch": "Continuity One: Dalton and Brosnan",
+      "setLabel": "Continuity One"
+     },
+     {
+      "id": "dieanotherday",
+      "title": "Die Another Day",
+      "year": 2002,
+      "branch": "Continuity One: Dalton and Brosnan",
+      "setLabel": "The last Continuity One mission"
+     },
+     {
+      "id": "casinoroyale",
+      "title": "Casino Royale",
+      "year": 2006,
+      "branch": "Continuity Two: Craig's Bond",
+      "setLabel": "Continuity Two: Bond's first mission",
+      "why": "The clock resets. Nothing from Continuity One happened to this Bond."
+     },
+     {
+      "id": "quantum",
+      "title": "Quantum of Solace",
+      "year": 2008,
+      "branch": "Continuity Two: Craig's Bond",
+      "setLabel": "Straight after Casino Royale",
+      "why": "Starts within the hour."
+     },
+     {
+      "id": "skyfall",
+      "title": "Skyfall",
+      "year": 2012,
+      "branch": "Continuity Two: Craig's Bond",
+      "setLabel": "Continuity Two"
+     },
+     {
+      "id": "spectre",
+      "title": "Spectre",
+      "year": 2015,
+      "branch": "Continuity Two: Craig's Bond",
+      "setLabel": "After Skyfall"
+     },
+     {
+      "id": "nttd",
+      "title": "No Time to Die",
+      "year": 2021,
+      "branch": "Continuity Two: Craig's Bond",
+      "setLabel": "After Spectre, then five years later"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the James Bond movies in?",
+    "a": "Release order is also story order: Dr. No (1962) to Die Another Day (2002) is one continuity, and Casino Royale (2006) to No Time to Die (2021) is a second one that starts over. If you are new, start with Daniel Craig's five films, Casino Royale, Quantum of Solace, Skyfall, Spectre and No Time to Die, then go back to the classics."
+   },
+   {
+    "q": "How many James Bond movies are there?",
+    "a": "25 official films made by Eon Productions, from Dr. No (1962) to No Time to Die (2021). Two more Bond films were made outside the official series: the 1967 Casino Royale spoof and Never Say Never Again (1983)."
+   },
+   {
+    "q": "Do you need to watch the Daniel Craig Bond movies in order?",
+    "a": "Yes. Casino Royale, Quantum of Solace, Skyfall, Spectre and No Time to Die tell one continuous story about Vesper, Mr. White and Spectre, and Quantum of Solace starts minutes after Casino Royale ends."
+   },
+   {
+    "q": "Is Casino Royale (2006) a reboot?",
+    "a": "Yes. It shows Bond earning his 00 status on his first mission. Judi Dench returns as M, but nothing from the earlier films happened to Daniel Craig's Bond."
+   },
+   {
+    "q": "Is it the same James Bond in every film?",
+    "a": "From Dr. No to Die Another Day, the films treat Bond as one man: he keeps the same history and remembers his wife Tracy, killed in 1969, in films from 1977, 1981 and 1989, even though he never ages. Craig's Bond is a new version of the character, and Skyfall shows his parents' grave, so James Bond is his real name, not a code name."
+   },
+   {
+    "q": "Is Never Say Never Again part of the James Bond series?",
+    "a": "No. It is a 1983 remake of Thunderball starring Sean Connery, made by Kevin McClory outside the official Eon series, and it does not fit either continuity."
+   },
+   {
+    "q": "Who is the next James Bond?",
+    "a": "Robert Pattinson, announced by Amazon MGM Studios on 16 November 2026. The 26th film will be directed by Denis Villeneuve. It has no title or release date yet."
+   }
+  ],
+  "trailers": {
+   "drno": {
+    "yt": "pw61uyA0F8A",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "russia": {
+    "yt": "t9AeIdMQqR8",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "goldfinger": {
+    "yt": "MA65V-oLKa8",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "thunderball": {
+    "yt": "7JowkFmI1Fo",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "twice": {
+    "yt": "-gGiYrS2Y1k",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "ohmss": {
+    "yt": "dOLq5Rg9N-c",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "diamonds": {
+    "yt": "9yOamj4mlnE",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "liveletdie": {
+    "yt": "KTzsm9-XWQo",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "goldengun": {
+    "yt": "gF5fr3Zhi7E",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "spywholovedme": {
+    "yt": "UBxG_TJvYTg",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "moonraker": {
+    "yt": "KFOOjYU16KE",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "eyesonly": {
+    "yt": "e0iF8TCk4Fw",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "livingdaylights": {
+    "yt": "IXAVKJTIM1E",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "licencetokill": {
+    "yt": "quHQAuO0lkg",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "goldeneye": {
+    "yt": "8Zw8ylP4buA",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "tomorrow": {
+    "yt": "eqrk7-mx2D0",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "worldnotenough": {
+    "yt": "9nH1DwQP2Xs",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "dieanotherday": {
+    "yt": "GTznf1x4khc",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "casinoroyale": {
+    "yt": "GV_18deeAXk",
+    "ch": "James Bond 007"
+   },
+   "quantum": {
+    "yt": "mkLcEGMkGMs",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "skyfall": {
+    "yt": "6kw1UVovByw",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "spectre": {
+    "yt": "ujmoYyEyDP8",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "nttd": {
+    "yt": "BIhNsAtPbPI",
+    "ch": "James Bond 007"
+   }
+  }
  }
 }
