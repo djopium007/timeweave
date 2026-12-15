@@ -13836,11 +13836,628 @@ class Component extends DCLogic {
         "Outside the official series: the 1967 Casino Royale spoof and 1983's Never Say Never Again were not made by Eon and belong to neither continuity."
       ]
     },
+    wizarding: {
+      "id": "wizarding",
+      "title": "Wizarding World",
+      "accent": "#8E72E6",
+      "tagline": "Eleven films, two eras 65 years apart, one closed time loop, and a stage play that breaks the timeline twice.",
+      "blurb": "Eight Harry Potter films, three Fantastic Beasts prequels 65 years earlier, one closed time loop, and the stage play that really changes the past.",
+      "meta": "11 films · 6 branches",
+      "framing": "The Wizarding World is mostly one straight line. The eight Harry Potter films follow Harry's seven years at Hogwarts and the war with Voldemort, and the three Fantastic Beasts films jump back to 1926 to 1932 for Dumbledore's history with Grindelwald. Prisoner of Azkaban's Time-Turner never changes anything: it is a closed loop. The only real forks come from the stage sequel, Cursed Child, whose Time-Turner breaks the timeline twice before it is put right, and from HBO's series, which starts the story again at Christmas 2026. The first four branches are the films in story order, the fifth is Cursed Child, and the sixth is the HBO retelling.",
+      "forkLabel": "Halloween 1981 at Godric's Hollow",
+      "films": [
+        "Harry Potter and the Sorcerer's Stone (2001)",
+        "Harry Potter and the Chamber of Secrets (2002)",
+        "Harry Potter and the Prisoner of Azkaban (2004)",
+        "Harry Potter and the Goblet of Fire (2005)",
+        "Harry Potter and the Order of the Phoenix (2007)",
+        "Harry Potter and the Half-Blood Prince (2009)",
+        "Harry Potter and the Deathly Hallows: Part 1 (2010)",
+        "Harry Potter and the Deathly Hallows: Part 2 (2011)",
+        "Fantastic Beasts and Where to Find Them (2016)",
+        "Fantastic Beasts: The Crimes of Grindelwald (2018)",
+        "Fantastic Beasts: The Secrets of Dumbledore (2022)"
+      ],
+      "branches": [
+        {
+          "id": "b1",
+          "title": "Dumbledore and Grindelwald",
+          "color": "#b07cff",
+          "films": [
+            "Fantastic Beasts and Where to Find Them",
+            "Fantastic Beasts: The Crimes of Grindelwald",
+            "Fantastic Beasts: The Secrets of Dumbledore"
+          ],
+          "summary": "The prequel era: Newt Scamander gets pulled into Grindelwald's rise, and Dumbledore's broken past with him comes due.",
+          "nodes": [
+            {
+              "era": "1899",
+              "type": "death",
+              "text": "Teenage Albus Dumbledore and Gellert Grindelwald plan a wizard-ruled world 'for the greater good'. A three-way duel with Albus's brother Aberforth kills their sister Ariana, and Grindelwald flees.",
+              "tags": [
+                {
+                  "label": "Ariana Dumbledore",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1899",
+              "type": "event",
+              "text": "That same summer the two swear a blood pact that stops either of them fighting the other, which is why Dumbledore later sends others after Grindelwald.",
+              "tags": [
+                {
+                  "label": "Blood pact",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1926, New York",
+              "type": "turning-point",
+              "text": "Newt Scamander arrives with a case full of magical creatures. Escaped beasts drag him, demoted Auror Tina Goldstein, her sister Queenie and would-be No-Maj baker Jacob Kowalski into a MACUSA manhunt.",
+              "tags": [
+                {
+                  "label": "Newt's case",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1926, New York",
+              "type": "death",
+              "text": "Credence Barebone, beaten by his anti-witch adoptive mother, is the Obscurial tearing up the city. His Obscurus kills her and Senator Henry Shaw Jr. Aurors blast it apart, but a fragment of Credence survives.",
+              "tags": [
+                {
+                  "label": "Obscurus",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "1926, New York",
+              "type": "turning-point",
+              "text": "Newt unmasks MACUSA's Percival Graves as Grindelwald in disguise, and Grindelwald is arrested. Jacob walks out into a memory-wiping rain."
+            },
+            {
+              "era": "1927",
+              "type": "event",
+              "text": "Grindelwald escapes while being moved to Europe and recruits wizards with a vision of a coming Muggle war. Jacob's memories turn out to have survived the rain, since it only erased bad ones."
+            },
+            {
+              "era": "1927, London",
+              "type": "event",
+              "text": "Barred from fighting Grindelwald by the pact, Dumbledore sends Newt to Paris after Credence. Queenie leaves for Paris after Jacob refuses to marry her while she has him enchanted."
+            },
+            {
+              "era": "1927, Paris",
+              "type": "death",
+              "text": "At Grindelwald's rally in Père Lachaise cemetery, Leta Lestrange attacks him to buy the others time and is killed by his blue fire. Queenie and Credence cross over to Grindelwald, and Newt's Niffler steals the blood pact vial.",
+              "tags": [
+                {
+                  "label": "Leta Lestrange",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1927",
+              "type": "turning-point",
+              "text": "At Hogwarts, Newt gives Dumbledore the blood pact vial. At Nurmengard, Grindelwald tells Credence he is Aurelius Dumbledore.",
+              "tags": [
+                {
+                  "label": "Blood pact",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1932",
+              "type": "event",
+              "text": "Cleared of his crimes, Grindelwald runs for leader of the International Confederation of Wizards. He kills a newborn qilin, the creature that bows to the pure of heart, and reanimates it to fake its blessing.",
+              "tags": [
+                {
+                  "label": "Qilin",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1932, Berlin",
+              "type": "turning-point",
+              "text": "Duelling Albus inside a mirror world, Credence learns his real father is Aberforth Dumbledore. His Obscurus is slowly killing him."
+            },
+            {
+              "era": "1932, Bhutan",
+              "type": "resolution",
+              "text": "At the election the reanimated qilin bows to Grindelwald until Newt's side reveals its living twin, which bows to Dumbledore. He declines, and it bows to Vicência Santos. When Grindelwald attacks Credence and Albus shields him, their spells cross and break the blood pact; Grindelwald is exposed and flees. Aberforth takes Credence home, Queenie returns, and Jacob and Queenie marry.",
+              "tags": [
+                {
+                  "label": "Blood pact broken",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "1945",
+              "type": "event",
+              "text": "Dumbledore defeats Grindelwald in their legendary duel and wins the Elder Wand. The books give the year; the planned fourth and fifth films that would have reached it have not been made.",
+              "tags": [
+                {
+                  "label": "Elder Wand",
+                  "kind": "tech"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "title": "The Rise of Lord Voldemort",
+          "color": "#39d98a",
+          "films": [
+            "Harry Potter and the Sorcerer's Stone",
+            "Harry Potter and the Chamber of Secrets",
+            "Harry Potter and the Prisoner of Azkaban",
+            "Harry Potter and the Order of the Phoenix",
+            "Harry Potter and the Half-Blood Prince",
+            "Harry Potter and the Deathly Hallows: Part 1",
+            "Harry Potter and the Deathly Hallows: Part 2"
+          ],
+          "summary": "Tom Riddle's road from orphan to Dark Lord, told in flashbacks and memories, ending the night he attacks the Potters.",
+          "nodes": [
+            {
+              "era": "1926",
+              "type": "death",
+              "text": "Merope Gaunt, abandoned by the Muggle Tom Riddle Sr. after she enchanted him, probably with a love potion, dies after giving birth to Tom Marvolo Riddle in a London orphanage. This backstory is in the books; the films skip it.",
+              "tags": [
+                {
+                  "label": "Tom Riddle",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1938",
+              "type": "event",
+              "text": "Dumbledore visits 11-year-old Tom at the orphanage to invite him to Hogwarts. Tom already hoards stolen trophies and bullies the other children with magic."
+            },
+            {
+              "era": "1943",
+              "type": "death",
+              "text": "Tom opens the Chamber of Secrets. The basilisk kills Myrtle, Tom uses her death to make his diary a Horcrux, and he frames Hagrid, who is expelled.",
+              "tags": [
+                {
+                  "label": "Horcrux",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1940s",
+              "type": "event",
+              "text": "Riddle asks Professor Slughorn about splitting the soul into several Horcruxes. Ashamed, Slughorn later tampers with the memory of what he told him.",
+              "tags": [
+                {
+                  "label": "Horcrux",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "1970s",
+              "type": "event",
+              "text": "As Lord Voldemort, he wages war with his Death Eaters. James and Lily Potter, Sirius Black, Remus Lupin and Peter Pettigrew fight him in the Order of the Phoenix."
+            },
+            {
+              "era": "1980",
+              "type": "turning-point",
+              "text": "Sybill Trelawney's prophecy describes a boy, born as July ends, who could defeat the Dark Lord; it fits Neville Longbottom as well as Harry. Snape overhears part of it and tells Voldemort, who decides it means the Potters' son. Snape begs Dumbledore to protect Lily.",
+              "tags": [
+                {
+                  "label": "Prophecy",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "31 Oct 1981",
+              "type": "death",
+              "text": "Secret Keeper Peter Pettigrew betrays the Potters. Voldemort kills James and Lily at Godric's Hollow; Lily's sacrifice rebounds his Killing Curse off baby Harry, leaving the lightning scar.",
+              "tags": [
+                {
+                  "label": "The Boy Who Lived",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1981",
+              "type": "event",
+              "text": "Sirius Black is sent to Azkaban without a trial for Pettigrew's faked death and the murder of twelve Muggles. Hagrid brings Harry to the Dursleys on Privet Drive."
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "title": "Harry at Hogwarts",
+          "color": "#ffb02e",
+          "films": [
+            "Harry Potter and the Sorcerer's Stone",
+            "Harry Potter and the Chamber of Secrets",
+            "Harry Potter and the Prisoner of Azkaban",
+            "Harry Potter and the Goblet of Fire",
+            "Harry Potter and the Order of the Phoenix",
+            "Harry Potter and the Half-Blood Prince"
+          ],
+          "summary": "Six school years, one a film, as Voldemort claws his way back and Dumbledore finally explains the Horcruxes.",
+          "nodes": [
+            {
+              "era": "Year 1",
+              "type": "turning-point",
+              "text": "On his 11th birthday Hagrid tells Harry he is a wizard. Ron and Hermione get him past the traps, and Harry alone stops Professor Quirrell, with Voldemort's face on the back of his head, from taking the Philosopher's Stone.",
+              "tags": [
+                {
+                  "label": "Philosopher's Stone",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Year 2",
+              "type": "turning-point",
+              "text": "Riddle's diary possesses Ginny Weasley and opens the Chamber again. Harry kills the basilisk with Gryffindor's sword and stabs the diary with a fang, destroying a Horcrux before anyone knows what it is.",
+              "tags": [
+                {
+                  "label": "Horcrux",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Year 3",
+              "type": "turning-point",
+              "text": "Sirius Black escapes Azkaban. In the Shrieking Shack he and Lupin reveal that Ron's rat Scabbers is Pettigrew, who escapes when Lupin transforms."
+            },
+            {
+              "era": "Year 3",
+              "type": "paradox",
+              "text": "Hermione's Time-Turner sends her and Harry back three hours to save Buckbeak and Sirius. The Patronus that saved Harry at the lake was his own: a closed loop where nothing changes.",
+              "tags": [
+                {
+                  "label": "Paradox",
+                  "kind": "paradox"
+                },
+                {
+                  "label": "Time-Turner",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Year 4",
+              "type": "death",
+              "text": "Barty Crouch Jr., disguised as Mad-Eye Moody, enters Harry in the Triwizard Tournament. The cup is a Portkey to a graveyard where Wormtail kills Cedric Diggory and Voldemort is reborn with Harry's blood.",
+              "tags": [
+                {
+                  "label": "Cedric Diggory",
+                  "kind": "character"
+                },
+                {
+                  "label": "Voldemort returns",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Year 5",
+              "type": "death",
+              "text": "The Ministry denies Voldemort is back and sends Umbridge to Hogwarts; Harry trains Dumbledore's Army. At the Department of Mysteries, Bellatrix Lestrange kills Sirius.",
+              "tags": [
+                {
+                  "label": "Sirius Black",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Year 6",
+              "type": "death",
+              "text": "Dumbledore, his hand blackened by destroying Marvolo Gaunt's ring, shows Harry Riddle's past and the secret of the Horcruxes. After a poisoned cave yields a fake locket, Snape kills Dumbledore on the Astronomy Tower.",
+              "tags": [
+                {
+                  "label": "Dumbledore",
+                  "kind": "character"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "title": "The Horcrux Hunt",
+          "color": "#ff2a1f",
+          "films": [
+            "Harry Potter and the Deathly Hallows: Part 1",
+            "Harry Potter and the Deathly Hallows: Part 2"
+          ],
+          "summary": "No school year: Harry, Ron and Hermione hunt the last Horcruxes until the Battle of Hogwarts ends the war.",
+          "nodes": [
+            {
+              "era": "Year 7",
+              "type": "death",
+              "text": "Mad-Eye Moody and Hedwig die as the Order moves Harry from Privet Drive. Voldemort's followers take the Ministry, and the trio flee Bill and Fleur's wedding."
+            },
+            {
+              "era": "Year 7",
+              "type": "event",
+              "text": "They steal Slytherin's locket from Umbridge at the Ministry. Ron walks out, comes back with the Deluminator, saves Harry from a frozen pool and destroys the locket with Gryffindor's sword.",
+              "tags": [
+                {
+                  "label": "Horcrux",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Year 7",
+              "type": "turning-point",
+              "text": "At Xenophilius Lovegood's house, Hermione reads the tale of the three brothers, and Xenophilius explains the Deathly Hallows: the Elder Wand, the Resurrection Stone and the Invisibility Cloak.",
+              "tags": [
+                {
+                  "label": "Deathly Hallows",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Year 7",
+              "type": "death",
+              "text": "Freed from Malfoy Manor, the trio escape but Dobby is killed by Bellatrix's knife. Voldemort takes the Elder Wand from Dumbledore's tomb.",
+              "tags": [
+                {
+                  "label": "Dobby",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Year 7",
+              "type": "event",
+              "text": "They break into Gringotts for Hufflepuff's cup and return to Hogwarts for Ravenclaw's diadem; both are destroyed, the cup with a basilisk fang.",
+              "tags": [
+                {
+                  "label": "Horcrux",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Year 7",
+              "type": "death",
+              "text": "At the Battle of Hogwarts Fred, Lupin and Tonks fall, and Molly Weasley kills Bellatrix. Voldemort has Nagini kill Snape, whose memories show he loved Lily and spied for Dumbledore, and that Harry himself holds a piece of Voldemort's soul.",
+              "tags": [
+                {
+                  "label": "Snape",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Year 7",
+              "type": "paradox",
+              "text": "Harry walks into the forest and lets Voldemort kill him. The curse destroys only the Horcrux inside Harry, and he chooses to come back.",
+              "tags": [
+                {
+                  "label": "Horcrux",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Year 7",
+              "type": "resolution",
+              "text": "Neville kills Nagini with Gryffindor's sword. Voldemort's curse meets Harry's disarming spell, the Elder Wand will not kill its true master, and Voldemort dies. In the film Harry snaps the wand; in the book he returns it to Dumbledore's tomb.",
+              "tags": [
+                {
+                  "label": "Elder Wand",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "19 years later",
+              "type": "resolution",
+              "text": "At King's Cross, Harry and Ginny see off their son Albus Severus, Ron and Hermione their daughter Rose, and Draco his son Scorpius."
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "title": "Cursed Child: The Broken Timelines",
+          "color": "#28d7e0",
+          "films": [
+            "Harry Potter and the Cursed Child (stage play, 2016)"
+          ],
+          "summary": "Disputed: the stage sequel, the only story where a Time-Turner really changes the past. Officially part of the story; many fans leave it out.",
+          "nodes": [
+            {
+              "era": "19 years later",
+              "type": "event",
+              "text": "Albus Potter is sorted into Slytherin and befriends Scorpius Malfoy. Years later, with Amos Diggory's 'niece' Delphi, they steal a Time-Turner to save Cedric.",
+              "tags": [
+                {
+                  "label": "Time-Turner",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Year 4 rewound",
+              "type": "paradox",
+              "text": "Spoiling Cedric's first task creates a world where Ron and Hermione never marry and Hermione is a bitter teacher.",
+              "tags": [
+                {
+                  "label": "Paradox",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Year 4 rewound",
+              "type": "paradox",
+              "text": "Humiliating Cedric in the second task turns him into a Death Eater who kills Neville. Harry dies at the Battle of Hogwarts and Voldemort rules, with Umbridge as headmistress.",
+              "tags": [
+                {
+                  "label": "Paradox",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "31 Oct 1981 revisited",
+              "type": "resolution",
+              "text": "Delphi is revealed as the daughter of Voldemort and Bellatrix and goes back to stop the 1981 attack. Harry and the others follow, stop her, and the timeline is restored.",
+              "tags": [
+                {
+                  "label": "Delphi",
+                  "kind": "character"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "title": "The HBO Series Retelling",
+          "color": "#ff7ab6",
+          "films": [
+            "Harry Potter (HBO series, 2026)"
+          ],
+          "summary": "A new adaptation of the books with a new cast. It starts the story again rather than continuing the films.",
+          "nodes": [
+            {
+              "era": "Christmas 2026",
+              "type": "turning-point",
+              "text": "HBO's series begins with season one, Harry Potter and the Philosopher's Stone, a fresh adaptation of the first book. Dominic McLaughlin plays Harry, Arabella Stanton Hermione and Alastair Stout Ron."
+            },
+            {
+              "era": "Christmas 2026",
+              "type": "event",
+              "text": "Francesca Gardiner writes and Mark Mylod directs, with a score by Hans Zimmer. Warwick Davis is the only actor reported to return from the films."
+            }
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "Harry Potter",
+          "role": "The Boy Who Lived. Marked by Voldemort as a baby, unknowingly a Horcrux, finally his undoing.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Hermione Granger",
+          "role": "Muggle-born, top of the class, owner of the Time-Turner that loops Year 3.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Ron Weasley",
+          "role": "Harry's best friend. Walks out on the Horcrux hunt and comes back to destroy the locket.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Albus Dumbledore",
+          "role": "Headmaster. Ariana's death in 1899 and his pact with Grindelwald shape everything he does afterwards.",
+          "color": "#b07cff"
+        },
+        {
+          "name": "Tom Riddle / Lord Voldemort",
+          "role": "Orphan turned Dark Lord who split his soul into Horcruxes to cheat death.",
+          "color": "#39d98a"
+        },
+        {
+          "name": "Severus Snape",
+          "role": "Told Voldemort the prophecy, then spent his life protecting Lily's son as Dumbledore's spy.",
+          "color": "#39d98a"
+        },
+        {
+          "name": "Sirius Black",
+          "role": "Harry's godfather, jailed for Pettigrew's crime, killed in the Department of Mysteries.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Gellert Grindelwald",
+          "role": "Dumbledore's first love and the dark wizard of the 1920s to 1940s. Johnny Depp, then Mads Mikkelsen.",
+          "color": "#b07cff"
+        },
+        {
+          "name": "Newt Scamander",
+          "role": "Magizoologist whose escaped creatures pull him into the fight against Grindelwald.",
+          "color": "#b07cff"
+        },
+        {
+          "name": "Credence Barebone",
+          "role": "The Obscurial Grindelwald calls Aurelius Dumbledore. Really Aberforth's son.",
+          "color": "#b07cff"
+        },
+        {
+          "name": "Draco Malfoy",
+          "role": "Harry's rival, given the task of killing Dumbledore. His disarming of Dumbledore decides who owns the Elder Wand.",
+          "color": "#ff2a1f"
+        },
+        {
+          "name": "Albus Severus Potter",
+          "role": "Harry's younger son. In Cursed Child his Time-Turner trips break the timeline twice.",
+          "color": "#28d7e0"
+        }
+      ],
+      "items": [
+        {
+          "name": "Horcruxes",
+          "desc": "Six made on purpose (diary, ring, locket, cup, diadem, Nagini) plus the accidental one in Harry. With the piece in his body, his soul is in eight parts."
+        },
+        {
+          "name": "The Deathly Hallows",
+          "desc": "The Elder Wand, the Resurrection Stone and the Invisibility Cloak, from the tale of the three brothers."
+        },
+        {
+          "name": "Elder Wand",
+          "desc": "Stolen from the wandmaker Gregorovitch by Grindelwald, won by Dumbledore in 1945. Its loyalty passes to Draco, then to Harry."
+        },
+        {
+          "name": "Time-Turner",
+          "desc": "A closed loop in Prisoner of Azkaban; a timeline-breaker in Cursed Child."
+        },
+        {
+          "name": "Blood pact",
+          "desc": "The vow Dumbledore and Grindelwald swore in 1899 that stopped them fighting each other until 1932."
+        },
+        {
+          "name": "Philosopher's Stone",
+          "desc": "Nicolas Flamel's stone of eternal life, the prize in Harry's first year. 'Sorcerer's Stone' in the US."
+        },
+        {
+          "name": "Newt's case",
+          "desc": "A suitcase holding a whole menagerie of magical creatures."
+        },
+        {
+          "name": "Sword of Gryffindor",
+          "desc": "Kills the basilisk, absorbs its venom, and destroys the ring, the locket and Nagini."
+        }
+      ],
+      "themes": [
+        "One timeline, mostly. The films never fork. Prisoner of Azkaban's Time-Turner is a closed loop: Harry's rescue was always his own future self.",
+        "The real forks are on stage. Cursed Child is the only story where changing the past works, and its two broken timelines are undone by the end.",
+        "Two halves, 65 years apart. Fantastic Beasts runs from 1926 to 1932; Harry's story begins in 1991 in the books. The 1945 duel that joins them is never filmed.",
+        "The Elder Wand's chain of owners links both eras: Gregorovitch, Grindelwald, Dumbledore, Draco, Harry.",
+        "Sorcerer's or Philosopher's? Same film. 'Sorcerer's Stone' is the US title; the rest of the world, and HBO's series, says Philosopher's Stone.",
+        "The HBO series is a restart, not a sequel: a new cast adapts the books from the beginning."
+      ]
+    },
   };
 
   comingSoon = [
     { id:'spiderverse', title:'Spider-Verse', accent:'#C2185B', tagline:'Spider-people cross between universes along the canon web.', meta:'Multiverse · many worlds' },
-    { id:'wizarding', title:'Wizarding World', accent:'#6A4FB3', tagline:'A prequel era, the school years, and a time-turner loop.', meta:'11 films · 2 eras' },
     { id:'avatar', title:'Avatar', accent:'#29A3C9', tagline:'Decades on Pandora as the saga expands sequel by sequel.', meta:'3 films · decade jumps' },
     { id:'jurassic', title:'Jurassic Park', accent:'#C8860D', tagline:'A park that keeps reopening across a sprawling dinosaur saga.', meta:'7 films · park & world eras' },
     { id:'monsterverse', title:'MonsterVerse', accent:'#2E8FA0', tagline:'Godzilla and Kong collide in one shared monster timeline.', meta:'Shared universe · Titans' },
@@ -14183,7 +14800,7 @@ class Component extends DCLogic {
   };
 
   // ---------- watch order ----------
-  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond'];
+  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond','wizarding'];
   WO_NOUN = { dune: 'read and watch' };
   WO_NOUN_TITLE = { dune: 'Read and Watch' };
   // Public URL slugs: the searched phrase (Ahrefs US, keywords/ CSV), lowercase + hyphens.
@@ -14213,6 +14830,7 @@ class Component extends DCLogic {
     conjuring:    { wo: 'conjuring-movies-in-order',          map: 'conjuring-timeline' },
     fast:         { wo: 'fast-and-furious-movies-in-order',   map: 'fast-and-furious-timeline' },
     bond:         { wo: 'james-bond-movies-in-order',         map: 'james-bond-timeline' },
+    wizarding:    { wo: 'harry-potter-movies-in-order',       map: 'harry-potter-timeline' },
   };
   woPath = (id) => { const s = this.SLUGS[id]; return s && s.wo ? '/' + s.wo : '/'; };
   mapPath = (id) => { const s = this.SLUGS[id]; return s && s.map ? '/' + s.map : '/timeline'; };
@@ -14233,10 +14851,10 @@ class Component extends DCLogic {
     return hit;
   };
   // Search-phrase page names (Ahrefs US, see keywords/). Keep in sync with WO_KW / MAP_KW in scripts/build-seo.mjs.
-  WO_KW = { dc: 'DCU Movies in Order', marvel: 'Marvel Movies in Order', matrix: 'Matrix Movies in Order', dune: 'Dune Books in Order (and Movies)', bourne: 'Jason Bourne Movies in Order', conjuring: 'The Conjuring Movies in Order', fast: 'Fast and Furious Movies in Order' };
+  WO_KW = { dc: 'DCU Movies in Order', marvel: 'Marvel Movies in Order', matrix: 'Matrix Movies in Order', dune: 'Dune Books in Order (and Movies)', bourne: 'Jason Bourne Movies in Order', conjuring: 'The Conjuring Movies in Order', fast: 'Fast and Furious Movies in Order', wizarding: 'Harry Potter Movies in Order' };
   woName = (id) => { const f = this.data[id]; return f ? (this.WO_KW[id] || f.title + ' Movies in Order') : null; };
   woPhrase = (id) => (this.woName(id) || '').replace(/(Movies|Books) in Order( \(and Movies\))?/, (m) => m.toLowerCase());
-  MAP_KW = { dc: 'DCU Timeline Explained', marvel: 'MCU Timeline Explained', bourne: 'Jason Bourne Timeline Explained', conjuring: 'The Conjuring Timeline Explained', fast: 'Fast and Furious Timeline Explained' };
+  MAP_KW = { dc: 'DCU Timeline Explained', marvel: 'MCU Timeline Explained', bourne: 'Jason Bourne Timeline Explained', conjuring: 'The Conjuring Timeline Explained', fast: 'Fast and Furious Timeline Explained', wizarding: 'Harry Potter Timeline Explained' };
   mapName = (id) => { const f = this.data[id]; return f ? (this.MAP_KW[id] || f.title + ' Timeline Explained') : null; };
   WO_KEY = 'reelorder_watched_';
   hasWatchOrder = (id) => this.WO_IDS.indexOf(id) >= 0;
@@ -14244,7 +14862,7 @@ class Component extends DCLogic {
     if (this.state.woData || this.state.woLoading) return;
     this.setState({ woLoading: true });
     try {
-      const res = await fetch('/assets/watch-orders.json?v=911566f046');
+      const res = await fetch('/assets/watch-orders.json?v=f40431269f');
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const json = await res.json();
       this.setState({ woData: json, woLoading: false });
@@ -15014,6 +15632,7 @@ class Component extends DCLogic {
     starwars: 'stars', startrek: 'stars', alien: 'stars', dune: 'stars', marvel: 'stars', dc: 'stars',
     conjuring: 'mist', twilight: 'mist', predator: 'mist', apes: 'mist',
     fast: 'speed', johnwick: 'speed', bourne: 'speed', rambo: 'speed', bond: 'speed',
+    wizarding: 'mist',
   };
   initMotion = () => {
     if (this._moObs || typeof MutationObserver === 'undefined' || typeof IntersectionObserver === 'undefined') return;

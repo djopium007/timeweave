@@ -123,10 +123,10 @@ try {
 }
 const WO_NOUN = { dune: ['read and watch', 'Read and Watch'] };
 /* Search-phrase page names (Ahrefs US, keywords/ CSV). Keep in sync with WO_KW / MAP_KW in index.html. */
-const WO_KW = { dc: 'DCU Movies in Order', marvel: 'Marvel Movies in Order', matrix: 'Matrix Movies in Order', dune: 'Dune Books in Order (and Movies)', bourne: 'Jason Bourne Movies in Order', conjuring: 'The Conjuring Movies in Order', fast: 'Fast and Furious Movies in Order' };
+const WO_KW = { dc: 'DCU Movies in Order', marvel: 'Marvel Movies in Order', matrix: 'Matrix Movies in Order', dune: 'Dune Books in Order (and Movies)', bourne: 'Jason Bourne Movies in Order', conjuring: 'The Conjuring Movies in Order', fast: 'Fast and Furious Movies in Order', wizarding: 'Harry Potter Movies in Order' };
 const woName = (f) => WO_KW[f.id] || `${f.title} Movies in Order`;
 const woPhrase = (f) => woName(f).replace(/(Movies|Books) in Order( \(and Movies\))?/, (m) => m.toLowerCase());
-const MAP_KW = { dc: 'DCU Timeline Explained', marvel: 'MCU Timeline Explained', bourne: 'Jason Bourne Timeline Explained', conjuring: 'The Conjuring Timeline Explained', fast: 'Fast and Furious Timeline Explained' };
+const MAP_KW = { dc: 'DCU Timeline Explained', marvel: 'MCU Timeline Explained', bourne: 'Jason Bourne Timeline Explained', conjuring: 'The Conjuring Timeline Explained', fast: 'Fast and Furious Timeline Explained', wizarding: 'Harry Potter Timeline Explained' };
 const mapName = (f) => MAP_KW[f.id] || `${f.title} Timeline Explained`;
 const stripTags = (t) => String(t || '').replace(/<[^>]+>/g, '');
 
@@ -481,8 +481,8 @@ const GENRES = [
     blurb: 'Assassins, spies, street racers and one soldier who never got to go home.',
     ids: ['johnwick', 'bourne', 'bond', 'fast', 'rambo'] },
   { id: 'fantasy', label: 'Fantasy', heading: 'Fantasy franchises',
-    blurb: 'Vampires, visions and stories told twice from the other side.',
-    ids: ['twilight'] },
+    blurb: 'Wizards, vampires, visions and stories told twice from the other side.',
+    ids: ['twilight', 'wizarding'] },
   { id: 'anime', label: 'Anime', heading: 'Anime franchises',
     blurb: 'Series, films and recaps where the watch order is half the battle.',
     ids: [], empty: 'The first anime map is being picked now.' },

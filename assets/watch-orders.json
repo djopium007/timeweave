@@ -6980,5 +6980,340 @@
     "ch": "James Bond 007"
    }
   }
+ },
+ "wizarding": {
+  "id": "wizarding",
+  "intro": "Eight Harry Potter films and three Fantastic Beasts prequels. Release order is the best way in. In story order the prequels come first: they are set from 1926 to 1932, decades before Harry is born.",
+  "orders": {
+   "first": {
+    "note": "Watch the eight Harry Potter films in release order, then the three Fantastic Beasts films. The prequels are set first, but they assume you know Hogwarts and Dumbledore, and some of their reveals only land if you do.",
+    "groups": [
+     {
+      "label": "Start here: the eight Harry Potter films",
+      "items": [
+       {
+        "id": "ps",
+        "title": "Harry Potter and the Sorcerer's Stone",
+        "year": 2001,
+        "branch": "Harry at Hogwarts",
+        "why": "Where it starts: Harry learns he is a wizard. <b>Start here, no homework needed.</b>"
+       },
+       {
+        "id": "cos",
+        "title": "Harry Potter and the Chamber of Secrets",
+        "year": 2002,
+        "branch": "Harry at Hogwarts",
+        "why": "Looks like a standalone mystery, but Riddle's diary is the first Horcrux."
+       },
+       {
+        "id": "poa",
+        "title": "Harry Potter and the Prisoner of Azkaban",
+        "year": 2004,
+        "branch": "Harry at Hogwarts",
+        "why": "Sirius, Lupin and the Time-Turner loop. The series gets darker from here."
+       },
+       {
+        "id": "gof",
+        "title": "Harry Potter and the Goblet of Fire",
+        "year": 2005,
+        "branch": "Harry at Hogwarts",
+        "why": "Voldemort returns at the end. Everything after builds on this."
+       },
+       {
+        "id": "ootp",
+        "title": "Harry Potter and the Order of the Phoenix",
+        "year": 2007,
+        "branch": "Harry at Hogwarts",
+        "why": "The Order of the Phoenix, Umbridge, and the prophecy."
+       },
+       {
+        "id": "hbp",
+        "title": "Harry Potter and the Half-Blood Prince",
+        "year": 2009,
+        "branch": "Harry at Hogwarts",
+        "why": "Riddle's past and the Horcruxes, explained. Ends on the series' biggest shock."
+       },
+       {
+        "id": "dh1",
+        "title": "Harry Potter and the Deathly Hallows: Part 1",
+        "year": 2010,
+        "branch": "The Horcrux Hunt",
+        "why": "No Hogwarts: the hunt for the Horcruxes begins."
+       },
+       {
+        "id": "dh2",
+        "title": "Harry Potter and the Deathly Hallows: Part 2",
+        "year": 2011,
+        "branch": "The Horcrux Hunt",
+        "why": "The Battle of Hogwarts and the ending. Part 1 and Part 2 are one story split in two."
+       }
+      ]
+     },
+     {
+      "label": "Then: the Fantastic Beasts prequels",
+      "items": [
+       {
+        "id": "fb1",
+        "title": "Fantastic Beasts and Where to Find Them",
+        "year": 2016,
+        "branch": "Dumbledore and Grindelwald",
+        "why": "A 1926 prequel with new heroes. Best after the Harry Potter films, which it quietly builds on."
+       },
+       {
+        "id": "fb2",
+        "title": "Fantastic Beasts: The Crimes of Grindelwald",
+        "year": 2018,
+        "branch": "Dumbledore and Grindelwald",
+        "why": "Introduces young Dumbledore. Its big reveals land harder once you know Harry's story."
+       },
+       {
+        "id": "fb3",
+        "title": "Fantastic Beasts: The Secrets of Dumbledore",
+        "year": 2022,
+        "branch": "Dumbledore and Grindelwald",
+        "why": "Ends the prequel story so far in 1932. No fourth film has been made."
+       }
+      ]
+     }
+    ]
+   },
+   "release": {
+    "note": "Theatrical release order, 2001 to 2022.",
+    "items": [
+     {
+      "id": "ps",
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "year": 2001,
+      "branch": "Harry at Hogwarts"
+     },
+     {
+      "id": "cos",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "year": 2002,
+      "branch": "Harry at Hogwarts"
+     },
+     {
+      "id": "poa",
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "year": 2004,
+      "branch": "Harry at Hogwarts"
+     },
+     {
+      "id": "gof",
+      "title": "Harry Potter and the Goblet of Fire",
+      "year": 2005,
+      "branch": "Harry at Hogwarts"
+     },
+     {
+      "id": "ootp",
+      "title": "Harry Potter and the Order of the Phoenix",
+      "year": 2007,
+      "branch": "Harry at Hogwarts"
+     },
+     {
+      "id": "hbp",
+      "title": "Harry Potter and the Half-Blood Prince",
+      "year": 2009,
+      "branch": "Harry at Hogwarts"
+     },
+     {
+      "id": "dh1",
+      "title": "Harry Potter and the Deathly Hallows: Part 1",
+      "year": 2010,
+      "branch": "The Horcrux Hunt",
+      "why": "Part 1 and Part 2 were released eight months apart."
+     },
+     {
+      "id": "dh2",
+      "title": "Harry Potter and the Deathly Hallows: Part 2",
+      "year": 2011,
+      "branch": "The Horcrux Hunt"
+     },
+     {
+      "id": "fb1",
+      "title": "Fantastic Beasts and Where to Find Them",
+      "year": 2016,
+      "branch": "Dumbledore and Grindelwald",
+      "why": "The prequels start five years after the last Harry Potter film."
+     },
+     {
+      "id": "fb2",
+      "title": "Fantastic Beasts: The Crimes of Grindelwald",
+      "year": 2018,
+      "branch": "Dumbledore and Grindelwald"
+     },
+     {
+      "id": "fb3",
+      "title": "Fantastic Beasts: The Secrets of Dumbledore",
+      "year": 2022,
+      "branch": "Dumbledore and Grindelwald"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order. The Fantastic Beasts films (1926 to 1932) come first, then Harry's seven years. The Harry Potter films never show a year on screen; the books date Harry's first year to 1991.",
+    "items": [
+     {
+      "id": "fb1",
+      "title": "Fantastic Beasts and Where to Find Them",
+      "year": 2016,
+      "branch": "Dumbledore and Grindelwald",
+      "setLabel": "1926, New York",
+      "why": "The earliest film: 65 years before Harry's first year in the books."
+     },
+     {
+      "id": "fb2",
+      "title": "Fantastic Beasts: The Crimes of Grindelwald",
+      "year": 2018,
+      "branch": "Dumbledore and Grindelwald",
+      "setLabel": "1927, London and Paris"
+     },
+     {
+      "id": "fb3",
+      "title": "Fantastic Beasts: The Secrets of Dumbledore",
+      "year": 2022,
+      "branch": "Dumbledore and Grindelwald",
+      "setLabel": "1932"
+     },
+     {
+      "id": "ps",
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "year": 2001,
+      "branch": "Harry at Hogwarts",
+      "setLabel": "Year 1 (1991 in the books)",
+      "why": "Story order jumps forward to Harry's first year here."
+     },
+     {
+      "id": "cos",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "year": 2002,
+      "branch": "Harry at Hogwarts",
+      "setLabel": "Year 2"
+     },
+     {
+      "id": "poa",
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "year": 2004,
+      "branch": "Harry at Hogwarts",
+      "setLabel": "Year 3"
+     },
+     {
+      "id": "gof",
+      "title": "Harry Potter and the Goblet of Fire",
+      "year": 2005,
+      "branch": "Harry at Hogwarts",
+      "setLabel": "Year 4"
+     },
+     {
+      "id": "ootp",
+      "title": "Harry Potter and the Order of the Phoenix",
+      "year": 2007,
+      "branch": "Harry at Hogwarts",
+      "setLabel": "Year 5"
+     },
+     {
+      "id": "hbp",
+      "title": "Harry Potter and the Half-Blood Prince",
+      "year": 2009,
+      "branch": "Harry at Hogwarts",
+      "setLabel": "Year 6"
+     },
+     {
+      "id": "dh1",
+      "title": "Harry Potter and the Deathly Hallows: Part 1",
+      "year": 2010,
+      "branch": "The Horcrux Hunt",
+      "setLabel": "Year 7"
+     },
+     {
+      "id": "dh2",
+      "title": "Harry Potter and the Deathly Hallows: Part 2",
+      "year": 2011,
+      "branch": "The Horcrux Hunt",
+      "setLabel": "Year 7, then 19 years later"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Harry Potter movies in?",
+    "a": "Release order works best: Sorcerer's Stone (2001), Chamber of Secrets (2002), Prisoner of Azkaban (2004), Goblet of Fire (2005), Order of the Phoenix (2007), Half-Blood Prince (2009), Deathly Hallows Part 1 (2010) and Part 2 (2011). Then watch the three Fantastic Beasts prequels: Where to Find Them (2016), The Crimes of Grindelwald (2018) and The Secrets of Dumbledore (2022)."
+   },
+   {
+    "q": "How many Harry Potter movies are there?",
+    "a": "Eight Harry Potter films, from Sorcerer's Stone (2001) to Deathly Hallows Part 2 (2011). With the three Fantastic Beasts prequels, the Wizarding World has 11 films."
+   },
+   {
+    "q": "Should I watch Fantastic Beasts before Harry Potter?",
+    "a": "Only if you want strict story order. Fantastic Beasts is set from 1926 to 1932, long before Harry is born, but it was made for people who have seen Harry Potter: it leans on Dumbledore's past, and its reveals mean more once you know where his story ends."
+   },
+   {
+    "q": "What is the chronological order of the Harry Potter movies?",
+    "a": "Fantastic Beasts and Where to Find Them (1926), The Crimes of Grindelwald (1927), The Secrets of Dumbledore (1932), then the eight Harry Potter films in release order, one per school year, with Deathly Hallows split into two parts."
+   },
+   {
+    "q": "Is Sorcerer's Stone the same as Philosopher's Stone?",
+    "a": "Yes. Harry Potter and the Philosopher's Stone is the original title; it was renamed Sorcerer's Stone in the United States. It is the same film."
+   },
+   {
+    "q": "Is there going to be a Fantastic Beasts 4?",
+    "a": "No fourth Fantastic Beasts film has been made, and none has been announced since The Secrets of Dumbledore in 2022. The prequels stop in 1932, years before Dumbledore's 1945 duel with Grindelwald."
+   },
+   {
+    "q": "Is Harry Potter and the Cursed Child a movie?",
+    "a": "No. It is a stage play that opened in 2016 and is set 19 years after Deathly Hallows, following Harry's son Albus. It has not been filmed. It is the only Harry Potter story where a Time-Turner really changes the past."
+   },
+   {
+    "q": "Is the HBO Harry Potter series connected to the movies?",
+    "a": "No. It is a new adaptation of the books with a new cast, starting again with Harry Potter and the Philosopher's Stone. HBO has set the first season for Christmas 2026."
+   }
+  ],
+  "trailers": {
+   "ps": {
+    "yt": "l91Km49W9qI",
+    "ch": "Harry Potter"
+   },
+   "cos": {
+    "yt": "nE11U5iBnH0",
+    "ch": "Harry Potter"
+   },
+   "poa": {
+    "yt": "OgLy1LgSdjM",
+    "ch": "Warner Bros. Rewind"
+   },
+   "gof": {
+    "yt": "80kuiBq95So",
+    "ch": "Harry Potter"
+   },
+   "ootp": {
+    "yt": "LLAaW1EgyY8",
+    "ch": "Harry Potter"
+   },
+   "hbp": {
+    "yt": "tAiy66Xrsz4",
+    "ch": "Harry Potter"
+   },
+   "dh1": {
+    "yt": "Su1LOpjvdZ4",
+    "ch": "Warner Bros."
+   },
+   "dh2": {
+    "yt": "mObK5XD8udk",
+    "ch": "Warner Bros."
+   },
+   "fb1": {
+    "yt": "Vso5o11LuGU",
+    "ch": "Warner Bros."
+   },
+   "fb2": {
+    "yt": "8bYBOVWLNIs",
+    "ch": "Warner Bros."
+   },
+   "fb3": {
+    "yt": "Y9dr2zw-TXQ",
+    "ch": "Warner Bros."
+   }
+  }
  }
 }
