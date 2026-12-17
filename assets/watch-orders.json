@@ -7315,5 +7315,397 @@
     "ch": "Warner Bros."
    }
   }
+ },
+ "halloween": {
+  "id": "halloween",
+  "intro": "Thirteen films and five timelines, all starting from the same night in 1978. You do not need all of them: the original and the 2018 trilogy make a complete four-film story, and every other branch is a side road you can take or skip.",
+  "orders": {
+   "first": {
+    "note": "Watch the original, then the 2018 trilogy, which is a direct sequel to it and ignores everything else. That is a complete story with an ending. If you want more, the original sequels and H20 are alternate futures from the same night, and Rob Zombie's films are a separate remake.",
+    "groups": [
+     {
+      "label": "Start here",
+      "items": [
+       {
+        "id": "h1978",
+        "title": "Halloween",
+        "year": 1978,
+        "branch": "The Night He Came Home",
+        "why": "Where everything starts: a babysitter, a mask and Halloween night in Haddonfield. <b>Every timeline except the remake keeps this film.</b>"
+       },
+       {
+        "id": "h2018",
+        "title": "Halloween (2018)",
+        "year": 2018,
+        "branch": "The 40 Year Timeline",
+        "why": "Forty years later, and a direct sequel to the original. It throws out every other sequel, so you need nothing else."
+       },
+       {
+        "id": "kills",
+        "title": "Halloween Kills",
+        "year": 2021,
+        "branch": "The 40 Year Timeline",
+        "why": "Picks up the same night. Haddonfield turns into a mob and Michael gets out of the fire."
+       },
+       {
+        "id": "ends",
+        "title": "Halloween Ends",
+        "year": 2022,
+        "branch": "The 40 Year Timeline",
+        "why": "Four years on, a new killer, and the last fight between Laurie and Michael in this timeline."
+       }
+      ]
+     },
+     {
+      "label": "The original sequels",
+      "items": [
+       {
+        "id": "h2",
+        "title": "Halloween II",
+        "year": 1981,
+        "branch": "The Night He Came Home",
+        "why": "Same night as the original, in the hospital. It adds the twist that Laurie is Michael's sister, which the Thorn and H20 timelines keep."
+       },
+       {
+        "id": "h4",
+        "title": "Halloween 4: The Return of Michael Myers",
+        "year": 1988,
+        "branch": "The Thorn Timeline",
+        "why": "Ten years later: Laurie has died and Michael hunts her daughter Jamie."
+       },
+       {
+        "id": "h5",
+        "title": "Halloween 5: The Revenge of Michael Myers",
+        "year": 1989,
+        "branch": "The Thorn Timeline",
+        "why": "One year later. Jamie and Michael share a psychic link, and a man in black appears."
+       },
+       {
+        "id": "curse",
+        "title": "Halloween: The Curse of Michael Myers",
+        "year": 1995,
+        "branch": "The Thorn Timeline",
+        "why": "The Cult of Thorn explains everything. Two versions exist, the theatrical cut and the Producer's Cut, with different endings."
+       }
+      ]
+     },
+     {
+      "label": "The H20 detour",
+      "items": [
+       {
+        "id": "h20",
+        "title": "Halloween H20: 20 Years Later",
+        "year": 1998,
+        "branch": "The H20 Timeline",
+        "why": "Watch it straight after Halloween II: it ignores Halloween 4 to 6. Laurie, twenty years on, faces Michael again."
+       },
+       {
+        "id": "res",
+        "title": "Halloween: Resurrection",
+        "year": 2002,
+        "branch": "The H20 Timeline",
+        "why": "Undoes H20's ending, then turns into a webcast in the Myers house. For completists."
+       }
+      ]
+     },
+     {
+      "label": "Anytime",
+      "items": [
+       {
+        "id": "h3",
+        "title": "Halloween III: Season of the Witch",
+        "year": 1982,
+        "branch": "Season of the Witch",
+        "why": "No Michael Myers at all: a standalone about killer Halloween masks. Watch it whenever you like, or skip it."
+       }
+      ]
+     },
+     {
+      "label": "The remake",
+      "items": [
+       {
+        "id": "rz1",
+        "title": "Halloween (2007)",
+        "year": 2007,
+        "branch": "Rob Zombie's Remake",
+        "why": "Rob Zombie's retelling, with half the film spent on Michael's childhood. A separate continuity."
+       },
+       {
+        "id": "rz2",
+        "title": "Halloween II (2009)",
+        "year": 2009,
+        "branch": "Rob Zombie's Remake",
+        "why": "Zombie's sequel. The theatrical cut and director's cut end differently."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "The order the films came out, 1978 to 2022. Expect the story to restart three times: H20 in 1998, Rob Zombie in 2007 and the 2018 trilogy.",
+    "groups": [],
+    "items": [
+     {
+      "id": "h1978",
+      "title": "Halloween",
+      "year": 1978,
+      "branch": "The Night He Came Home"
+     },
+     {
+      "id": "h2",
+      "title": "Halloween II",
+      "year": 1981,
+      "branch": "The Night He Came Home"
+     },
+     {
+      "id": "h3",
+      "title": "Halloween III: Season of the Witch",
+      "year": 1982,
+      "branch": "Season of the Witch"
+     },
+     {
+      "id": "h4",
+      "title": "Halloween 4: The Return of Michael Myers",
+      "year": 1988,
+      "branch": "The Thorn Timeline"
+     },
+     {
+      "id": "h5",
+      "title": "Halloween 5: The Revenge of Michael Myers",
+      "year": 1989,
+      "branch": "The Thorn Timeline"
+     },
+     {
+      "id": "curse",
+      "title": "Halloween: The Curse of Michael Myers",
+      "year": 1995,
+      "branch": "The Thorn Timeline"
+     },
+     {
+      "id": "h20",
+      "title": "Halloween H20: 20 Years Later",
+      "year": 1998,
+      "branch": "The H20 Timeline"
+     },
+     {
+      "id": "res",
+      "title": "Halloween: Resurrection",
+      "year": 2002,
+      "branch": "The H20 Timeline"
+     },
+     {
+      "id": "rz1",
+      "title": "Halloween (2007)",
+      "year": 2007,
+      "branch": "Rob Zombie's Remake"
+     },
+     {
+      "id": "rz2",
+      "title": "Halloween II (2009)",
+      "year": 2009,
+      "branch": "Rob Zombie's Remake"
+     },
+     {
+      "id": "h2018",
+      "title": "Halloween (2018)",
+      "year": 2018,
+      "branch": "The 40 Year Timeline"
+     },
+     {
+      "id": "kills",
+      "title": "Halloween Kills",
+      "year": 2021,
+      "branch": "The 40 Year Timeline"
+     },
+     {
+      "id": "ends",
+      "title": "Halloween Ends",
+      "year": 2022,
+      "branch": "The 40 Year Timeline"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order, one timeline at a time, since the timelines cannot be merged. The films never state a calendar year after 1978, so the labels give the gaps they do state.",
+    "groups": [],
+    "items": [
+     {
+      "id": "h1978",
+      "title": "Halloween",
+      "year": 1978,
+      "branch": "The Night He Came Home",
+      "setLabel": "Set 1963, then Halloween 1978"
+     },
+     {
+      "id": "h2",
+      "title": "Halloween II",
+      "year": 1981,
+      "branch": "The Night He Came Home",
+      "setLabel": "The same night, Halloween 1978"
+     },
+     {
+      "id": "h4",
+      "title": "Halloween 4: The Return of Michael Myers",
+      "year": 1988,
+      "branch": "The Thorn Timeline",
+      "setLabel": "Thorn timeline: ten years later"
+     },
+     {
+      "id": "h5",
+      "title": "Halloween 5: The Revenge of Michael Myers",
+      "year": 1989,
+      "branch": "The Thorn Timeline",
+      "setLabel": "Thorn timeline: one year later"
+     },
+     {
+      "id": "curse",
+      "title": "Halloween: The Curse of Michael Myers",
+      "year": 1995,
+      "branch": "The Thorn Timeline",
+      "setLabel": "Thorn timeline: six years later"
+     },
+     {
+      "id": "h20",
+      "title": "Halloween H20: 20 Years Later",
+      "year": 1998,
+      "branch": "The H20 Timeline",
+      "setLabel": "H20 timeline: 20 years after Halloween II",
+      "why": "Ignores Halloween 4 to 6: it follows on from Halloween II."
+     },
+     {
+      "id": "res",
+      "title": "Halloween: Resurrection",
+      "year": 2002,
+      "branch": "The H20 Timeline",
+      "setLabel": "H20 timeline: three years later, then one year on"
+     },
+     {
+      "id": "h2018",
+      "title": "Halloween (2018)",
+      "year": 2018,
+      "branch": "The 40 Year Timeline",
+      "setLabel": "40 Year timeline: forty years after 1978",
+      "why": "Ignores every sequel, Halloween II included: it follows on from the original."
+     },
+     {
+      "id": "kills",
+      "title": "Halloween Kills",
+      "year": 2021,
+      "branch": "The 40 Year Timeline",
+      "setLabel": "40 Year timeline: the same night"
+     },
+     {
+      "id": "ends",
+      "title": "Halloween Ends",
+      "year": 2022,
+      "branch": "The 40 Year Timeline",
+      "setLabel": "40 Year timeline: one year later, then four years after Kills"
+     },
+     {
+      "id": "rz1",
+      "title": "Halloween (2007)",
+      "year": 2007,
+      "branch": "Rob Zombie's Remake",
+      "setLabel": "Remake: Michael's childhood, then years later"
+     },
+     {
+      "id": "rz2",
+      "title": "Halloween II (2009)",
+      "year": 2009,
+      "branch": "Rob Zombie's Remake",
+      "setLabel": "Remake: after Halloween (2007)"
+     },
+     {
+      "id": "h3",
+      "title": "Halloween III: Season of the Witch",
+      "year": 1982,
+      "branch": "Season of the Witch",
+      "setLabel": "Standalone: the days before Halloween",
+      "why": "No Michael Myers, and no link to any other timeline."
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Halloween movies in?",
+    "a": "For a complete story, watch Halloween (1978), then Halloween (2018), Halloween Kills (2021) and Halloween Ends (2022). The 2018 trilogy is a direct sequel to the original and ignores every other sequel. After that, the original sequels (Halloween II, 4, 5 and The Curse of Michael Myers), the H20 timeline and Rob Zombie's remakes are alternate versions you can watch in any order."
+   },
+   {
+    "q": "How many Halloween movies are there?",
+    "a": "Thirteen, from Halloween (1978) to Halloween Ends (2022). Twelve feature Michael Myers; Halloween III: Season of the Witch (1982) does not."
+   },
+   {
+    "q": "How many Halloween timelines are there?",
+    "a": "Five: the Thorn timeline (Halloween, Halloween II, 4, 5 and The Curse of Michael Myers), the H20 timeline (Halloween, Halloween II, H20 and Resurrection), the 40 Year timeline (Halloween, Halloween 2018, Kills and Ends), Rob Zombie's remake (Halloween 2007 and Halloween II 2009), and Halloween III, which stands alone."
+   },
+   {
+    "q": "Do I need to watch Halloween III?",
+    "a": "No. Season of the Witch has nothing to do with Michael Myers. It was an attempt to turn Halloween into an anthology series, and no later film connects to it. It is worth watching on its own terms."
+   },
+   {
+    "q": "Is Laurie Strode Michael Myers' sister?",
+    "a": "It depends on the timeline. Halloween II (1981) reveals that she is, and the Thorn films, H20 and Rob Zombie's remakes keep that. The 2018 trilogy erases Halloween II, so in Halloween (2018), Kills and Ends they are not related."
+   },
+   {
+    "q": "Which Halloween movies does Halloween (2018) ignore?",
+    "a": "All of them except the original. Halloween (2018) is set forty years after the 1978 film and treats every sequel in between, including Halloween II, as if it never happened."
+   },
+   {
+    "q": "Is there a new Halloween movie coming?",
+    "a": "Nothing has been officially announced. In 2026, reports said a planned Halloween TV series had been shelved and that a new film was being eyed for the franchise's 50th anniversary in 2028, but there is no confirmed title, director or release date as of December 2026."
+   }
+  ],
+  "trailers": {
+   "h1978": {
+    "yt": "3JsrH8eUVOo",
+    "ch": "ScreamFactoryTV"
+   },
+   "h2": {
+    "yt": "W34hF0rsj94",
+    "ch": "Shout! Studios"
+   },
+   "h3": {
+    "yt": "kk8QJdD5ExE",
+    "ch": "Shout! Studios"
+   },
+   "h4": {
+    "yt": "27PbiWvVyUA",
+    "ch": "Arrow Video"
+   },
+   "h5": {
+    "yt": "ilHM_qpy-zM",
+    "ch": "Arrow Video"
+   },
+   "h20": {
+    "yt": "LKJCTI-967E",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "res": {
+    "yt": "_u7Zjym1KXk",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "rz1": {
+    "yt": "eeynaoD2mbQ",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "rz2": {
+    "yt": "fSPqbbjc0BE",
+    "ch": "Dimension Films"
+   },
+   "h2018": {
+    "yt": "ek1ePFp-nBI",
+    "ch": "Universal Pictures"
+   },
+   "kills": {
+    "yt": "hL6R3HmQfPc",
+    "ch": "Universal Pictures"
+   },
+   "ends": {
+    "yt": "i_mAWKyfj6c",
+    "ch": "Universal Pictures"
+   }
+  }
  }
 }

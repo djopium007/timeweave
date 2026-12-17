@@ -14454,6 +14454,703 @@ class Component extends DCLogic {
         "The HBO series is a restart, not a sequel: a new cast adapts the books from the beginning."
       ]
     },
+    halloween: {
+      "id": "halloween",
+      "title": "Halloween",
+      "accent": "#E07B1F",
+      "tagline": "Thirteen films, one night in 1978, and five timelines: three sequel lines that each keep a different set of films, a remake, and an anthology detour.",
+      "blurb": "Thirteen films that all start from one night in Haddonfield, then split into five timelines: the Thorn curse, H20, the 2018 trilogy, Rob Zombie's remake and the Michael-free Season of the Witch.",
+      "meta": "13 films · 6 branches",
+      "framing": "Halloween is not one story but five. Every Michael Myers timeline goes back to the same place: a six-year-old killing his sister in 1963 and coming home fifteen years later, on Halloween 1978. After that, each new era of sequels keeps the first film and throws out some of what came between. Halloween 4 to 6 keep Halloween II and add Laurie's daughter Jamie and a druid curse. H20 keeps Halloween II but erases 4 to 6. The 2018 trilogy keeps only the first film. Rob Zombie remade it from scratch, and Halloween III is a standalone with no Michael at all. The first branch is the shared night; the others are the futures that grow out of it.",
+      "forkLabel": "Halloween night, 1978 in Haddonfield",
+      "films": [
+        "Halloween (1978)",
+        "Halloween II (1981)",
+        "Halloween III: Season of the Witch (1982)",
+        "Halloween 4: The Return of Michael Myers (1988)",
+        "Halloween 5: The Revenge of Michael Myers (1989)",
+        "Halloween: The Curse of Michael Myers (1995)",
+        "Halloween H20: 20 Years Later (1998)",
+        "Halloween: Resurrection (2002)",
+        "Halloween (2007)",
+        "Halloween II (2009)",
+        "Halloween (2018)",
+        "Halloween Kills (2021)",
+        "Halloween Ends (2022)"
+      ],
+      "branches": [
+        {
+          "id": "b1",
+          "title": "The Night He Came Home",
+          "color": "#E07B1F",
+          "films": [
+            "Halloween (1978)",
+            "Halloween II (1981)"
+          ],
+          "summary": "The shared root: 1963, fifteen years at Smith's Grove, and Halloween night 1978. The Thorn, H20 and 2018 timelines all keep the first film; only the Thorn and H20 timelines keep Halloween II.",
+          "nodes": [
+            {
+              "era": "Halloween 1963",
+              "type": "death",
+              "text": "In Haddonfield, Illinois, six-year-old Michael Myers, dressed as a clown, stabs his teenage sister Judith to death in the family home.",
+              "tags": [
+                {
+                  "label": "Judith Myers",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1963 to 1978",
+              "type": "event",
+              "text": "Michael spends fifteen years at Smith's Grove Sanitarium without saying a word. His psychiatrist, Dr. Sam Loomis, comes to believe he is pure evil and must never be let out.",
+              "tags": [
+                {
+                  "label": "Dr. Loomis",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "October 30, 1978",
+              "type": "turning-point",
+              "text": "The night before Halloween, as Loomis and nurse Marion Chambers arrive to take him to a court hearing, Michael escapes, steals their car and heads home to Haddonfield.",
+              "tags": [
+                {
+                  "label": "Smith's Grove",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Halloween 1978",
+              "type": "death",
+              "text": "In a white mask and stolen coveralls, Michael stalks high-schooler Laurie Strode all day, then kills her friends Annie Brackett, Lynda and Lynda's boyfriend Bob that night.",
+              "tags": [
+                {
+                  "label": "The Shape",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Halloween 1978",
+              "type": "turning-point",
+              "text": "Babysitting Tommy Doyle and Lindsey Wallace, Laurie fights Michael off with a knitting needle, a coat hanger and his own knife. Loomis shoots him six times and he falls from the balcony, but when Loomis looks down the body is gone.",
+              "tags": [
+                {
+                  "label": "Laurie Strode",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Same night (Halloween II)",
+              "type": "turning-point",
+              "text": "Michael follows the wounded Laurie to Haddonfield Memorial Hospital and kills his way through the night staff. Marion tells Loomis the sealed secret: Laurie is Michael's younger sister, adopted by the Strodes.",
+              "tags": [
+                {
+                  "label": "Laurie is his sister",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Same night (Halloween II)",
+              "type": "death",
+              "text": "Laurie shoots Michael in both eyes. Loomis fills the operating room with gas and lights it, and both men are engulfed in the blast as Laurie is wheeled out alive.",
+              "tags": [
+                {
+                  "label": "The fire",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "After 1978",
+              "type": "paradox",
+              "text": "This is where the timelines split. The Thorn films and H20 keep Halloween II and the sister twist; the 2018 trilogy keeps only the first film; Rob Zombie remakes the story from scratch; Halloween III was never about Michael.",
+              "tags": [
+                {
+                  "label": "Timeline split",
+                  "kind": "paradox"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "title": "The Thorn Timeline",
+          "color": "#b07cff",
+          "films": [
+            "Halloween 4: The Return of Michael Myers",
+            "Halloween 5: The Revenge of Michael Myers",
+            "Halloween: The Curse of Michael Myers"
+          ],
+          "summary": "Halloween 4 to 6: Michael survives the fire, hunts Laurie's daughter Jamie, and turns out to be driven by a druid curse run by a cult.",
+          "nodes": [
+            {
+              "era": "Ten years later",
+              "type": "event",
+              "text": "Michael has been in a coma since the hospital fire. Laurie has died in a car accident, and her young daughter Jamie Lloyd lives with a foster family, the Carrutherses, and her foster sister Rachel.",
+              "tags": [
+                {
+                  "label": "Jamie Lloyd",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Ten years later, October 30",
+              "type": "turning-point",
+              "text": "During an ambulance transfer Michael hears that he has a niece, wakes, kills the crew and heads for Haddonfield. Loomis, scarred by the fire, comes after him."
+            },
+            {
+              "era": "Halloween, ten years later",
+              "type": "death",
+              "text": "Michael hunts Jamie across town, killing police officers, Sheriff Meeker's daughter Kelly and the armed locals who try to get Jamie out. Rachel runs him down with a truck, and police gunfire knocks him into an old mine shaft.",
+              "tags": [
+                {
+                  "label": "Mine shaft",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Same night",
+              "type": "paradox",
+              "text": "Jamie, in a clown costume like Michael's in 1963, attacks her foster mother with scissors. Loomis screams at the sight: the evil seems to have passed to her.",
+              "tags": [
+                {
+                  "label": "Jamie Lloyd",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "One year later",
+              "type": "event",
+              "text": "Michael washed down a river and was nursed by a hermit for a year. On the eve of Halloween he wakes, kills the hermit and goes back to work. Jamie, unable to speak in a children's clinic, now has a psychic link to him.",
+              "tags": [
+                {
+                  "label": "Psychic link",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "One year later",
+              "type": "death",
+              "text": "Michael kills Rachel and Jamie's friend Tina. A stranger in black, with the same thorn mark on his wrist as Michael, follows the killings.",
+              "tags": [
+                {
+                  "label": "Man in Black",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Halloween, one year later",
+              "type": "turning-point",
+              "text": "Loomis uses Jamie as bait at the old Myers house and beats Michael unconscious. Michael is locked in the police station, but the Man in Black attacks it and frees him.",
+              "tags": [
+                {
+                  "label": "Thorn mark",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Six years later",
+              "type": "death",
+              "text": "Jamie, now a teenager held by the Cult of Thorn (The Curse says it took her the night Michael was freed), gives birth. She escapes with the baby, hides him and calls a radio show for help. In the theatrical cut Michael catches her and kills her in a barn; in the Producer's Cut she survives that attack and dies later in hospital.",
+              "tags": [
+                {
+                  "label": "Jamie Lloyd",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Six years later",
+              "type": "event",
+              "text": "Tommy Doyle, the boy Laurie babysat in 1978 and now a grown man obsessed with Michael, finds the baby, Steven. Laurie's adoptive relatives, the Strodes, are living in the old Myers house, and Michael kills most of them; only Kara Strode and her son Danny survive.",
+              "tags": [
+                {
+                  "label": "Tommy Doyle",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Six years later",
+              "type": "turning-point",
+              "text": "The truth: Dr. Terence Wynn, head of Smith's Grove, is the Man in Black and leads the Cult of Thorn, a druid curse that drives Michael to kill his own bloodline. The cult wants Steven next.",
+              "tags": [
+                {
+                  "label": "Cult of Thorn",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Six years later",
+              "type": "resolution",
+              "text": "Theatrical cut: Michael turns on the cult and slaughters Wynn and his doctors, then Tommy injects him with a corrosive and beats him down and escapes with Kara and the children. Loomis goes back inside and only his scream is heard. The Producer's Cut ends differently: Tommy stops Michael with Thorn runes and Wynn passes the Thorn mark to Loomis. No sequel ever picked the story up.",
+              "tags": [
+                {
+                  "label": "Two cuts",
+                  "kind": "paradox"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "title": "The H20 Timeline",
+          "color": "#28d7e0",
+          "films": [
+            "Halloween H20: 20 Years Later",
+            "Halloween: Resurrection"
+          ],
+          "summary": "H20 ignores Halloween 4 to 6: Laurie faked her death, Michael finds her twenty years on, and Resurrection undoes her victory.",
+          "nodes": [
+            {
+              "era": "Twenty years later",
+              "type": "event",
+              "text": "There was no Jamie and no curse. Laurie faked her own death and lives in California as Keri Tate, headmistress of a private school, with her 17-year-old son John.",
+              "tags": [
+                {
+                  "label": "Keri Tate",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Twenty years later",
+              "type": "death",
+              "text": "Michael breaks into the home of Marion Chambers, Loomis's old colleague, who cared for Loomis until his death. He kills her and her teenage neighbor Jimmy and finds Laurie's new name in her files.",
+              "tags": [
+                {
+                  "label": "Marion Chambers",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Halloween, twenty years later",
+              "type": "death",
+              "text": "With the school emptied for a trip, Michael kills Laurie's boyfriend Will and John's friends Charlie and Sarah. Laurie gets John and his girlfriend Molly out, then goes back in after Michael.",
+              "tags": [
+                {
+                  "label": "Hillcrest Academy",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Halloween, twenty years later",
+              "type": "resolution",
+              "text": "Laurie stabs Michael, hijacks the coroner's van carrying his body, pins him against a tree and cuts off his head.",
+              "tags": [
+                {
+                  "label": "The beheading",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Resurrection's opening",
+              "type": "paradox",
+              "text": "Halloween: Resurrection reveals the beheaded man was a paramedic: Michael crushed his throat and swapped clothes and mask with him. Laurie, who killed an innocent man, is committed to a sanitarium.",
+              "tags": [
+                {
+                  "label": "Retcon",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Three years later",
+              "type": "death",
+              "text": "Michael comes for Laurie at the sanitarium. She lures him to a trap on the roof but stops to check it is really him under the mask; he pulls her over the edge, stabs her, and she falls.",
+              "tags": [
+                {
+                  "label": "Laurie Strode",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "One year later",
+              "type": "event",
+              "text": "Freddie Harris's internet company Dangertainment streams six college students spending Halloween night in the abandoned Myers house. Michael is home.",
+              "tags": [
+                {
+                  "label": "Dangertainment",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Same night",
+              "type": "resolution",
+              "text": "Freddie and student Sara Moyer survive, electrocute Michael and leave him in the burning garage. In the morgue, his eyes open."
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "title": "The 40 Year Timeline",
+          "color": "#ff2a1f",
+          "films": [
+            "Halloween (2018)",
+            "Halloween Kills",
+            "Halloween Ends"
+          ],
+          "summary": "The 2018 trilogy keeps only the first film: Michael was caught that night, Laurie is not his sister, and she spends forty years waiting for him.",
+          "nodes": [
+            {
+              "era": "1978 to 2018",
+              "type": "event",
+              "text": "Halloween II never happened. Michael was caught after the 1978 killings and locked up for forty years. Laurie is not his sister; the film calls that a story people made up.",
+              "tags": [
+                {
+                  "label": "No sister twist",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Forty years later",
+              "type": "event",
+              "text": "Laurie lives behind gates in a fortified, booby-trapped house. She lost custody of her daughter Karen when Karen was twelve; her granddaughter Allyson still tries to keep the family together.",
+              "tags": [
+                {
+                  "label": "Laurie's house",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "October 30, forty years later",
+              "type": "turning-point",
+              "text": "The night before Halloween, Michael's transfer bus from Smith's Grove crashes. He escapes, killing a father and son who stop at the crash, and heads for Haddonfield."
+            },
+            {
+              "era": "Halloween, forty years later",
+              "type": "death",
+              "text": "On Halloween he kills two true-crime podcasters to take his old mask back, then cuts through town. His psychiatrist, Dr. Sartain, turns out to want to watch him kill; Sartain stabs Deputy Hawkins and is then killed by Michael, who kills Allyson's father Ray outside Laurie's compound.",
+              "tags": [
+                {
+                  "label": "Dr. Sartain",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Halloween, forty years later",
+              "type": "turning-point",
+              "text": "Laurie, Karen and Allyson trap Michael in the basement of Laurie's house and set it on fire.",
+              "tags": [
+                {
+                  "label": "The trap",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Same night (Halloween Kills)",
+              "type": "death",
+              "text": "Firefighters break into the burning house and unknowingly free Michael, and he kills the whole crew. With Laurie and Hawkins in hospital, survivors of 1978, among them Tommy Doyle, Lindsey Wallace and Marion Chambers, rally the town under the cry \"Evil dies tonight\".",
+              "tags": [
+                {
+                  "label": "Evil dies tonight",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Same night",
+              "type": "death",
+              "text": "The mob hunts down the wrong man, an escaped Smith's Grove patient who jumps to his death, while Michael kills Marion, Lonnie Elam, Lonnie's son Cameron and more.",
+              "tags": [
+                {
+                  "label": "The mob",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Same night",
+              "type": "death",
+              "text": "Karen takes Michael's mask and uses it to lure him into the mob, and they beat and stab him. He gets back up, kills everyone around him including Tommy, then kills Karen in Judith's old bedroom.",
+              "tags": [
+                {
+                  "label": "Karen",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "One year later",
+              "type": "event",
+              "text": "Babysitter Corey Cunningham is blamed when the boy he is watching, Jeremy, falls to his death. He is cleared in court, but Haddonfield treats him as a monster.",
+              "tags": [
+                {
+                  "label": "Corey Cunningham",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Four years after Kills",
+              "type": "turning-point",
+              "text": "Michael has not been seen since. Laurie lives with Allyson, is writing a memoir and is getting close to Deputy Hawkins, and Allyson starts dating Corey. Bullies throw Corey off a bridge, and Michael drags him into the sewers and lets him go. Corey starts killing too.",
+              "tags": [
+                {
+                  "label": "Corey Cunningham",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Halloween, four years after Kills",
+              "type": "death",
+              "text": "Corey takes Michael's mask and comes for Laurie, then stabs himself in the neck so she will be blamed. Michael kills Corey and takes the mask back.",
+              "tags": [
+                {
+                  "label": "Corey Cunningham",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Halloween, four years after Kills",
+              "type": "resolution",
+              "text": "Laurie and Allyson kill Michael in Laurie's kitchen: Allyson breaks his arm and Laurie cuts his throat. The town follows his body to the scrapyard, where Laurie pushes it into an industrial shredder.",
+              "tags": [
+                {
+                  "label": "The shredder",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "title": "Rob Zombie's Remake",
+          "color": "#39d98a",
+          "films": [
+            "Halloween (2007)",
+            "Halloween II (2009)"
+          ],
+          "summary": "A separate reboot that spends half its first film on Michael's childhood and keeps Laurie as his baby sister.",
+          "nodes": [
+            {
+              "era": "Michael's childhood",
+              "type": "death",
+              "text": "Ten-year-old Michael grows up in an abusive home and is bullied at school. On Halloween he kills a school bully, then that night kills his mother's boyfriend Ronnie, his sister Judith and her boyfriend. His baby sister, Boo, is spared.",
+              "tags": [
+                {
+                  "label": "Young Michael",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Smith's Grove",
+              "type": "death",
+              "text": "Under Dr. Loomis, Michael stops speaking and hides behind homemade masks. After he kills a nurse, his mother Deborah kills herself.",
+              "tags": [
+                {
+                  "label": "Deborah Myers",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Years later",
+              "type": "turning-point",
+              "text": "Adult Michael escapes, killing staff on the way, and comes home looking for Boo, now Laurie Strode, raised by an adoptive family that never told her. He kills her adoptive parents, her friend Lynda and Lynda's boyfriend Bob, and badly wounds Annie.",
+              "tags": [
+                {
+                  "label": "Laurie is Boo",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Halloween",
+              "type": "resolution",
+              "text": "Laurie ends the first film by shooting Michael in the head with Loomis's gun."
+            },
+            {
+              "era": "Halloween II (2009)",
+              "type": "event",
+              "text": "Laurie lives with Annie and Sheriff Brackett, wrecked by trauma, until Loomis's new book tells the world she is Michael's sister. Michael, following visions of his dead mother, heads back to Haddonfield.",
+              "tags": [
+                {
+                  "label": "Visions",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Halloween II (2009)",
+              "type": "death",
+              "text": "Michael kills Annie, then Loomis, and police gun Michael down. In the theatrical cut Laurie finishes him with his own knife.",
+              "tags": [
+                {
+                  "label": "Dr. Loomis",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Halloween II (2009)",
+              "type": "resolution",
+              "text": "The theatrical cut ends with Laurie in a psychiatric ward, smiling at a vision of her mother. The director's cut ends with Laurie walking out in Michael's mask and being shot by police.",
+              "tags": [
+                {
+                  "label": "Two cuts",
+                  "kind": "paradox"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "title": "Season of the Witch",
+          "color": "#ffb02e",
+          "films": [
+            "Halloween III: Season of the Witch"
+          ],
+          "summary": "The anthology experiment: no Michael Myers, no Laurie, just a toy company with a plan for Halloween night.",
+          "nodes": [
+            {
+              "era": "Days before Halloween",
+              "type": "event",
+              "text": "Halloween III was meant to turn the series into an anthology. In its world, the 1978 Halloween is just a film, seen in a TV ad.",
+              "tags": [
+                {
+                  "label": "No Michael",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Days before Halloween",
+              "type": "death",
+              "text": "A shop owner clutching a Silver Shamrock mask is murdered in hospital. Dr. Dan Challis and the man's daughter Ellie follow the trail to the company town of Santa Mira, California.",
+              "tags": [
+                {
+                  "label": "Silver Shamrock",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Halloween",
+              "type": "turning-point",
+              "text": "Mask maker Conal Cochran has stolen a stone from Stonehenge and put pieces of it into chips in millions of masks. When the Silver Shamrock ad airs on Halloween night, the masks will kill the children wearing them.",
+              "tags": [
+                {
+                  "label": "Conal Cochran",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Halloween night",
+              "type": "resolution",
+              "text": "Dan learns Ellie has been replaced by an android, plays the commercial in the factory to blow it up with Cochran inside, and phones the TV networks. Two pull the ad, one does not, and the film ends on him screaming for them to stop it.",
+              "tags": [
+                {
+                  "label": "The ad airs",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "Michael Myers",
+          "role": "The Shape: silent, masked, nearly unkillable. Laurie's brother in the Thorn, H20 and Zombie films; a stranger who chose her in the 2018 trilogy.",
+          "color": "#E07B1F"
+        },
+        {
+          "name": "Laurie Strode",
+          "role": "The babysitter who survived 1978. Dies in a car crash (Thorn), on a rooftop (Resurrection), or lives to kill Michael herself (2018 trilogy).",
+          "color": "#ff2a1f"
+        },
+        {
+          "name": "Dr. Sam Loomis",
+          "role": "Michael's psychiatrist and hunter through the original timelines; his fate in The Curse depends on which cut you watch, and H20 says he has since died.",
+          "color": "#28d7e0"
+        },
+        {
+          "name": "Jamie Lloyd",
+          "role": "Laurie's daughter and Michael's niece in Halloween 4 to 6; psychically linked to him, killed in The Curse.",
+          "color": "#b07cff"
+        },
+        {
+          "name": "Tommy Doyle",
+          "role": "The boy Laurie babysat in 1978. Grows up to fight the Cult of Thorn in The Curse, and to lead the mob in Halloween Kills.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Karen and Allyson",
+          "role": "Laurie's daughter and granddaughter in the 2018 trilogy. Karen dies in Kills; Allyson helps end Michael.",
+          "color": "#ff7a6b"
+        },
+        {
+          "name": "Corey Cunningham",
+          "role": "Halloween Ends' outcast babysitter who becomes Michael's heir until Michael takes the mask back.",
+          "color": "#9aa6b6"
+        },
+        {
+          "name": "Dr. Terence Wynn",
+          "role": "Head of Smith's Grove, secretly the Man in Black and leader of the Cult of Thorn; killed by Michael in the theatrical cut.",
+          "color": "#b07cff"
+        }
+      ],
+      "items": [
+        {
+          "name": "The mask",
+          "desc": "The pale, blank face Michael keeps coming back for. In the 2018 timeline he kills two podcasters to get it back; in Ends, Laurie pulls it off before the town shreds his body."
+        },
+        {
+          "name": "Smith's Grove Sanitarium",
+          "desc": "Where Michael was held for fifteen years before 1978 and, in the 2018 timeline, for forty years after; the Cult of Thorn's base in The Curse."
+        },
+        {
+          "name": "The Thorn mark",
+          "desc": "The druid symbol on Michael's wrist and the Man in Black's, tying him to the cult's curse."
+        },
+        {
+          "name": "Laurie's house",
+          "desc": "A gated, booby-trapped compound built to kill Michael; in Halloween (2018) it burns with him trapped inside, but he walks out."
+        },
+        {
+          "name": "Silver Shamrock masks",
+          "desc": "Halloween III's novelty masks, each carrying a chip with a fragment of Stonehenge."
+        }
+      ],
+      "themes": [
+        "Is Laurie Michael's sister? Yes in Halloween II, the Thorn films, H20 and Rob Zombie's remakes. No in the 2018 trilogy, which wipes out Halloween II.",
+        "The Thorn, H20 and 2018 timelines all keep the same night of 1978 and throw out a different set of sequels, which lets a new Halloween film start over without remaking the original. Rob Zombie remade it instead.",
+        "Halloween: The Curse of Michael Myers exists in two versions. The theatrical cut and the Producer's Cut split from Jamie's death onward and end the Thorn story differently.",
+        "Disputed: H20 was made to ignore Halloween 4 to 6, but some fans fit them together, since Laurie faking her death squares with Halloween 4's report that she died.",
+        "Next: in 2026 a planned Halloween TV series was reportedly shelved, and a new film was reportedly being eyed for the 50th anniversary in 2028. No new film or date has been officially announced."
+      ]
+    },
   };
 
   comingSoon = [
@@ -14461,7 +15158,6 @@ class Component extends DCLogic {
     { id:'avatar', title:'Avatar', accent:'#29A3C9', tagline:'Decades on Pandora as the saga expands sequel by sequel.', meta:'3 films · decade jumps' },
     { id:'jurassic', title:'Jurassic Park', accent:'#C8860D', tagline:'A park that keeps reopening across a sprawling dinosaur saga.', meta:'7 films · park & world eras' },
     { id:'monsterverse', title:'MonsterVerse', accent:'#2E8FA0', tagline:'Godzilla and Kong collide in one shared monster timeline.', meta:'Shared universe · Titans' },
-    { id:'halloween', title:'Halloween', accent:'#E07B1F', tagline:'Multiple competing continuities reboot the same slasher night.', meta:'13 films · several timelines' },
     { id:'mib', title:'Men in Black', accent:'#5A6B8C', tagline:'Alien cover-ups and a time-jump that rewrites the past.', meta:'4 films · time-jump branch' },
     { id:'middleearth', title:'Middle-earth', accent:'#E8C15A', tagline:'Three ages, from the forging of the Rings to the War of the Ring.', meta:'7 films · 1 series · 3 ages' },
     { id:'pirates', title:'Pirates of the Caribbean', accent:'#2BB3A3', tagline:'Cursed crews, a ten-year bargain and a flashback that rewrites Jack.', meta:'5 films · curses & time-skips' },
@@ -14800,7 +15496,7 @@ class Component extends DCLogic {
   };
 
   // ---------- watch order ----------
-  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond','wizarding'];
+  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond','wizarding','halloween'];
   WO_NOUN = { dune: 'read and watch' };
   WO_NOUN_TITLE = { dune: 'Read and Watch' };
   // Public URL slugs: the searched phrase (Ahrefs US, keywords/ CSV), lowercase + hyphens.
@@ -14831,6 +15527,7 @@ class Component extends DCLogic {
     fast:         { wo: 'fast-and-furious-movies-in-order',   map: 'fast-and-furious-timeline' },
     bond:         { wo: 'james-bond-movies-in-order',         map: 'james-bond-timeline' },
     wizarding:    { wo: 'harry-potter-movies-in-order',       map: 'harry-potter-timeline' },
+    halloween:    { wo: 'halloween-movies-in-order',          map: 'halloween-timeline' },
   };
   woPath = (id) => { const s = this.SLUGS[id]; return s && s.wo ? '/' + s.wo : '/'; };
   mapPath = (id) => { const s = this.SLUGS[id]; return s && s.map ? '/' + s.map : '/timeline'; };
@@ -14862,7 +15559,7 @@ class Component extends DCLogic {
     if (this.state.woData || this.state.woLoading) return;
     this.setState({ woLoading: true });
     try {
-      const res = await fetch('/assets/watch-orders.json?v=f40431269f');
+      const res = await fetch('/assets/watch-orders.json?v=d04dd682ba');
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const json = await res.json();
       this.setState({ woData: json, woLoading: false });
@@ -15632,7 +16329,7 @@ class Component extends DCLogic {
     starwars: 'stars', startrek: 'stars', alien: 'stars', dune: 'stars', marvel: 'stars', dc: 'stars',
     conjuring: 'mist', twilight: 'mist', predator: 'mist', apes: 'mist',
     fast: 'speed', johnwick: 'speed', bourne: 'speed', rambo: 'speed', bond: 'speed',
-    wizarding: 'mist',
+    wizarding: 'mist', halloween: 'mist',
   };
   initMotion = () => {
     if (this._moObs || typeof MutationObserver === 'undefined' || typeof IntersectionObserver === 'undefined') return;

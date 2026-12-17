@@ -1,7 +1,7 @@
 {
  "/": {
-  "fp": "289b553dc58d9dd9",
-  "lastmod": "2026-12-15"
+  "fp": "b0b9e2a7202b29f4",
+  "lastmod": "2026-12-17"
  },
  "/queue": {
   "fp": "805140cf5a699781",
@@ -107,6 +107,10 @@
   "fp": "6e9e6c02f3b188c4",
   "lastmod": "2026-12-15"
  },
+ "/halloween-movies-in-order": {
+  "fp": "fa829bd092e0171d",
+  "lastmod": "2026-12-17"
+ },
  "/terminator-timeline": {
   "fp": "84401ce0b2fc51e8",
   "lastmod": "2026-11-08"
@@ -199,6 +203,10 @@
   "fp": "67f2bccbd942a1b9",
   "lastmod": "2026-12-15"
  },
+ "/halloween-timeline": {
+  "fp": "50c6ac2f91882624",
+  "lastmod": "2026-12-17"
+ },
  "/posters/die-hard": {
   "fp": "e176adaac4d6ae2f",
   "lastmod": "2026-11-08"
@@ -252,8 +260,8 @@
   "lastmod": "2026-11-08"
  },
  "/all-franchises": {
-  "fp": "fc26acabe96afc99",
-  "lastmod": "2026-12-15"
+  "fp": "e7c3f2c76887413a",
+  "lastmod": "2026-12-17"
  },
  "/print-guide": {
   "fp": "8ecddf270ab0bf95",
