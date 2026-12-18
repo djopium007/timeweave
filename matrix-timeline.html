@@ -857,6 +857,22 @@
           <sc-if value="{{ hasWatchOrder }}" hint-placeholder-val="{{ true }}">
             <a href="{{ watchOrderHref }}" onclick="{{ goWatchOrder }}" style="{{ watchOrderBtnStyle }}" style-hover="border-color:rgba(255,255,255,0.4);color:#fff;">▶ {{ watchOrderBtnLabel }}</a>
           </sc-if>
+          <sc-if value="{{ listen.has }}" hint-placeholder-val="{{ false }}">
+            <div style="{{ listen.boxStyle }}">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#9DB0C4;">Listen · {{ listen.mins }} min</div>
+              <div style="margin-top:6px;font-family:'Oswald',sans-serif;font-weight:500;font-size:clamp(18px,2.4vw,22px);line-height:1.2;color:#E9EDF3;">{{ listen.title }}</div>
+              <p style="margin:6px 0 0;color:#A9B4C2;font-size:14.5px;line-height:1.55;text-wrap:pretty;">{{ listen.sub }}</p>
+              <audio id="ro-listen" controls="controls" preload="none" src="{{ listen.src }}" style="display:block;width:100%;margin-top:14px;color-scheme:dark;"></audio>
+              <details style="margin-top:12px;">
+                <summary style="cursor:pointer;color:#9DB0C4;font-family:'DM Sans',sans-serif;font-size:13.5px;">Jump to a chapter</summary>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+                  <sc-for list="{{ listen.chapters }}" as="c" hint-placeholder-count="3">
+                    <button onclick="{{ c.onClick }}" style="padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,0.12);background:rgba(255,255,255,0.03);color:#C9D3DE;font-family:'DM Sans',sans-serif;font-size:13px;cursor:pointer;" style-hover="border-color:rgba(255,255,255,0.35);color:#fff;">{{ c.time }} · {{ c.label }}</button>
+                  </sc-for>
+                </div>
+              </details>
+            </div>
+          </sc-if>
         </div>
       </div>
 
@@ -1778,6 +1794,22 @@
       <p style="margin:16px 0 0;color:#A9B4C2;font-size:16px;line-height:1.62;max-width:64ch;text-wrap:pretty;">{{ wo.intro }}</p>
 
       <div><a href="{{ wo.mapHref }}" onclick="{{ wo.onOpenMap }}" title="{{ wo.mapTitle }}" style="{{ wo.mapLinkStyle }}" style-hover="border-color:rgba(255,255,255,0.34);color:#fff;">{{ wo.mapLinkLabel }}</a></div>
+      <div style="max-width:64ch;"><sc-if value="{{ listen.has }}" hint-placeholder-val="{{ false }}">
+            <div style="{{ listen.boxStyle }}">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#9DB0C4;">Listen · {{ listen.mins }} min</div>
+              <div style="margin-top:6px;font-family:'Oswald',sans-serif;font-weight:500;font-size:clamp(18px,2.4vw,22px);line-height:1.2;color:#E9EDF3;">{{ listen.title }}</div>
+              <p style="margin:6px 0 0;color:#A9B4C2;font-size:14.5px;line-height:1.55;text-wrap:pretty;">{{ listen.sub }}</p>
+              <audio id="ro-listen" controls="controls" preload="none" src="{{ listen.src }}" style="display:block;width:100%;margin-top:14px;color-scheme:dark;"></audio>
+              <details style="margin-top:12px;">
+                <summary style="cursor:pointer;color:#9DB0C4;font-family:'DM Sans',sans-serif;font-size:13.5px;">Jump to a chapter</summary>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+                  <sc-for list="{{ listen.chapters }}" as="c" hint-placeholder-count="3">
+                    <button onclick="{{ c.onClick }}" style="padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,0.12);background:rgba(255,255,255,0.03);color:#C9D3DE;font-family:'DM Sans',sans-serif;font-size:13px;cursor:pointer;" style-hover="border-color:rgba(255,255,255,0.35);color:#fff;">{{ c.time }} · {{ c.label }}</button>
+                  </sc-for>
+                </div>
+              </details>
+            </div>
+          </sc-if></div>
 
       <div style="display:inline-flex;flex-wrap:wrap;gap:4px;margin-top:30px;padding:5px;border:1px solid rgba(255,255,255,0.1);border-radius:999px;background:rgba(255,255,255,0.03);">
         <sc-for list="{{ wo.tabs }}" as="t" hint-placeholder-count="3">
@@ -15566,6 +15598,24 @@ class Component extends DCLogic {
   mapName = (id) => { const f = this.data[id]; return f ? (this.MAP_KW[id] || f.title + ' Timeline Explained') : null; };
   WO_KEY = 'reelorder_watched_';
   hasWatchOrder = (id) => this.WO_IDS.indexOf(id) >= 0;
+  // Narrated audio recaps (assets/audio/). Add an id here to give that franchise's map + watch-order pages a player.
+  AUDIO = {"marvel": {"src": "/assets/audio/mcu-story-so-far.mp3", "mins": 14, "title": "The MCU story so far, narrated", "sub": "A spoken walk through the whole timeline, from the Infinity Stones to the eve of Avengers: Doomsday, with no Doomsday spoilers. Computer narration, about 14 minutes, made for the drive to the cinema.", "chapters": [{"t": 0.0, "label": "Intro"}, {"t": 53.7, "label": "Before the beginning"}, {"t": 147.4, "label": "1940s to 1995"}, {"t": 235.7, "label": "2008 to 2016"}, {"t": 338.2, "label": "Infinity War and Endgame"}, {"t": 414.4, "label": "The TVA and the multiverse"}, {"t": 497.4, "label": "After the Blip"}, {"t": 597.9, "label": "Thunderbolts and First Steps"}, {"t": 696.4, "label": "Brand New Day"}, {"t": 746.5, "label": "Going into Doomsday"}]}};
+  buildListen = (id) => {
+    const a = this.AUDIO[id];
+    if (!a) return { has: false, chapters: [] };
+    const acc = (this.data[id] || {}).accent || '#FF2A1F';
+    const fmt = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+    return {
+      has: true, src: a.src, mins: a.mins, title: a.title, sub: a.sub,
+      boxStyle: 'margin-top:18px;padding:16px 18px;border-radius:14px;border:1px solid ' + acc + '55;background:linear-gradient(180deg,' + acc + '14,rgba(13,15,20,0.6));max-width:640px;',
+      chapters: a.chapters.map((c) => ({ time: fmt(c.t), label: c.label, onClick: () => {
+        const el = document.getElementById('ro-listen');
+        if (!el) return;
+        const go = () => { try { el.currentTime = c.t; } catch (_) {} const p = el.play(); if (p && p.catch) p.catch(() => {}); };
+        if (el.readyState >= 1) go(); else { el.preload = 'auto'; el.addEventListener('loadedmetadata', go, { once: true }); el.load(); }
+      } })),
+    };
+  };
   loadWatchOrders = async () => {
     if (this.state.woData || this.state.woLoading) return;
     this.setState({ woLoading: true });
@@ -17565,6 +17615,7 @@ class Component extends DCLogic {
       },
       // queue
       isWatchOrder: s.screen === 'watchOrder', wo: this.buildWO(s),
+      listen: this.buildListen(s.activeId),
       watchOrderBtnLabel: (this.woName(s.activeId) || 'Watch order') + ' \u2192',
       watchOrderHref: this.woPath(s.activeId),
       watchOrderBtnStyle: "text-decoration:none;display:inline-flex;align-items:center;gap:9px;margin-top:16px;padding:10px 17px;border-radius:999px;border:1px solid " + ((this.data[s.activeId]||{}).accent || '#FF2A1F') + "66;background:" + ((this.data[s.activeId]||{}).accent || '#FF2A1F') + "14;color:#D2D9E2;font-family:'DM Sans',sans-serif;font-weight:600;font-size:14px;cursor:pointer;transition:all .16s ease;",
