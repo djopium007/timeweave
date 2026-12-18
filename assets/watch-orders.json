@@ -7707,5 +7707,397 @@
     "ch": "Universal Pictures"
    }
   }
+ },
+ "middleearth": {
+  "id": "middleearth",
+  "intro": "Six Peter Jackson films, an anime prequel, a TV series and three older animated films. You only need the six: The Lord of the Rings trilogy, then The Hobbit. Everything else adds older history or tells the story a different way.",
+  "orders": {
+   "first": {
+    "note": "Start with The Lord of the Rings in the order it came out, the way most people met it. Then go back to The Hobbit, which was made later as a prequel. The War of the Rohirrim and Amazon's series fill in older history, and the 1970s animated films are separate versions you can skip.",
+    "groups": [
+     {
+      "label": "Start here",
+      "items": [
+       {
+        "id": "fotr",
+        "title": "The Lord of the Rings: The Fellowship of the Ring",
+        "year": 2001,
+        "branch": "The War of the Ring",
+        "why": "Bilbo leaves Frodo a ring that turns out to be <b>the One Ring</b>, and nine companions set out to destroy it. The prologue tells you the history you need."
+       },
+       {
+        "id": "ttt",
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": 2002,
+        "branch": "The War of the Ring",
+        "why": "The Fellowship is broken into three stories: Frodo and Sam with Gollum, Merry and Pippin with the Ents, and the battle at Helm's Deep."
+       },
+       {
+        "id": "rotk",
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": 2003,
+        "branch": "The War of the Ring",
+        "why": "Minas Tirith, the Pelennor Fields and Mount Doom. <b>The story ends here.</b>"
+       }
+      ]
+     },
+     {
+      "label": "Then go back sixty years",
+      "items": [
+       {
+        "id": "auj",
+        "title": "The Hobbit: An Unexpected Journey",
+        "year": 2012,
+        "branch": "The Quest for Erebor",
+        "why": "A prequel trilogy made a decade later. Bilbo joins thirteen dwarves, and this is where he finds the Ring."
+       },
+       {
+        "id": "dos",
+        "title": "The Hobbit: The Desolation of Smaug",
+        "year": 2013,
+        "branch": "The Quest for Erebor",
+        "why": "Mirkwood, Lake-town and Smaug, while Gandalf discovers who the Necromancer really is."
+       },
+       {
+        "id": "bofa",
+        "title": "The Hobbit: The Battle of the Five Armies",
+        "year": 2014,
+        "branch": "The Quest for Erebor",
+        "why": "Smaug's fall and the battle for the Mountain. It ends where The Fellowship of the Ring begins."
+       }
+      ]
+     },
+     {
+      "label": "Older history",
+      "items": [
+       {
+        "id": "rohirrim",
+        "title": "The Lord of the Rings: The War of the Rohirrim",
+        "year": 2024,
+        "branch": "Helm Hammerhand’s War",
+        "why": "An anime about the king Helm's Deep is named after, <b>long before The Hobbit</b>. Narrated by Éowyn, and fine to watch on its own."
+       },
+       {
+        "id": "rop1",
+        "title": "The Rings of Power: Season 1",
+        "year": 2022,
+        "kind": "tv",
+        "branch": "The Second Age on Prime Video",
+        "why": "Amazon's series, thousands of years earlier: Galadriel hunts Sauron and the first rings are forged. <b>A separate continuity</b> from the films."
+       },
+       {
+        "id": "rop2",
+        "title": "The Rings of Power: Season 2",
+        "year": 2024,
+        "kind": "tv",
+        "branch": "The Second Age on Prime Video",
+        "why": "Sauron, disguised as Annatar, has the Seven and the Nine made, and Eregion falls."
+       },
+       {
+        "id": "rop3",
+        "title": "The Rings of Power: Season 3",
+        "year": 2026,
+        "kind": "tv",
+        "branch": "The Second Age on Prime Video",
+        "why": "Several years on, at the height of the War of the Elves and Sauron. Premiered in November 2026."
+       }
+      ]
+     },
+     {
+      "label": "Optional: the animated films",
+      "items": [
+       {
+        "id": "hobbit77",
+        "title": "The Hobbit (animated)",
+        "year": 1977,
+        "branch": "The Animated Middle-earth",
+        "why": "Rankin/Bass's TV film tells the whole of The Hobbit in one short film."
+       },
+       {
+        "id": "lotr78",
+        "title": "The Lord of the Rings (animated)",
+        "year": 1978,
+        "branch": "The Animated Middle-earth",
+        "why": "Ralph Bakshi's half of the story, ending after Helm's Deep. <b>The second part was never made.</b>"
+       },
+       {
+        "id": "rotk80",
+        "title": "The Return of the King (animated)",
+        "year": 1980,
+        "branch": "The Animated Middle-earth",
+        "why": "Rankin/Bass's own ending, made as a follow-up to their Hobbit rather than to Bakshi's film."
+       }
+      ]
+     }
+    ]
+   },
+   "release": {
+    "note": "The order they came out, 1977 to 2026: the animated films, Peter Jackson's six films, then Amazon's series and The War of the Rohirrim.",
+    "groups": [],
+    "items": [
+     {
+      "id": "hobbit77",
+      "title": "The Hobbit (animated)",
+      "year": 1977,
+      "branch": "The Animated Middle-earth"
+     },
+     {
+      "id": "lotr78",
+      "title": "The Lord of the Rings (animated)",
+      "year": 1978,
+      "branch": "The Animated Middle-earth"
+     },
+     {
+      "id": "rotk80",
+      "title": "The Return of the King (animated)",
+      "year": 1980,
+      "branch": "The Animated Middle-earth"
+     },
+     {
+      "id": "fotr",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "branch": "The War of the Ring"
+     },
+     {
+      "id": "ttt",
+      "title": "The Lord of the Rings: The Two Towers",
+      "year": 2002,
+      "branch": "The War of the Ring"
+     },
+     {
+      "id": "rotk",
+      "title": "The Lord of the Rings: The Return of the King",
+      "year": 2003,
+      "branch": "The War of the Ring"
+     },
+     {
+      "id": "auj",
+      "title": "The Hobbit: An Unexpected Journey",
+      "year": 2012,
+      "branch": "The Quest for Erebor"
+     },
+     {
+      "id": "dos",
+      "title": "The Hobbit: The Desolation of Smaug",
+      "year": 2013,
+      "branch": "The Quest for Erebor"
+     },
+     {
+      "id": "bofa",
+      "title": "The Hobbit: The Battle of the Five Armies",
+      "year": 2014,
+      "branch": "The Quest for Erebor"
+     },
+     {
+      "id": "rop1",
+      "title": "The Rings of Power: Season 1",
+      "year": 2022,
+      "kind": "tv",
+      "branch": "The Second Age on Prime Video"
+     },
+     {
+      "id": "rop2",
+      "title": "The Rings of Power: Season 2",
+      "year": 2024,
+      "kind": "tv",
+      "branch": "The Second Age on Prime Video",
+      "why": "Season 2 streamed from August 2024; The War of the Rohirrim reached cinemas that December."
+     },
+     {
+      "id": "rohirrim",
+      "title": "The Lord of the Rings: The War of the Rohirrim",
+      "year": 2024,
+      "branch": "Helm Hammerhand’s War"
+     },
+     {
+      "id": "rop3",
+      "title": "The Rings of Power: Season 3",
+      "year": 2026,
+      "kind": "tv",
+      "branch": "The Second Age on Prime Video"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order. The films rarely give a calendar year, so the labels use the gaps they do state, with Tolkien's appendix dates only where noted. The Rings of Power is a separate continuity, and the animated films are their own versions, listed last.",
+    "groups": [],
+    "items": [
+     {
+      "id": "rop1",
+      "title": "The Rings of Power: Season 1",
+      "year": 2022,
+      "kind": "tv",
+      "branch": "The Second Age on Prime Video",
+      "setLabel": "The Second Age, thousands of years before The Hobbit"
+     },
+     {
+      "id": "rop2",
+      "title": "The Rings of Power: Season 2",
+      "year": 2024,
+      "kind": "tv",
+      "branch": "The Second Age on Prime Video",
+      "setLabel": "The Second Age, after season 1"
+     },
+     {
+      "id": "rop3",
+      "title": "The Rings of Power: Season 3",
+      "year": 2026,
+      "kind": "tv",
+      "branch": "The Second Age on Prime Video",
+      "setLabel": "Several years after season 2"
+     },
+     {
+      "id": "rohirrim",
+      "title": "The Lord of the Rings: The War of the Rohirrim",
+      "year": 2024,
+      "branch": "Helm Hammerhand’s War",
+      "setLabel": "Long before The Hobbit (183 years before it, by Tolkien's appendices)",
+      "why": "Warner's marketing says 183 years before the trilogy; Tolkien's appendices put Helm's war 183 years before <b>The Hobbit</b>."
+     },
+     {
+      "id": "auj",
+      "title": "The Hobbit: An Unexpected Journey",
+      "year": 2012,
+      "branch": "The Quest for Erebor",
+      "setLabel": "Sixty years before The Fellowship of the Ring",
+      "why": "Opens on Bilbo's 111th birthday, the same day The Fellowship of the Ring begins, then flashes back."
+     },
+     {
+      "id": "dos",
+      "title": "The Hobbit: The Desolation of Smaug",
+      "year": 2013,
+      "branch": "The Quest for Erebor",
+      "setLabel": "Sixty years before The Fellowship of the Ring"
+     },
+     {
+      "id": "bofa",
+      "title": "The Hobbit: The Battle of the Five Armies",
+      "year": 2014,
+      "branch": "The Quest for Erebor",
+      "setLabel": "Sixty years before The Fellowship of the Ring"
+     },
+     {
+      "id": "fotr",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "branch": "The War of the Ring",
+      "setLabel": "The prologue covers thousands of years; the story starts on Bilbo's 111th birthday",
+      "why": "The prologue runs from the forging of the Rings to Bilbo finding the One Ring."
+     },
+     {
+      "id": "ttt",
+      "title": "The Lord of the Rings: The Two Towers",
+      "year": 2002,
+      "branch": "The War of the Ring",
+      "setLabel": "Picks up straight after The Fellowship of the Ring"
+     },
+     {
+      "id": "rotk",
+      "title": "The Lord of the Rings: The Return of the King",
+      "year": 2003,
+      "branch": "The War of the Ring",
+      "setLabel": "Straight after The Two Towers"
+     },
+     {
+      "id": "hobbit77",
+      "title": "The Hobbit (animated)",
+      "year": 1977,
+      "branch": "The Animated Middle-earth",
+      "setLabel": "Separate animated version: The Hobbit's quest"
+     },
+     {
+      "id": "lotr78",
+      "title": "The Lord of the Rings (animated)",
+      "year": 1978,
+      "branch": "The Animated Middle-earth",
+      "setLabel": "Separate animated version: the first half of The Lord of the Rings"
+     },
+     {
+      "id": "rotk80",
+      "title": "The Return of the King (animated)",
+      "year": 1980,
+      "branch": "The Animated Middle-earth",
+      "setLabel": "Separate animated version: the end of the War of the Ring"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Lord of the Rings movies in?",
+    "a": "Watch The Fellowship of the Ring (2001), The Two Towers (2002) and The Return of the King (2003) first, then the prequel trilogy: The Hobbit: An Unexpected Journey (2012), The Desolation of Smaug (2013) and The Battle of the Five Armies (2014). The War of the Rohirrim (2024) and Amazon's The Rings of Power are set earlier still and can be watched afterwards."
+   },
+   {
+    "q": "What is the chronological order of the Lord of the Rings movies and shows?",
+    "a": "The Rings of Power (seasons 1 to 3), The War of the Rohirrim, The Hobbit: An Unexpected Journey, The Desolation of Smaug, The Battle of the Five Armies, The Fellowship of the Ring, The Two Towers and The Return of the King. The Rings of Power is a separate continuity from the films, so its place at the start is by era, not a direct link."
+   },
+   {
+    "q": "Should I watch The Hobbit or The Lord of the Rings first?",
+    "a": "Most people start with The Lord of the Rings, which came out first and is the stronger trilogy. The Hobbit films were made later as prequels, and they set up moments that pay off better once you know where the story goes. Watching The Hobbit first is fine too: it is set sixty years earlier and ends where The Fellowship of the Ring begins."
+   },
+   {
+    "q": "How many Lord of the Rings movies are there?",
+    "a": "Peter Jackson made six live-action films: three Lord of the Rings and three Hobbit films. The War of the Rohirrim (2024) is a seventh film in the same continuity, an anime. Three older animated films also exist: The Hobbit (1977), Ralph Bakshi's The Lord of the Rings (1978) and The Return of the King (1980). The Hunt for Gollum is due on 17 December 2027."
+   },
+   {
+    "q": "Where does The War of the Rohirrim fit?",
+    "a": "Before The Hobbit. It tells the story of Helm Hammerhand, the Rohan king Helm's Deep is named after. Warner Bros. promoted it as set 183 years before The Lord of the Rings, but Tolkien's appendices put Helm's war 183 years before The Hobbit, about 260 years before the trilogy."
+   },
+   {
+    "q": "Is The Rings of Power connected to the Peter Jackson movies?",
+    "a": "Not directly. Amazon's series is set in the Second Age, thousands of years before The Hobbit, and tells how the Rings were made. It shares characters such as Galadriel, Elrond and Sauron with the films but has a different cast and makers, and it compresses events Tolkien spread over thousands of years, so most guides treat it as its own continuity."
+   },
+   {
+    "q": "Do I need to watch the 1970s animated Lord of the Rings films?",
+    "a": "No. They are separate adaptations from two studios. Ralph Bakshi's 1978 film stops after Helm's Deep because its second part was never made, and Rankin/Bass's 1980 The Return of the King follows on from their own 1977 Hobbit. Watch them as a curiosity after the live-action films."
+   }
+  ],
+  "trailers": {
+   "fotr": {
+    "yt": "V75dMMIW2B4",
+    "ch": "Movieclips"
+   },
+   "ttt": {
+    "yt": "Y4neBR0h39c",
+    "ch": "Warner Bros. Rewind"
+   },
+   "rotk": {
+    "yt": "KOQSQaGgJxs",
+    "ch": "Warner Bros. Rewind"
+   },
+   "auj": {
+    "yt": "9PSXjr1gbjc",
+    "ch": "Warner Bros."
+   },
+   "dos": {
+    "yt": "fnaojlfdUbs",
+    "ch": "Warner Bros."
+   },
+   "bofa": {
+    "yt": "iVAgTiBrrDA",
+    "ch": "Warner Bros."
+   },
+   "rohirrim": {
+    "yt": "gCUg6Td5fgQ",
+    "ch": "Warner Bros."
+   },
+   "rop1": {
+    "yt": "x8UAUAuKNcU",
+    "ch": "Prime Video"
+   },
+   "rop2": {
+    "yt": "c9fsBy45YTQ",
+    "ch": "Prime Video"
+   },
+   "rop3": {
+    "yt": "maP_Kyy3DCA",
+    "ch": "Prime Video"
+   },
+   "lotr78": {
+    "yt": "wPe6BNPUmI0",
+    "ch": "Warner Bros. Rewind"
+   }
+  }
  }
 }

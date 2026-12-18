@@ -15194,6 +15194,894 @@ class Component extends DCLogic {
         "Next: in 2026 a planned Halloween TV series was reportedly shelved, and a new film was reportedly being eyed for the 50th anniversary in 2028. No new film or date has been officially announced."
       ]
     },
+    middleearth: {
+      "id": "middleearth",
+      "title": "The Lord of the Rings",
+      "accent": "#E8C15A",
+      "tagline": "Ten films and a TV series across two ages of Middle-earth, from the forging of the Rings to the fall of Sauron.",
+      "blurb": "Peter Jackson's six films, an anime prequel, Amazon's Second Age series and the 1970s animated films, from the forging of the Rings to Sauron's fall.",
+      "meta": "10 films · 1 series · 6 branches",
+      "framing": "Middle-earth on screen is one long history told out of order. The Lord of the Rings came first, then The Hobbit as a prequel set sixty years earlier, then an anime about Helm Hammerhand set long before both, and a TV series set thousands of years earlier still. Everything goes back to the forging of the Rings and Sauron's One Ring, which the Fellowship of the Ring prologue tells in five minutes. From there the stories split: Jackson's films follow the Ring to Bilbo and Frodo, Amazon's Rings of Power retells the forging in its own continuity, and the 1970s animated films are separate versions of the same books.",
+      "forkLabel": "The forging of the Rings of Power",
+      "films": [
+        "The Hobbit (1977)",
+        "The Lord of the Rings (1978)",
+        "The Return of the King (1980)",
+        "The Lord of the Rings: The Fellowship of the Ring (2001)",
+        "The Lord of the Rings: The Two Towers (2002)",
+        "The Lord of the Rings: The Return of the King (2003)",
+        "The Hobbit: An Unexpected Journey (2012)",
+        "The Hobbit: The Desolation of Smaug (2013)",
+        "The Hobbit: The Battle of the Five Armies (2014)",
+        "The Lord of the Rings: The War of the Rohirrim (2024)"
+      ],
+      "branches": [
+        {
+          "id": "b1",
+          "title": "The Ring’s Long Road",
+          "color": "#E8C15A",
+          "films": [
+            "The Lord of the Rings: The Fellowship of the Ring",
+            "The Lord of the Rings: The Return of the King",
+            "The Hobbit: An Unexpected Journey"
+          ],
+          "summary": "The shared root of the Peter Jackson films: the One Ring is forged, cut from Sauron's hand, lost for thousands of years, and found by a hobbit. Told in flashbacks and prologues.",
+          "nodes": [
+            {
+              "era": "Second Age",
+              "type": "event",
+              "text": "Great rings are made and given out: three to the Elves, seven to the Dwarf lords and nine to the kings of Men.",
+              "tags": [
+                {
+                  "label": "The Rings of Power",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Second Age",
+              "type": "turning-point",
+              "text": "In the fires of Mount Doom, Sauron secretly forges the One Ring to control all the others, and pours his cruelty, malice and will into it.",
+              "tags": [
+                {
+                  "label": "The One Ring",
+                  "kind": "tech"
+                },
+                {
+                  "label": "Sauron",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "End of the Second Age",
+              "type": "turning-point",
+              "text": "The Last Alliance of Elves and Men marches on Mordor. On the slopes of Mount Doom, Sauron kills King Elendil and stamps on his sword, Narsil. Isildur grabs the broken blade and cuts the Ring from Sauron's hand, and Sauron's body is destroyed.",
+              "tags": [
+                {
+                  "label": "The Last Alliance",
+                  "kind": "event"
+                },
+                {
+                  "label": "Narsil",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "End of the Second Age",
+              "type": "event",
+              "text": "Elrond leads Isildur into Mount Doom to destroy the Ring, but Isildur refuses and keeps it.",
+              "tags": [
+                {
+                  "label": "Isildur",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Third Age",
+              "type": "death",
+              "text": "Orcs ambush Isildur at a river. The Ring slips from his finger and he is killed; the Ring is lost in the water.",
+              "tags": [
+                {
+                  "label": "Isildur",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Third Age",
+              "type": "event",
+              "text": "The prologue says the Ring passed out of all knowledge for two and a half thousand years, lying in the river until chance found it.",
+              "tags": [
+                {
+                  "label": "The One Ring",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Third Age",
+              "type": "death",
+              "text": "Fishing, Déagol finds the Ring in the river. His friend Sméagol strangles him for it, is cast out, and hides under the Misty Mountains, becoming Gollum (told at the start of The Return of the King).",
+              "tags": [
+                {
+                  "label": "Gollum",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Third Age",
+              "type": "event",
+              "text": "Under the mountains the Ring poisons Gollum's mind for five hundred years, the prologue says, and prolongs his life.",
+              "tags": [
+                {
+                  "label": "Gollum",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Sixty years before Fellowship",
+              "type": "turning-point",
+              "text": "Lost in the goblin tunnels, Bilbo Baggins finds the Ring, wins a riddle game against Gollum and escapes wearing it, sparing Gollum's life.",
+              "tags": [
+                {
+                  "label": "Bilbo",
+                  "kind": "character"
+                },
+                {
+                  "label": "Riddles in the dark",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "title": "Helm Hammerhand’s War",
+          "color": "#7FB069",
+          "films": [
+            "The Lord of the Rings: The War of the Rohirrim"
+          ],
+          "summary": "An anime prequel narrated by Éowyn: the Rohan king for whom Helm's Deep is named, and the daughter who outlasts his war. Set long before The Hobbit.",
+          "nodes": [
+            {
+              "era": "Long before The Hobbit",
+              "type": "event",
+              "text": "Freca, a powerful lord of Dunlending blood, asks King Helm Hammerhand for his daughter Héra's hand for his son Wulf. The meeting ends in a fistfight, and Helm kills Freca with a single blow.",
+              "tags": [
+                {
+                  "label": "Helm Hammerhand",
+                  "kind": "character"
+                },
+                {
+                  "label": "Freca",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Same era",
+              "type": "event",
+              "text": "Wulf escapes, swears revenge and returns with an army of Dunlendings, using the fortress of Isengard as his stronghold.",
+              "tags": [
+                {
+                  "label": "Wulf",
+                  "kind": "character"
+                },
+                {
+                  "label": "Isengard",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Same era",
+              "type": "death",
+              "text": "Betrayed by Lord Thorne, Helm's army is outnumbered. Héra leads the people of Edoras to the Hornburg, and Wulf kills Helm's son Haleth in the battle that follows.",
+              "tags": [
+                {
+                  "label": "Haleth",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "During the war",
+              "type": "event",
+              "text": "Wulf's general Targg seizes Héra and carries her off to Isengard. Fréaláf and Olwyn rescue her.",
+              "tags": [
+                {
+                  "label": "Héra",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The siege",
+              "type": "death",
+              "text": "Wulf captures Helm's younger son Háma and kills him in front of the walls, after Helm offers his own life in his place.",
+              "tags": [
+                {
+                  "label": "Háma",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The siege",
+              "type": "event",
+              "text": "Through a hard winter Helm slips out alone at night and kills Dunlendings with his bare hands, blowing his horn as he goes. Héra finds orcs of Mordor picking rings from the dead on their master's orders.",
+              "tags": [
+                {
+                  "label": "Helm's horn",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "The siege",
+              "type": "death",
+              "text": "Helm dies holding off Wulf's men so Héra can get away. He is found frozen, standing upright. The Hornburg's fortress valley takes his name: Helm's Deep.",
+              "tags": [
+                {
+                  "label": "Helm's Deep",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "End of the siege",
+              "type": "death",
+              "text": "Héra faces Wulf on his siege-tower bridge and kills him. Helm's nephew Fréaláf arrives with Helm's horn and armour, and the Dunlendings flee.",
+              "tags": [
+                {
+                  "label": "Héra",
+                  "kind": "character"
+                },
+                {
+                  "label": "Wulf",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "After the war",
+              "type": "resolution",
+              "text": "Fréaláf becomes king of Rohan. Saruman, now keeper of Isengard, offers the new king his friendship, and Héra rides away with the shieldmaiden Olwyn.",
+              "tags": [
+                {
+                  "label": "Saruman",
+                  "kind": "character"
+                },
+                {
+                  "label": "Fréaláf",
+                  "kind": "character"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "title": "The Quest for Erebor",
+          "color": "#D9784A",
+          "films": [
+            "The Hobbit: An Unexpected Journey",
+            "The Hobbit: The Desolation of Smaug",
+            "The Hobbit: The Battle of the Five Armies"
+          ],
+          "summary": "Sixty years before The Lord of the Rings: thirteen dwarves and a hobbit set out to win back the Lonely Mountain, while Gandalf finds that Sauron is stirring again.",
+          "nodes": [
+            {
+              "era": "Years before the quest",
+              "type": "death",
+              "text": "The dragon Smaug takes the Lonely Mountain of Erebor and its gold from King Thrór. Later, at the gates of Moria, the orc Azog beheads Thrór; young Thorin cuts off Azog's arm.",
+              "tags": [
+                {
+                  "label": "Smaug",
+                  "kind": "character"
+                },
+                {
+                  "label": "Thorin",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Sixty years before Fellowship",
+              "type": "turning-point",
+              "text": "Gandalf brings Thorin Oakenshield's company of thirteen dwarves to Bilbo's door and signs him on as their burglar.",
+              "tags": [
+                {
+                  "label": "Gandalf",
+                  "kind": "character"
+                },
+                {
+                  "label": "Bilbo",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The road east",
+              "type": "event",
+              "text": "Radagast finds a Necromancer at Dol Guldur. In Rivendell, Elrond reads the map's moon letters and Gandalf brings a Morgul blade to the White Council.",
+              "tags": [
+                {
+                  "label": "The Necromancer",
+                  "kind": "character"
+                },
+                {
+                  "label": "White Council",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "The Misty Mountains",
+              "type": "turning-point",
+              "text": "Captured by goblins, the company escapes; separately, Bilbo finds the Ring and spares Gollum. Azog hunts them down, and the Eagles carry them away.",
+              "tags": [
+                {
+                  "label": "The One Ring",
+                  "kind": "tech"
+                },
+                {
+                  "label": "Azog",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Desolation of Smaug",
+              "type": "event",
+              "text": "Through Beorn's house and Mirkwood: Bilbo uses the Ring against giant spiders, the Wood-elf king Thranduil jails the dwarves, and they escape in barrels with Legolas and Tauriel on their trail.",
+              "tags": [
+                {
+                  "label": "Thranduil",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Desolation of Smaug",
+              "type": "turning-point",
+              "text": "At Dol Guldur, Gandalf confirms the Necromancer is Sauron and is taken prisoner. In Erebor, Bilbo talks with Smaug, and the dragon flies off to burn Lake-town.",
+              "tags": [
+                {
+                  "label": "Sauron returns",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "The Battle of the Five Armies",
+              "type": "death",
+              "text": "Bard the Bowman kills Smaug with a black arrow as Lake-town burns.",
+              "tags": [
+                {
+                  "label": "Smaug",
+                  "kind": "character"
+                },
+                {
+                  "label": "Black arrow",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "The Battle of the Five Armies",
+              "type": "turning-point",
+              "text": "Galadriel, Elrond and Saruman free Gandalf and drive Sauron out of Dol Guldur. Saruman tells them to leave Sauron to him.",
+              "tags": [
+                {
+                  "label": "Galadriel",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Battle of the Five Armies",
+              "type": "event",
+              "text": "Thorin falls to dragon-sickness over the gold. Bilbo hands the Arkenstone to Bard and Thranduil to force a peace, but orc armies attack and Dwarves, Elves and Men fight together.",
+              "tags": [
+                {
+                  "label": "The Arkenstone",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "The Battle of the Five Armies",
+              "type": "death",
+              "text": "Fíli and Kíli are killed. Thorin kills Azog and dies of his wounds, and Legolas kills Bolg.",
+              "tags": [
+                {
+                  "label": "Thorin",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "After the battle",
+              "type": "resolution",
+              "text": "Bilbo goes home to Bag End with the Ring in his pocket. Thranduil sends Legolas north to find a Ranger called Strider.",
+              "tags": [
+                {
+                  "label": "Strider",
+                  "kind": "character"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "title": "The War of the Ring",
+          "color": "#ff2a1f",
+          "films": [
+            "The Lord of the Rings: The Fellowship of the Ring",
+            "The Lord of the Rings: The Two Towers",
+            "The Lord of the Rings: The Return of the King"
+          ],
+          "summary": "Bilbo's Ring turns out to be the One Ring. Frodo carries it to Mount Doom while the rest of the Fellowship fights Sauron's and Saruman's armies.",
+          "nodes": [
+            {
+              "era": "Bilbo's 111th birthday",
+              "type": "turning-point",
+              "text": "Bilbo vanishes from his own party and, after an argument with Gandalf, leaves the Ring to his nephew Frodo.",
+              "tags": [
+                {
+                  "label": "Frodo",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The years after",
+              "type": "event",
+              "text": "Gandalf searches the records in Minas Tirith while Gollum, captured and tortured in Mordor, gives up two words: Shire and Baggins.",
+              "tags": [
+                {
+                  "label": "Gollum",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Fellowship of the Ring",
+              "type": "turning-point",
+              "text": "Fire reveals the Ring's inscription, and Gandalf sends Frodo and Sam toward Bree. Saruman, who has joined Sauron, imprisons Gandalf on the tower of Orthanc and breeds Uruk-hai; Gandalf escapes on an eagle.",
+              "tags": [
+                {
+                  "label": "Saruman",
+                  "kind": "character"
+                },
+                {
+                  "label": "The One Ring",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "The Fellowship of the Ring",
+              "type": "event",
+              "text": "With Merry, Pippin and the Ranger Strider, the hobbits flee the Black Riders. On Weathertop the Witch-king stabs Frodo with a Morgul blade, and Arwen carries him to Rivendell.",
+              "tags": [
+                {
+                  "label": "Nazgûl",
+                  "kind": "event"
+                },
+                {
+                  "label": "Aragorn",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Fellowship of the Ring",
+              "type": "turning-point",
+              "text": "The Council of Elrond agrees the Ring must be destroyed in Mount Doom, and nine set out: four hobbits, Gandalf, Aragorn, Boromir, Legolas and Gimli.",
+              "tags": [
+                {
+                  "label": "The Fellowship",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "The Fellowship of the Ring",
+              "type": "death",
+              "text": "In Moria, Gandalf faces the Balrog on the bridge of Khazad-dûm and falls into the dark.",
+              "tags": [
+                {
+                  "label": "The Balrog",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Fellowship of the Ring",
+              "type": "death",
+              "text": "After Lothlórien, Boromir tries to take the Ring at Amon Hen, then dies defending Merry and Pippin from Uruk-hai. Frodo and Sam go on to Mordor alone.",
+              "tags": [
+                {
+                  "label": "Boromir",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Two Towers",
+              "type": "turning-point",
+              "text": "Frodo and Sam tame Gollum as their guide, Merry and Pippin escape into Fangorn and meet Treebeard, and Gandalf returns as Gandalf the White.",
+              "tags": [
+                {
+                  "label": "Gandalf the White",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Two Towers",
+              "type": "event",
+              "text": "Gandalf frees King Théoden from Saruman's spell and his servant Gríma, and Rohan's people retreat to Helm's Deep.",
+              "tags": [
+                {
+                  "label": "Théoden",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Two Towers",
+              "type": "turning-point",
+              "text": "Helm's Deep holds against Saruman's Uruk-hai until Gandalf and Éomer arrive at dawn, while the Ents destroy Isengard. Faramir takes Frodo to Osgiliath, then lets him go.",
+              "tags": [
+                {
+                  "label": "Helm's Deep",
+                  "kind": "event"
+                },
+                {
+                  "label": "Ents",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Return of the King",
+              "type": "event",
+              "text": "Pippin looks into Saruman's palantír and sees Sauron's plan to attack Minas Tirith. The beacons of Gondor call Rohan to war.",
+              "tags": [
+                {
+                  "label": "Palantír",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "The Return of the King",
+              "type": "event",
+              "text": "Faramir leads a hopeless charge to retake Osgiliath and is carried back near death. On the stairs of Cirith Ungol, Gollum frames Sam, and Frodo sends him home.",
+              "tags": [
+                {
+                  "label": "Faramir",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Return of the King",
+              "type": "event",
+              "text": "Gollum leads Frodo into Shelob's lair. Sam comes back, fights her off and rescues Frodo from the orcs of Cirith Ungol.",
+              "tags": [
+                {
+                  "label": "Shelob",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Return of the King",
+              "type": "death",
+              "text": "On the Pelennor Fields, Théoden is mortally wounded by the Witch-king, and Éowyn and Merry kill the Witch-king. Denethor tries to burn Faramir alive, is set alight on his own pyre and leaps from the Citadel, and Aragorn's Army of the Dead breaks the siege.",
+              "tags": [
+                {
+                  "label": "Witch-king",
+                  "kind": "character"
+                },
+                {
+                  "label": "Éowyn",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The Return of the King",
+              "type": "turning-point",
+              "text": "Aragorn leads an army to the Black Gate to draw Sauron's eye. At Mount Doom, Frodo claims the Ring; Gollum bites it off his finger and falls into the fire with it.",
+              "tags": [
+                {
+                  "label": "Mount Doom",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "The Return of the King",
+              "type": "resolution",
+              "text": "Sauron and the Ring are destroyed. Aragorn is crowned king and reunited with Arwen, the hobbits go home, and Frodo, Bilbo and Gandalf sail from the Grey Havens.",
+              "tags": [
+                {
+                  "label": "Aragorn crowned",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "title": "The Second Age on Prime Video",
+          "color": "#29A3C9",
+          "films": [
+            "The Lord of the Rings: The Rings of Power (series)"
+          ],
+          "summary": "Amazon's series retells how the Rings were made, thousands of years before The Hobbit. It is a separate continuity from the films and squeezes the Second Age into a much shorter span.",
+          "nodes": [
+            {
+              "era": "Second Age",
+              "type": "event",
+              "text": "Galadriel keeps hunting Sauron after Morgoth's defeat. She turns back from the ship to Valinor and meets Halbrand, a man adrift at sea.",
+              "tags": [
+                {
+                  "label": "Galadriel",
+                  "kind": "character"
+                },
+                {
+                  "label": "Halbrand",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Season 1",
+              "type": "event",
+              "text": "In the Southlands, the orc leader Adar's plan uses a sword hilt as a key to set off Mount Doom's eruption, turning the land into Mordor. Númenor's Queen Regent Míriel, who sailed to help, is blinded.",
+              "tags": [
+                {
+                  "label": "Mordor",
+                  "kind": "event"
+                },
+                {
+                  "label": "Adar",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Season 1",
+              "type": "event",
+              "text": "A Stranger falls from the sky near the Harfoots, Nori Brandyfoot's wandering people. He heads east to Rhûn with Nori.",
+              "tags": [
+                {
+                  "label": "The Stranger",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Season 1",
+              "type": "turning-point",
+              "text": "Galadriel discovers that Halbrand is Sauron, and he flees to Mordor. On her advice Celebrimbor forges three Elven rings instead of a crown.",
+              "tags": [
+                {
+                  "label": "Sauron",
+                  "kind": "character"
+                },
+                {
+                  "label": "The Three",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Season 2",
+              "type": "event",
+              "text": "Disguised as Annatar, Sauron works with Celebrimbor in Eregion. The Seven are made for the Dwarves, one reaching King Durin III, and the Nine for Men.",
+              "tags": [
+                {
+                  "label": "Annatar",
+                  "kind": "character"
+                },
+                {
+                  "label": "Seven and Nine",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Season 2",
+              "type": "death",
+              "text": "Adar is killed by his own orcs, Eregion falls to Sauron's army and Celebrimbor dies. In Númenor, Pharazôn takes the throne from Míriel, and the Stranger learns his name is Gandalf.",
+              "tags": [
+                {
+                  "label": "Celebrimbor",
+                  "kind": "character"
+                },
+                {
+                  "label": "Pharazôn",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Season 3 (2026)",
+              "type": "event",
+              "text": "Several years later, at the height of the War of the Elves and Sauron, the Dark Lord seeks to craft the One Ring (premiered 11 November 2026).",
+              "tags": [
+                {
+                  "label": "The One Ring",
+                  "kind": "tech"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "title": "The Animated Middle-earth",
+          "color": "#b07cff",
+          "films": [
+            "The Hobbit",
+            "The Lord of the Rings",
+            "The Return of the King"
+          ],
+          "summary": "Three earlier animated adaptations from two studios, made separately from each other and long before the live-action films.",
+          "nodes": [
+            {
+              "era": "1977",
+              "type": "event",
+              "text": "Rankin/Bass's TV film of The Hobbit tells Bilbo's whole adventure in one go, from Bag End to Smaug's death and home again.",
+              "tags": [
+                {
+                  "label": "Rankin/Bass",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "1978",
+              "type": "event",
+              "text": "Ralph Bakshi's rotoscoped The Lord of the Rings covers The Fellowship of the Ring and about half of The Two Towers, ending after Helm's Deep.",
+              "tags": [
+                {
+                  "label": "Ralph Bakshi",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "1978",
+              "type": "paradox",
+              "text": "Bakshi's planned second part was never made, so his story stops halfway with the Ring still in Frodo's hands.",
+              "tags": [
+                {
+                  "label": "Unfinished",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "1980",
+              "type": "resolution",
+              "text": "Rankin/Bass's TV film The Return of the King finishes the story as a follow-up to their Hobbit, not to Bakshi's film. A minstrel tells the tale at Bilbo's birthday in Rivendell.",
+              "tags": [
+                {
+                  "label": "Rankin/Bass",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "Frodo Baggins",
+          "role": "Bilbo's heir, who carries the One Ring from the Shire to Mount Doom.",
+          "color": "#E8C15A"
+        },
+        {
+          "name": "Samwise Gamgee",
+          "role": "Frodo's gardener and friend; carries him up Mount Doom.",
+          "color": "#7FB069"
+        },
+        {
+          "name": "Gandalf",
+          "role": "The wizard who starts both quests. Falls in Moria, returns as Gandalf the White. On Prime Video, the Stranger who falls from the sky.",
+          "color": "#d8dde6"
+        },
+        {
+          "name": "Aragorn",
+          "role": "Isildur's heir, the Ranger Strider; crowned king after Sauron falls.",
+          "color": "#28d7e0"
+        },
+        {
+          "name": "Bilbo Baggins",
+          "role": "The hobbit who finds the Ring in The Hobbit and keeps it for sixty years.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Gollum",
+          "role": "Sméagol, who murdered for the Ring and kept it for five hundred years; destroys it by accident.",
+          "color": "#9aa6b6"
+        },
+        {
+          "name": "Sauron",
+          "role": "The Dark Lord who forged the One Ring. The Necromancer in The Hobbit, the Eye in The Lord of the Rings, Halbrand and Annatar on Prime Video.",
+          "color": "#ff2a1f"
+        },
+        {
+          "name": "Galadriel",
+          "role": "Elf-lady of Lothlórien and narrator of Fellowship's prologue; Sauron's hunter on Prime Video.",
+          "color": "#b07cff"
+        },
+        {
+          "name": "Saruman",
+          "role": "Head of the White Council who turns to Sauron; keeper of Isengard from The War of the Rohirrim on.",
+          "color": "#cfd6e0"
+        },
+        {
+          "name": "Thorin Oakenshield",
+          "role": "Dwarf king in exile who leads the quest for Erebor and dies at the Battle of the Five Armies.",
+          "color": "#D9784A"
+        },
+        {
+          "name": "Helm Hammerhand and Héra",
+          "role": "Rohan's king, for whom Helm's Deep is named, and his daughter, who ends his war.",
+          "color": "#7FB069"
+        }
+      ],
+      "items": [
+        {
+          "name": "The One Ring",
+          "desc": "Forged by Sauron in Mount Doom to rule the other rings; destroyed in the same fire."
+        },
+        {
+          "name": "The Three, the Seven and the Nine",
+          "desc": "The other great rings: for the Elves, the Dwarf lords and the kings of Men, who become the Nazgûl."
+        },
+        {
+          "name": "Narsil and Andúril",
+          "desc": "Elendil's sword, shattered under Sauron's foot before Isildur cuts the Ring from his hand with the shard; reforged for Aragorn."
+        },
+        {
+          "name": "The Arkenstone",
+          "desc": "The heart of the Mountain. Bilbo gives it away to stop a war over Erebor's gold."
+        },
+        {
+          "name": "The palantíri",
+          "desc": "Seeing-stones. Saruman's lets Sauron reach him, and Pippin and Aragorn look into it."
+        },
+        {
+          "name": "Helm's horn",
+          "desc": "Blown by Helm on his night raids; it sounds again at Helm's Deep in The Two Towers."
+        }
+      ],
+      "themes": [
+        "Each era tells part of one long history: Prime Video's Second Age, The War of the Rohirrim, The Hobbit, then The Lord of the Rings. The films rarely give calendar years; Tolkien's appendices date The Hobbit's quest to Third Age 2941 and the War of the Ring to 3018 and 3019.",
+        "Disputed: Warner Bros. promoted The War of the Rohirrim as set 183 years before The Lord of the Rings, but in Tolkien's appendices Helm's war comes 183 years before The Hobbit, which puts it about 260 years before the trilogy.",
+        "The Rings of Power is a separate continuity. Amazon holds the rights to The Lord of the Rings, its appendices and The Hobbit, not The Silmarillion, and the series compresses events Tolkien spread over thousands of years. Fans debate how it fits with the films.",
+        "The Hobbit trilogy adds characters and events that are not in the book, including Tauriel, Azog as the main villain and Gandalf's capture at Dol Guldur.",
+        "Next: The Lord of the Rings: The Hunt for Gollum, directed by Andy Serkis, is due in cinemas on 17 December 2027. Its producers say it falls after Bilbo's birthday party and before the Mines of Moria."
+      ]
+    },
   };
 
   comingSoon = [
@@ -15202,7 +16090,6 @@ class Component extends DCLogic {
     { id:'jurassic', title:'Jurassic Park', accent:'#C8860D', tagline:'A park that keeps reopening across a sprawling dinosaur saga.', meta:'7 films · park & world eras' },
     { id:'monsterverse', title:'MonsterVerse', accent:'#2E8FA0', tagline:'Godzilla and Kong collide in one shared monster timeline.', meta:'Shared universe · Titans' },
     { id:'mib', title:'Men in Black', accent:'#5A6B8C', tagline:'Alien cover-ups and a time-jump that rewrites the past.', meta:'4 films · time-jump branch' },
-    { id:'middleearth', title:'Middle-earth', accent:'#E8C15A', tagline:'Three ages, from the forging of the Rings to the War of the Ring.', meta:'7 films · 1 series · 3 ages' },
     { id:'pirates', title:'Pirates of the Caribbean', accent:'#2BB3A3', tagline:'Cursed crews, a ten-year bargain and a flashback that rewrites Jack.', meta:'5 films · curses & time-skips' },
     { id:'minions', title:'Despicable Me & Minions', accent:'#F2D23C', tagline:'Prequels that run from the dawn of life to Gru going good.', meta:'7 films · prequel era' },
     { id:'mi', title:'Mission: Impossible', accent:'#E23B3B', tagline:'Final Reckoning ties thirty years of missions into one conspiracy.', meta:'8 films · one hidden thread' },
@@ -15539,7 +16426,7 @@ class Component extends DCLogic {
   };
 
   // ---------- watch order ----------
-  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond','wizarding','halloween'];
+  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond','wizarding','halloween','middleearth'];
   WO_NOUN = { dune: 'read and watch' };
   WO_NOUN_TITLE = { dune: 'Read and Watch' };
   // Public URL slugs: the searched phrase (Ahrefs US, keywords/ CSV), lowercase + hyphens.
@@ -15571,6 +16458,7 @@ class Component extends DCLogic {
     bond:         { wo: 'james-bond-movies-in-order',         map: 'james-bond-timeline' },
     wizarding:    { wo: 'harry-potter-movies-in-order',       map: 'harry-potter-timeline' },
     halloween:    { wo: 'halloween-movies-in-order',          map: 'halloween-timeline' },
+    middleearth:  { wo: 'lord-of-the-rings-movies-in-order',  map: 'lord-of-the-rings-timeline' },
   };
   woPath = (id) => { const s = this.SLUGS[id]; return s && s.wo ? '/' + s.wo : '/'; };
   mapPath = (id) => { const s = this.SLUGS[id]; return s && s.map ? '/' + s.map : '/timeline'; };
@@ -15591,10 +16479,10 @@ class Component extends DCLogic {
     return hit;
   };
   // Search-phrase page names (Ahrefs US, see keywords/). Keep in sync with WO_KW / MAP_KW in scripts/build-seo.mjs.
-  WO_KW = { dc: 'DCU Movies in Order', marvel: 'Marvel Movies in Order', matrix: 'Matrix Movies in Order', dune: 'Dune Books in Order (and Movies)', bourne: 'Jason Bourne Movies in Order', conjuring: 'The Conjuring Movies in Order', fast: 'Fast and Furious Movies in Order', wizarding: 'Harry Potter Movies in Order' };
+  WO_KW = { dc: 'DCU Movies in Order', marvel: 'Marvel Movies in Order', matrix: 'Matrix Movies in Order', dune: 'Dune Books in Order (and Movies)', bourne: 'Jason Bourne Movies in Order', conjuring: 'The Conjuring Movies in Order', fast: 'Fast and Furious Movies in Order', wizarding: 'Harry Potter Movies in Order', middleearth: 'Lord of the Rings Movies in Order' };
   woName = (id) => { const f = this.data[id]; return f ? (this.WO_KW[id] || f.title + ' Movies in Order') : null; };
   woPhrase = (id) => (this.woName(id) || '').replace(/(Movies|Books) in Order( \(and Movies\))?/, (m) => m.toLowerCase());
-  MAP_KW = { dc: 'DCU Timeline Explained', marvel: 'MCU Timeline Explained', bourne: 'Jason Bourne Timeline Explained', conjuring: 'The Conjuring Timeline Explained', fast: 'Fast and Furious Timeline Explained', wizarding: 'Harry Potter Timeline Explained' };
+  MAP_KW = { dc: 'DCU Timeline Explained', marvel: 'MCU Timeline Explained', bourne: 'Jason Bourne Timeline Explained', conjuring: 'The Conjuring Timeline Explained', fast: 'Fast and Furious Timeline Explained', wizarding: 'Harry Potter Timeline Explained', middleearth: 'Lord of the Rings Timeline Explained' };
   mapName = (id) => { const f = this.data[id]; return f ? (this.MAP_KW[id] || f.title + ' Timeline Explained') : null; };
   WO_KEY = 'reelorder_watched_';
   hasWatchOrder = (id) => this.WO_IDS.indexOf(id) >= 0;
@@ -15620,7 +16508,7 @@ class Component extends DCLogic {
     if (this.state.woData || this.state.woLoading) return;
     this.setState({ woLoading: true });
     try {
-      const res = await fetch('/assets/watch-orders.json?v=d04dd682ba');
+      const res = await fetch('/assets/watch-orders.json?v=08eac3ebc0');
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const json = await res.json();
       this.setState({ woData: json, woLoading: false });
@@ -16390,7 +17278,7 @@ class Component extends DCLogic {
     starwars: 'stars', startrek: 'stars', alien: 'stars', dune: 'stars', marvel: 'stars', dc: 'stars',
     conjuring: 'mist', twilight: 'mist', predator: 'mist', apes: 'mist',
     fast: 'speed', johnwick: 'speed', bourne: 'speed', rambo: 'speed', bond: 'speed',
-    wizarding: 'mist', halloween: 'mist',
+    wizarding: 'mist', halloween: 'mist', middleearth: 'mist',
   };
   initMotion = () => {
     if (this._moObs || typeof MutationObserver === 'undefined' || typeof IntersectionObserver === 'undefined') return;
