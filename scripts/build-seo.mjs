@@ -476,7 +476,7 @@ const GENRES = [
     ids: ['marvel', 'dc', 'xmen'] },
   { id: 'horror', label: 'Horror', heading: 'Horror franchises',
     blurb: 'Haunted case files, prequels that come first, and things that hunt you in the dark.',
-    ids: ['conjuring', 'halloween', 'alien', 'predator'] },
+    ids: ['conjuring', 'halloween', 'saw', 'alien', 'predator'] },
   { id: 'action', label: 'Action', heading: 'Action franchises',
     blurb: 'Assassins, spies, street racers and one soldier who never got to go home.',
     ids: ['johnwick', 'bourne', 'bond', 'fast', 'rambo'] },

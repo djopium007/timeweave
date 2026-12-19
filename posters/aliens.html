@@ -16071,6 +16071,924 @@ class Component extends DCLogic {
         "Next: The Lord of the Rings: The Hunt for Gollum, directed by Andy Serkis, is due in cinemas on 17 December 2027. Its producers say it falls after Bilbo's birthday party and before the Mines of Moria."
       ]
     },
+    saw: {
+      "id": "saw",
+      "title": "Saw",
+      "accent": "#8BA35A",
+      "tagline": "Ten films, one killer who dies in the third, and a story told almost entirely in flashback.",
+      "blurb": "Ten films told out of order: Jigsaw dies in the third, then keeps playing through flashbacks, tapes and apprentices.",
+      "meta": "10 films · 7 branches",
+      "framing": "Saw is one continuity with no time travel and no reboots, yet it is famously hard to follow. John Kramer dies at the end of Saw III, but every later film brings him back in flashbacks. Saw III and Saw IV happen at the same time and meet at the same door. Saw X, made in 2023, is set between the first two films, and Jigsaw opens with a game from years before the first film before jumping ten years past John's death. Spiral is a standalone copycat story in the same world. The map sorts the films into seven eras, from how John became Jigsaw to the apprentices who kept going without him.",
+      "forkLabel": "The bathroom · the body on the floor gets up",
+      "films": [
+        "Saw (2004)",
+        "Saw II (2005)",
+        "Saw III (2006)",
+        "Saw IV (2007)",
+        "Saw V (2008)",
+        "Saw VI (2009)",
+        "Saw 3D (2010)",
+        "Jigsaw (2017)",
+        "Spiral: From the Book of Saw (2021)",
+        "Saw X (2023)"
+      ],
+      "branches": [
+        {
+          "id": "b1",
+          "title": "Before the Bathroom",
+          "color": "#8BA35A",
+          "films": [
+            "Saw",
+            "Saw II",
+            "Saw III",
+            "Saw IV",
+            "Saw V",
+            "Saw VI",
+            "Jigsaw"
+          ],
+          "summary": "How John Kramer became Jigsaw and found his first apprentices. None of it has a film of its own: it is pieced together from flashbacks in the sequels.",
+          "nodes": [
+            {
+              "era": "Years before Saw",
+              "type": "event",
+              "text": "John Kramer, a civil engineer, is married to Jill Tuck, who runs the Homeward Bound clinic for recovering addicts. Jill is pregnant with their son, Gideon.",
+              "tags": [
+                {
+                  "label": "John Kramer",
+                  "kind": "character"
+                },
+                {
+                  "label": "Jill Tuck",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Years before Saw",
+              "type": "death",
+              "text": "Cecil Adams robs the clinic for drugs and slams a door into Jill's stomach. She loses the baby, and John withdraws from his wife and his work (Saw IV).",
+              "tags": [
+                {
+                  "label": "Gideon",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Chinese New Year",
+              "type": "turning-point",
+              "text": "In a pig mask, John abducts Cecil and puts him in the knife chair, his first test. Cecil gets free, lunges at John and dies in razor wire, and John cuts the first jigsaw piece from his body (Saw IV).",
+              "tags": [
+                {
+                  "label": "The first test",
+                  "kind": "event"
+                },
+                {
+                  "label": "Pig mask",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Years before Saw",
+              "type": "event",
+              "text": "John is diagnosed with cancer. He drives his car off a cliff and survives, and decides that people only value life once they are made to fight for it (he tells the story in Saw II). Sources disagree on whether this comes before or after Cecil's test.",
+              "tags": [
+                {
+                  "label": "The cliff",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Years before Saw",
+              "type": "event",
+              "text": "John's health insurer, William Easton, turns down his claim for an experimental cancer treatment. John adds him to his list (Saw VI).",
+              "tags": [
+                {
+                  "label": "William Easton",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Years before Saw",
+              "type": "turning-point",
+              "text": "John runs his first group game in Jill's family barn, testing people he thinks got away with killing someone, including the man who sold his nephew a faulty motorbike. Logan Nelson, then a young doctor who mixed up John's X-rays with another patient's, is overdosed by mistake; John pulls him out and Logan becomes his first apprentice (Jigsaw).",
+              "tags": [
+                {
+                  "label": "Logan Nelson",
+                  "kind": "character"
+                },
+                {
+                  "label": "The barn game",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Years before Saw",
+              "type": "event",
+              "text": "Logan and John build the reverse bear trap together (Jigsaw).",
+              "tags": [
+                {
+                  "label": "Reverse bear trap",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Years before Saw",
+              "type": "turning-point",
+              "text": "Detective Mark Hoffman kills his sister's killer, Seth Baxter, in a pendulum trap dressed up as a Jigsaw murder. John works out it was a copycat, abducts Hoffman and makes him an apprentice instead of turning him in (Saw V).",
+              "tags": [
+                {
+                  "label": "Mark Hoffman",
+                  "kind": "character"
+                },
+                {
+                  "label": "Pendulum",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Before Saw",
+              "type": "death",
+              "text": "With Hoffman's help John tests Paul in a razor wire maze and Mark Wilson, who faked an illness, with flammable jelly. Hoffman plants Dr. Lawrence Gordon's penlight at a scene to steer the police (Saw and Saw V).",
+              "tags": [
+                {
+                  "label": "Paul",
+                  "kind": "character"
+                },
+                {
+                  "label": "Penlight",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Before Saw",
+              "type": "turning-point",
+              "text": "Amanda Young, a former patient of Jill's clinic, wakes up in the reverse bear trap and cuts the key out of her cellmate's stomach. She survives, tells police Jigsaw helped her, and John recruits her (Saw and Saw III).",
+              "tags": [
+                {
+                  "label": "Amanda Young",
+                  "kind": "character"
+                },
+                {
+                  "label": "Reverse bear trap",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Before Saw",
+              "type": "death",
+              "text": "Detectives David Tapp and Steven Sing track Jigsaw to a workshop. Sing triggers a shotgun trap and dies; Tapp's throat is slashed and he is later pushed off the force, obsessed with the case (Saw).",
+              "tags": [
+                {
+                  "label": "Steven Sing",
+                  "kind": "character"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "title": "The Bathroom and the Con",
+          "color": "#C9A24A",
+          "films": [
+            "Saw",
+            "Saw X"
+          ],
+          "summary": "The first film's bathroom game, and Saw X, which the producers place about three weeks later: John's last attempt at a cure, and the con that sends him back to the games.",
+          "nodes": [
+            {
+              "era": "Saw",
+              "type": "event",
+              "text": "Tapp, convinced Dr. Lawrence Gordon is Jigsaw, hires photographer Adam to watch him.",
+              "tags": [
+                {
+                  "label": "David Tapp",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw",
+              "type": "turning-point",
+              "text": "Gordon and Adam wake up chained at opposite ends of a filthy bathroom with a body on the floor between them. Gordon must kill Adam by six o'clock or his wife and daughter die.",
+              "tags": [
+                {
+                  "label": "The bathroom",
+                  "kind": "event"
+                },
+                {
+                  "label": "Hacksaws",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Saw",
+              "type": "event",
+              "text": "Hospital orderly Zep Hindle, poisoned and playing his own game, holds Gordon's wife and daughter hostage. Tapp breaks in, chases Zep and is shot dead.",
+              "tags": [
+                {
+                  "label": "Zep Hindle",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw",
+              "type": "death",
+              "text": "Gordon saws off his own foot and shoots Adam in the shoulder. Zep arrives to kill Gordon, and Adam beats him to death with the toilet tank lid. Gordon crawls out, promising to bring help.",
+              "tags": [
+                {
+                  "label": "Gordon's foot",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Saw",
+              "type": "paradox",
+              "text": "The body on the floor gets up. It is John Kramer, who watched the whole game. He shuts the door on Adam: game over.",
+              "tags": [
+                {
+                  "label": "John Kramer",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Just after Saw",
+              "type": "turning-point",
+              "text": "Gordon seals his stump on a hot pipe. John finds him and tends to his wounds, and Gordon becomes a secret apprentice, a fact hidden until Saw 3D shows this scene.",
+              "tags": [
+                {
+                  "label": "Lawrence Gordon",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Just after Saw",
+              "type": "death",
+              "text": "Amanda goes back to the bathroom and suffocates Adam with a plastic bag to end his suffering (shown in Saw III).",
+              "tags": [
+                {
+                  "label": "Adam",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw X",
+              "type": "event",
+              "text": "Dying, John travels to Mexico for Cecilia Pederson's experimental treatment. The surgery is fake and the clinic team are con artists who prey on the terminally ill.",
+              "tags": [
+                {
+                  "label": "Cecilia Pederson",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw X",
+              "type": "turning-point",
+              "text": "With Amanda, John abducts the team and tests each of them. Cecilia turns the game around and traps John and Amanda, but John planned for it, and Cecilia and Parker end up locked in a trap of their own, their fate left unseen.",
+              "tags": [
+                {
+                  "label": "The con",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Saw X",
+              "type": "event",
+              "text": "In the post-credits scene, Hoffman and John put Henry Kessler, the man who sent John to the clinic, in a trap.",
+              "tags": [
+                {
+                  "label": "Henry Kessler",
+                  "kind": "character"
+                },
+                {
+                  "label": "Mark Hoffman",
+                  "kind": "character"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "title": "The Nerve Gas House",
+          "color": "#5AA3A3",
+          "films": [
+            "Saw II",
+            "Saw III"
+          ],
+          "summary": "John lets himself be caught so Detective Eric Matthews will watch his son play live on a screen, except the footage is not live.",
+          "nodes": [
+            {
+              "era": "Saw II",
+              "type": "death",
+              "text": "Police informant Michael Marks wakes up in the Venus flytrap mask with its key sewn behind his eye. He does not get it out in time.",
+              "tags": [
+                {
+                  "label": "Venus flytrap mask",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Saw II",
+              "type": "event",
+              "text": "Matthews follows the clue to a steel plant and finds John, wasted by cancer, waiting. Monitors show eight people locked in a house filling with nerve gas, among them Matthews's son Daniel and Amanda.",
+              "tags": [
+                {
+                  "label": "Eric Matthews",
+                  "kind": "character"
+                },
+                {
+                  "label": "Nerve gas",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Saw II",
+              "type": "death",
+              "text": "Everyone in the house except Daniel was framed by Matthews. Xavier hunts Daniel for the number on his neck, and Daniel kills him.",
+              "tags": [
+                {
+                  "label": "Daniel Matthews",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw II",
+              "type": "paradox",
+              "text": "Matthews beats John into taking him to the house. The game was recorded earlier: Daniel has been safe in a timed safe in the room the whole time.",
+              "tags": [
+                {
+                  "label": "The tape",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Saw II",
+              "type": "turning-point",
+              "text": "In the bathroom under the house, a pig-masked Amanda overpowers Matthews and chains him by the ankle. She is John's apprentice.",
+              "tags": [
+                {
+                  "label": "Amanda Young",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "After Saw II",
+              "type": "event",
+              "text": "Matthews smashes his foot to slip the chain, then fights Amanda and is left for dead (Saw III). Hoffman keeps him alive as a prisoner (Saw IV).",
+              "tags": [
+                {
+                  "label": "Eric Matthews",
+                  "kind": "character"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "title": "The Gideon Games",
+          "color": "#E04A3A",
+          "films": [
+            "Saw III",
+            "Saw IV",
+            "Saw V"
+          ],
+          "summary": "Saw III and Saw IV happen at the same time and meet at the same door. John dies, and Saw IV reveals he had a second apprentice.",
+          "nodes": [
+            {
+              "era": "Six months after Saw II",
+              "type": "death",
+              "text": "Detective Allison Kerry is caught in the angel trap. Amanda has been rigging traps so nobody can survive them.",
+              "tags": [
+                {
+                  "label": "Allison Kerry",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw III",
+              "type": "event",
+              "text": "Amanda abducts Dr. Lynn Denlon to keep the dying John alive, with a shotgun collar that fires if his heart stops.",
+              "tags": [
+                {
+                  "label": "Lynn Denlon",
+                  "kind": "character"
+                },
+                {
+                  "label": "Shotgun collar",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Saw III",
+              "type": "event",
+              "text": "Lynn's husband Jeff, consumed by his son's death in a hit and run, is given the chance to save the people he blames: a witness, the judge and the driver.",
+              "tags": [
+                {
+                  "label": "Jeff Denlon",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw IV",
+              "type": "event",
+              "text": "SWAT officer Daniel Rigg must stop rescuing people. He is pushed through tests while FBI agents Peter Strahm and Lindsey Perez chase the case, and Perez is badly hurt by a booby-trapped puppet.",
+              "tags": [
+                {
+                  "label": "Daniel Rigg",
+                  "kind": "character"
+                },
+                {
+                  "label": "FBI",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Saw III / Saw IV",
+              "type": "death",
+              "text": "Rigg opens the last door too early. Matthews shoots him, the ice blocks crush Matthews's head, Rigg shoots Art Blank, and Hoffman stands up from his chair. Rigg is left to bleed out.",
+              "tags": [
+                {
+                  "label": "Eric Matthews",
+                  "kind": "character"
+                },
+                {
+                  "label": "Mark Hoffman",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw III",
+              "type": "death",
+              "text": "Amanda refuses to free Lynn and shoots her. Jeff shoots Amanda, who dies. John reveals the whole game was Amanda's test, and she failed.",
+              "tags": [
+                {
+                  "label": "Amanda Young",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw III",
+              "type": "death",
+              "text": "John asks Jeff to forgive him. Jeff cuts his throat with a power saw instead, and John's death sets off Lynn's collar.",
+              "tags": [
+                {
+                  "label": "John Kramer",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw IV",
+              "type": "death",
+              "text": "Strahm reaches the room and shoots the armed Jeff dead. Hoffman, the second apprentice, seals Strahm inside (Saw IV), then walks out carrying Jeff's daughter as the hero (Saw V).",
+              "tags": [
+                {
+                  "label": "Peter Strahm",
+                  "kind": "character"
+                },
+                {
+                  "label": "Second apprentice",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "After John's death",
+              "type": "event",
+              "text": "Saw IV opens here: John's body is cut open on the autopsy table. A wax-covered tape in his stomach tells the police the games will go on.",
+              "tags": [
+                {
+                  "label": "The autopsy",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "title": "Hoffman Takes Over",
+          "color": "#B07CFF",
+          "films": [
+            "Saw V",
+            "Saw VI",
+            "Saw 3D"
+          ],
+          "summary": "Hoffman runs the games John left behind while framing the FBI agent hunting him, until Jill and Gordon carry out John's last wishes.",
+          "nodes": [
+            {
+              "era": "Saw V",
+              "type": "event",
+              "text": "Hoffman drops Strahm into a water cube. Strahm saves himself by stabbing a hole in his own throat with a pen.",
+              "tags": [
+                {
+                  "label": "Water cube",
+                  "kind": "tech"
+                },
+                {
+                  "label": "Peter Strahm",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw V",
+              "type": "event",
+              "text": "Five people linked to an arson that killed eight squatters are tested together. Only Brit and Mallick survive, after they work out the game needed all five.",
+              "tags": [
+                {
+                  "label": "Fatal five",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Saw V",
+              "type": "death",
+              "text": "Strahm traps Hoffman in a glass box. It was the safe option: the box sinks into the floor and the walls close in and crush Strahm.",
+              "tags": [
+                {
+                  "label": "Glass coffin",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Saw V",
+              "type": "event",
+              "text": "John's lawyer hands Jill a box John left her in his will.",
+              "tags": [
+                {
+                  "label": "The box",
+                  "kind": "tech"
+                },
+                {
+                  "label": "Jill Tuck",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw VI",
+              "type": "event",
+              "text": "William Easton, the insurer who turned John down, must decide which of his staff live or die, the way his formula decides claims. Hoffman takes the instructions from Jill's box.",
+              "tags": [
+                {
+                  "label": "William Easton",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw VI",
+              "type": "death",
+              "text": "A widow and her son, whose husband and father Easton refused, decide his fate. The son pulls the lever and Easton dies.",
+              "tags": [
+                {
+                  "label": "Umbrella Health",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Saw VI",
+              "type": "death",
+              "text": "Perez, whose death had been faked, and Agent Dan Erickson trace the Seth Baxter murder to Hoffman. He kills them both and keeps framing the dead Strahm.",
+              "tags": [
+                {
+                  "label": "Lindsey Perez",
+                  "kind": "character"
+                },
+                {
+                  "label": "FBI",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Saw VI / Saw 3D",
+              "type": "turning-point",
+              "text": "Jill shocks Hoffman, straps a new reverse bear trap to his head and leaves. He forces it apart against the window bars and gets out with his face torn open.",
+              "tags": [
+                {
+                  "label": "Reverse bear trap",
+                  "kind": "tech"
+                },
+                {
+                  "label": "Jill Tuck",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw 3D",
+              "type": "event",
+              "text": "Bobby Dagen, who got rich telling a made-up Jigsaw survival story, is put through a real game to save his friends and his wife. He fails, and his wife Joyce dies in the last trap.",
+              "tags": [
+                {
+                  "label": "Bobby Dagen",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw 3D",
+              "type": "death",
+              "text": "Jill turns herself in to internal affairs detective Matt Gibson for protection. Hoffman, smuggled into the station in a body bag, lures Gibson to a remote gun that kills him, then reaches Jill and kills her in the original reverse bear trap.",
+              "tags": [
+                {
+                  "label": "Matt Gibson",
+                  "kind": "character"
+                },
+                {
+                  "label": "Jill Tuck",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Saw 3D",
+              "type": "resolution",
+              "text": "Gordon, John's secret apprentice, and two figures in pig masks catch Hoffman and chain him in the bathroom. Gordon throws the saw out of reach: game over.",
+              "tags": [
+                {
+                  "label": "Lawrence Gordon",
+                  "kind": "character"
+                },
+                {
+                  "label": "The bathroom",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "title": "Ten Years Later: Logan's Game",
+          "color": "#28D7E0",
+          "films": [
+            "Jigsaw"
+          ],
+          "summary": "Bodies turn up a decade after John's death, and the game on screen is not the one the police are finding.",
+          "nodes": [
+            {
+              "era": "Ten years after John's death",
+              "type": "event",
+              "text": "Bodies from a new game start appearing around the city. Detective Brad Halloran suspects the medical examiners, Logan Nelson and Eleanor, who collects Jigsaw replicas.",
+              "tags": [
+                {
+                  "label": "Brad Halloran",
+                  "kind": "character"
+                },
+                {
+                  "label": "Eleanor",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Jigsaw",
+              "type": "paradox",
+              "text": "The barn game shown through the film, with John alive in it, is the original one from years before Saw. The present-day victims are from Logan's copy of it.",
+              "tags": [
+                {
+                  "label": "Two games",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Jigsaw",
+              "type": "death",
+              "text": "In John's barn game, Carly, Mitch and Anna die. Ryan is left chained in the last room.",
+              "tags": [
+                {
+                  "label": "The barn game",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Jigsaw",
+              "type": "turning-point",
+              "text": "Logan and Halloran are strapped into laser collars and told to confess. Logan appears to die; Halloran confesses that he let killers go free, including the man who killed Logan's wife.",
+              "tags": [
+                {
+                  "label": "Laser collars",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Jigsaw",
+              "type": "death",
+              "text": "Logan gets up, reveals himself, records the confession to frame Halloran as the copycat, and kills him with the lasers.",
+              "tags": [
+                {
+                  "label": "Logan Nelson",
+                  "kind": "character"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b7",
+          "title": "Spiral: The Copycat Book",
+          "color": "#FFB02E",
+          "films": [
+            "Spiral: From the Book of Saw"
+          ],
+          "summary": "A standalone story in the same world. A copycat targets corrupt police, and the film never says how long after John's death it is set.",
+          "nodes": [
+            {
+              "era": "Years earlier",
+              "type": "event",
+              "text": "Detective Zeke Banks reported his partner for shooting a witness in cold blood, and his fellow officers have shunned him ever since. The film says twelve years, once fifteen.",
+              "tags": [
+                {
+                  "label": "Zeke Banks",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Spiral",
+              "type": "death",
+              "text": "A copycat in a pig mask kills corrupt officers one by one, starting with a detective in a subway tongue trap, and mails the pieces to the precinct.",
+              "tags": [
+                {
+                  "label": "Copycat",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Spiral",
+              "type": "death",
+              "text": "Captain Angie Garza, who covered up for crooked cops, dies in a hot wax trap.",
+              "tags": [
+                {
+                  "label": "Wax trap",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Spiral",
+              "type": "paradox",
+              "text": "Zeke's new partner, William Schenk, faked his own death. He is the killer, the son of the witness Zeke's partner murdered.",
+              "tags": [
+                {
+                  "label": "William Schenk",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Spiral",
+              "type": "death",
+              "text": "Schenk asks Zeke to join him. Zeke refuses and frees his father, ex-chief Marcus Banks, but the trap forces Marcus to raise a gun and the arriving SWAT team shoots him dead.",
+              "tags": [
+                {
+                  "label": "Marcus Banks",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Spiral",
+              "type": "resolution",
+              "text": "Schenk escapes. A copycat is still loose at the end of the film.",
+              "tags": [
+                {
+                  "label": "Copycat",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "John Kramer",
+          "role": "Jigsaw. A dying engineer who tests people he thinks waste their lives; dies in Saw III but returns in flashbacks.",
+          "color": "#8BA35A"
+        },
+        {
+          "name": "Amanda Young",
+          "role": "Survivor of the reverse bear trap turned apprentice; fails her own test and dies in Saw III.",
+          "color": "#C9A24A"
+        },
+        {
+          "name": "Mark Hoffman",
+          "role": "The detective who copied Jigsaw, was recruited, and took over after John's death.",
+          "color": "#B07CFF"
+        },
+        {
+          "name": "Lawrence Gordon",
+          "role": "The doctor from the bathroom; secretly John's apprentice, revealed in Saw 3D.",
+          "color": "#5AA3A3"
+        },
+        {
+          "name": "Jill Tuck",
+          "role": "John's ex-wife; carries out his last instructions and is killed by Hoffman.",
+          "color": "#E04A3A"
+        },
+        {
+          "name": "Peter Strahm",
+          "role": "FBI agent who works out Hoffman; crushed in Saw V and framed afterwards.",
+          "color": "#28D7E0"
+        },
+        {
+          "name": "Eric Matthews",
+          "role": "Corrupt detective tested in Saw II; dies in the ice blocks at the end of Saw IV.",
+          "color": "#5AA3A3"
+        },
+        {
+          "name": "Logan Nelson",
+          "role": "Medical examiner, John's first apprentice from the barn game; runs the copy game in Jigsaw.",
+          "color": "#28D7E0"
+        },
+        {
+          "name": "Zeke Banks",
+          "role": "Shunned detective in Spiral, hunted by the copycat's game.",
+          "color": "#FFB02E"
+        },
+        {
+          "name": "William Schenk",
+          "role": "Zeke's partner and Spiral's copycat killer; escapes.",
+          "color": "#FFB02E"
+        }
+      ],
+      "items": [
+        {
+          "name": "Reverse bear trap",
+          "desc": "Built by John and Logan; Amanda survives it, Hoffman breaks one, and Jill dies in the original."
+        },
+        {
+          "name": "Billy the puppet",
+          "desc": "The face on John's tapes, first made as a toy for his unborn son."
+        },
+        {
+          "name": "Pig mask",
+          "desc": "Worn by John from the Chinese New Year abduction of Cecil, then by every apprentice."
+        },
+        {
+          "name": "The tapes",
+          "desc": "Recorded instructions that let John keep playing after his death."
+        },
+        {
+          "name": "Jill's box",
+          "desc": "Left to Jill in John's will, with instructions for games and messages for his apprentices."
+        },
+        {
+          "name": "Glass coffin",
+          "desc": "The safe choice in Saw V's crushing room; Hoffman survives in it."
+        }
+      ],
+      "themes": [
+        "One continuity, told sideways. Saw has no branching timelines: the confusion comes from flashbacks, simultaneous films and a lead who dies in the third film but keeps appearing.",
+        "Saw III and Saw IV are simultaneous. Saw IV starts with John's autopsy but its main story runs alongside Saw III and ends at the same door.",
+        "Saw X is a prequel made later. It is set between Saw and Saw II; producers have said about three weeks after the first film.",
+        "Disputed: the calendar. The films never put a year on screen as a title card. Fans such as CZsWorld date the bathroom game to 2004 from props like newspapers and medical files, and some props contradict each other.",
+        "Disputed: Spiral's place. It shares the world and the Jigsaw legend but no characters, and the film gives no gap from John's death.",
+        "Disputed: did John know about Amanda? Saw VI reveals Amanda was at the clinic robbery that cost Jill the baby. Fans argue over whether John ever knew.",
+        "What is next. Blumhouse bought into the franchise in 2025. A new Saw film directed by Mike P. Nelson was reported in late 2026 as aiming for 2028, with no plot announced."
+      ]
+    },
   };
 
   comingSoon = [
@@ -16089,7 +17007,6 @@ class Component extends DCLogic {
     { id:'madmax', title:'Mad Max', accent:'#D9784A', tagline:'Sequel, remake or legend retold? The Wasteland fights back.', meta:'5 films · disputed continuity' },
     { id:'karatekid', title:'Karate Kid', accent:'#E85D75', tagline:'Cobra Kai and Legends merge two dojos into one timeline.', meta:'6 films · 1 series · 2 lines merge' },
     { id:'rocky', title:'Rocky & Creed', accent:'#D4AF37', tagline:'Nearly fifty years of ring time across two generations.', meta:'9 films · two generations' },
-    { id:'saw', title:'Saw', accent:'#8BA35A', tagline:'Non-linear by design: half the sequels are flashbacks in disguise.', meta:'10 films · non-linear by design' },
     { id:'finaldestination', title:'Final Destination', accent:'#5DA9E9', tagline:'Every premonition feeds the next, looping back to Flight 180.', meta:'6 films · Death\'s design' },
     { id:'godzilla', title:'Godzilla (Toho)', accent:'#3FC1C9', tagline:'Four eras, most of them sequels to the 1954 original only.', meta:'30+ Japanese films · 4 eras' },
     { id:'texaschainsaw', title:'Texas Chainsaw Massacre', accent:'#C0503A', tagline:'One 1973 massacre, five incompatible continuities.', meta:'9 films · 5 timelines' },
@@ -16415,7 +17332,7 @@ class Component extends DCLogic {
   };
 
   // ---------- watch order ----------
-  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond','wizarding','halloween','middleearth'];
+  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond','wizarding','halloween','middleearth','saw'];
   WO_NOUN = { dune: 'read and watch' };
   WO_NOUN_TITLE = { dune: 'Read and Watch' };
   // Public URL slugs: the searched phrase (Ahrefs US, keywords/ CSV), lowercase + hyphens.
@@ -16448,6 +17365,7 @@ class Component extends DCLogic {
     wizarding:    { wo: 'harry-potter-movies-in-order',       map: 'harry-potter-timeline' },
     halloween:    { wo: 'halloween-movies-in-order',          map: 'halloween-timeline' },
     middleearth:  { wo: 'lord-of-the-rings-movies-in-order',  map: 'lord-of-the-rings-timeline' },
+    saw:          { wo: 'saw-movies-in-order',                map: 'saw-timeline' },
   };
   woPath = (id) => { const s = this.SLUGS[id]; return s && s.wo ? '/' + s.wo : '/'; };
   mapPath = (id) => { const s = this.SLUGS[id]; return s && s.map ? '/' + s.map : '/timeline'; };
@@ -16497,7 +17415,7 @@ class Component extends DCLogic {
     if (this.state.woData || this.state.woLoading) return;
     this.setState({ woLoading: true });
     try {
-      const res = await fetch('/assets/watch-orders.json?v=08eac3ebc0');
+      const res = await fetch('/assets/watch-orders.json?v=e4cceb6f13');
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const json = await res.json();
       this.setState({ woData: json, woLoading: false });
@@ -17267,7 +18185,7 @@ class Component extends DCLogic {
     starwars: 'stars', startrek: 'stars', alien: 'stars', dune: 'stars', marvel: 'stars', dc: 'stars',
     conjuring: 'mist', twilight: 'mist', predator: 'mist', apes: 'mist',
     fast: 'speed', johnwick: 'speed', bourne: 'speed', rambo: 'speed', bond: 'speed',
-    wizarding: 'mist', halloween: 'mist', middleearth: 'mist',
+    wizarding: 'mist', halloween: 'mist', middleearth: 'mist', saw: 'mist',
   };
   initMotion = () => {
     if (this._moObs || typeof MutationObserver === 'undefined' || typeof IntersectionObserver === 'undefined') return;

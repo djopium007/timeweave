@@ -8099,5 +8099,315 @@
     "ch": "Warner Bros. Rewind"
    }
   }
+ },
+ "saw": {
+  "id": "saw",
+  "intro": "Ten films, one continuity, told out of order on purpose. Release order works best the first time, because the sequels are built around reveals about what happened earlier. Saw X is the exception worth knowing: it was made last but is set between the first two films.",
+  "orders": {
+   "first": {
+    "note": "Watch the first seven films in release order: each one reveals something about the one before, and the twists only land that way. Then watch Saw X, which goes back to John and Amanda between the first two films, then Jigsaw. Spiral is a standalone side story you can watch any time after.",
+    "groups": [
+     {
+      "label": "The original run",
+      "items": [
+       {
+        "id": "saw1",
+        "title": "Saw",
+        "year": 2004,
+        "branch": "The Bathroom and the Con",
+        "why": "Two men chained in a bathroom and a body on the floor. <b>Everything else in the series grows out of this ending.</b>"
+       },
+       {
+        "id": "saw2",
+        "title": "Saw II",
+        "year": 2005,
+        "branch": "The Nerve Gas House",
+        "why": "John lets himself be caught, and a house full of people Detective Matthews framed must find the antidote."
+       },
+       {
+        "id": "saw3",
+        "title": "Saw III",
+        "year": 2006,
+        "branch": "The Gideon Games",
+        "why": "John is dying and a surgeon is kidnapped to keep him alive while a grieving father plays. The ending changes everything."
+       },
+       {
+        "id": "saw4",
+        "title": "Saw IV",
+        "year": 2007,
+        "branch": "The Gideon Games",
+        "why": "Starts with John on the autopsy table, then runs at the same time as Saw III. <b>Watch it straight after Saw III.</b>"
+       },
+       {
+        "id": "saw5",
+        "title": "Saw V",
+        "year": 2008,
+        "branch": "Hoffman Takes Over",
+        "why": "The FBI agent left at the end of Saw IV closes in on the apprentice, while five strangers play their own game."
+       },
+       {
+        "id": "saw6",
+        "title": "Saw VI",
+        "year": 2009,
+        "branch": "Hoffman Takes Over",
+        "why": "The games John planned before he died, aimed at his own health insurer."
+       },
+       {
+        "id": "saw3d",
+        "title": "Saw 3D",
+        "year": 2010,
+        "branch": "Hoffman Takes Over",
+        "why": "Also sold as Saw: The Final Chapter. It closes the original story and answers the first film's biggest question."
+       }
+      ]
+     },
+     {
+      "label": "Then the later films",
+      "items": [
+       {
+        "id": "sawx",
+        "title": "Saw X",
+        "year": 2023,
+        "branch": "The Bathroom and the Con",
+        "why": "Made in 2023 but set between Saw and Saw II. It works best once you know John and Amanda, so save it until here."
+       },
+       {
+        "id": "jigsaw",
+        "title": "Jigsaw",
+        "year": 2017,
+        "branch": "Ten Years Later: Logan's Game",
+        "why": "Ten years after John's death, new bodies appear. Part of it is a flashback to before the first film."
+       },
+       {
+        "id": "spiral",
+        "title": "Spiral: From the Book of Saw",
+        "year": 2021,
+        "branch": "Spiral: The Copycat Book",
+        "why": "A standalone copycat story set in the same world, with new characters. Optional."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "The order the films came out. Saw IV and Saw III overlap in story time, and Saw X jumps back to between the first two films.",
+    "groups": [],
+    "items": [
+     {
+      "id": "saw1",
+      "title": "Saw",
+      "year": 2004,
+      "branch": "The Bathroom and the Con"
+     },
+     {
+      "id": "saw2",
+      "title": "Saw II",
+      "year": 2005,
+      "branch": "The Nerve Gas House"
+     },
+     {
+      "id": "saw3",
+      "title": "Saw III",
+      "year": 2006,
+      "branch": "The Gideon Games"
+     },
+     {
+      "id": "saw4",
+      "title": "Saw IV",
+      "year": 2007,
+      "branch": "The Gideon Games"
+     },
+     {
+      "id": "saw5",
+      "title": "Saw V",
+      "year": 2008,
+      "branch": "Hoffman Takes Over"
+     },
+     {
+      "id": "saw6",
+      "title": "Saw VI",
+      "year": 2009,
+      "branch": "Hoffman Takes Over"
+     },
+     {
+      "id": "saw3d",
+      "title": "Saw 3D",
+      "year": 2010,
+      "branch": "Hoffman Takes Over"
+     },
+     {
+      "id": "jigsaw",
+      "title": "Jigsaw",
+      "year": 2017,
+      "branch": "Ten Years Later: Logan's Game"
+     },
+     {
+      "id": "spiral",
+      "title": "Spiral: From the Book of Saw",
+      "year": 2021,
+      "branch": "Spiral: The Copycat Book"
+     },
+     {
+      "id": "sawx",
+      "title": "Saw X",
+      "year": 2023,
+      "branch": "The Bathroom and the Con"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order by each film's main action. John's origin is spread across flashbacks in Saw IV, V, VI and Jigsaw, so no film covers it alone. The films never show a calendar year, so the labels give the gaps they do state. Some guides put Jigsaw first because its flashback game is the earliest footage, but its main story is set ten years after John's death.",
+    "groups": [],
+    "items": [
+     {
+      "id": "saw1",
+      "title": "Saw",
+      "year": 2004,
+      "branch": "The Bathroom and the Con",
+      "setLabel": "The bathroom game"
+     },
+     {
+      "id": "sawx",
+      "title": "Saw X",
+      "year": 2023,
+      "branch": "The Bathroom and the Con",
+      "setLabel": "Between Saw and Saw II",
+      "why": "The producers have said about three weeks after Saw."
+     },
+     {
+      "id": "saw2",
+      "title": "Saw II",
+      "year": 2005,
+      "branch": "The Nerve Gas House",
+      "setLabel": "After Saw and Saw X"
+     },
+     {
+      "id": "saw3",
+      "title": "Saw III",
+      "year": 2006,
+      "branch": "The Gideon Games",
+      "setLabel": "Six months after Saw II"
+     },
+     {
+      "id": "saw4",
+      "title": "Saw IV",
+      "year": 2007,
+      "branch": "The Gideon Games",
+      "setLabel": "The same days as Saw III",
+      "why": "Its main story runs alongside Saw III; only the opening autopsy comes after."
+     },
+     {
+      "id": "saw5",
+      "title": "Saw V",
+      "year": 2008,
+      "branch": "Hoffman Takes Over",
+      "setLabel": "Straight after Saw III and IV"
+     },
+     {
+      "id": "saw6",
+      "title": "Saw VI",
+      "year": 2009,
+      "branch": "Hoffman Takes Over",
+      "setLabel": "Soon after Saw V"
+     },
+     {
+      "id": "saw3d",
+      "title": "Saw 3D",
+      "year": 2010,
+      "branch": "Hoffman Takes Over",
+      "setLabel": "After Saw VI"
+     },
+     {
+      "id": "jigsaw",
+      "title": "Jigsaw",
+      "year": 2017,
+      "branch": "Ten Years Later: Logan's Game",
+      "setLabel": "Ten years after John's death",
+      "why": "Its flashback game is from before Saw, the earliest scenes in the series."
+     },
+     {
+      "id": "spiral",
+      "title": "Spiral: From the Book of Saw",
+      "year": 2021,
+      "branch": "Spiral: The Copycat Book",
+      "setLabel": "Undated, after the Jigsaw killings",
+      "why": "The film never says how long after John's death it is set."
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Saw movies in?",
+    "a": "For a first watch, go in release order: Saw, Saw II, Saw III, Saw IV, Saw V, Saw VI and Saw 3D, then Saw X, then Jigsaw. Spiral: From the Book of Saw is a standalone side story you can watch any time after. Release order keeps the twists in the order they were designed."
+   },
+   {
+    "q": "How many Saw movies are there?",
+    "a": "Ten: Saw (2004), Saw II (2005), Saw III (2006), Saw IV (2007), Saw V (2008), Saw VI (2009), Saw 3D (2010, also called Saw: The Final Chapter), Jigsaw (2017), Spiral: From the Book of Saw (2021) and Saw X (2023)."
+   },
+   {
+    "q": "What is the Saw movies in chronological order?",
+    "a": "By main story: Saw, Saw X, Saw II, Saw III and Saw IV (which happen at the same time), Saw V, Saw VI, Saw 3D, Jigsaw, then Spiral. Jigsaw opens with a flashback game from before the first film, which is why some lists put it first, but most of it is set ten years after John Kramer's death."
+   },
+   {
+    "q": "Where does Saw X fit in the timeline?",
+    "a": "Between Saw and Saw II. The producers have said it takes place about three weeks after the first film. John travels to Mexico for a cancer cure that turns out to be a con, and Amanda helps him test the people behind it."
+   },
+   {
+    "q": "Do Saw III and Saw IV happen at the same time?",
+    "a": "Yes. Saw IV opens with John Kramer's autopsy, after his death, but its main story runs alongside Saw III, and both films end at the same door. That is why Saw IV is best watched straight after Saw III."
+   },
+   {
+    "q": "Is Spiral part of the Saw timeline?",
+    "a": "It is set in the same world, where the Jigsaw killings are history, but it shares no characters with the other films and never says how long after John Kramer's death it takes place. Treat it as a standalone copycat story."
+   },
+   {
+    "q": "Will there be a Saw 11?",
+    "a": "A new film is in the works. Blumhouse bought into the franchise in 2025, and in late 2026 trade reports named Mike P. Nelson as director, with James Wan producing and a 2028 release targeted. No title, plot or exact date had been announced as of December 2026."
+   }
+  ],
+  "trailers": {
+   "saw1": {
+    "yt": "zaANSeQ3La4",
+    "ch": "Lionsgate Movies"
+   },
+   "saw2": {
+    "yt": "Lq2AzZB6DUE",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "saw3": {
+    "yt": "sH6V_bjE0I8",
+    "ch": "LionsgateShopGlobal"
+   },
+   "saw4": {
+    "yt": "fsGfHKOPUE8",
+    "ch": "LionsgateFilmsUK"
+   },
+   "saw5": {
+    "yt": "x5T-krD5z7o",
+    "ch": "LionsgateFilmsUK"
+   },
+   "saw6": {
+    "yt": "XKxcf50t1xE",
+    "ch": "Lionsgate Movies"
+   },
+   "saw3d": {
+    "yt": "flq-tZGFNQk",
+    "ch": "Lionsgate Movies"
+   },
+   "jigsaw": {
+    "yt": "vPP6aIw1vgY",
+    "ch": "Lionsgate Movies"
+   },
+   "spiral": {
+    "yt": "gzy6ORqE9IY",
+    "ch": "Lionsgate Movies"
+   },
+   "sawx": {
+    "yt": "t3PzUo4P21c",
+    "ch": "Lionsgate Movies"
+   }
+  }
  }
 }
