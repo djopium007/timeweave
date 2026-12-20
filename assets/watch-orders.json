@@ -8409,5 +8409,308 @@
     "ch": "Lionsgate Movies"
    }
   }
+ },
+ "jurassic": {
+  "id": "jurassic",
+  "intro": "Seven films on one straight line: release order is also story order, so there is no wrong way in. The only real choice is whether to add the two Netflix series, which slot in between the Jurassic World films.",
+  "orders": {
+   "first": {
+    "note": "Watch the seven films in the order they came out. Each one follows on from the last, and the later films lean on the first one's characters and places. The two Netflix series are optional extras: Camp Cretaceous fits after Jurassic World, Chaos Theory after Fallen Kingdom.",
+    "groups": [
+     {
+      "label": "The Jurassic Park films",
+      "items": [
+       {
+        "id": "jp1",
+        "title": "Jurassic Park",
+        "year": 1993,
+        "branch": "The First Park: Isla Nublar",
+        "why": "The park, the storm and the fences going dead. <b>Every later film builds on this one.</b>"
+       },
+       {
+        "id": "lostworld",
+        "title": "The Lost World: Jurassic Park",
+        "year": 1997,
+        "branch": "Site B: Isla Sorna",
+        "why": "Four years later Malcolm goes to Site B, the second island where InGen bred its animals, and a T. rex ends up in San Diego."
+       },
+       {
+        "id": "jp3",
+        "title": "Jurassic Park III",
+        "year": 2001,
+        "branch": "Site B: Isla Sorna",
+        "why": "Grant is tricked into a rescue on Site B. The shortest of the films, and the end of the first era."
+       }
+      ]
+     },
+     {
+      "label": "Then the Jurassic World films",
+      "items": [
+       {
+        "id": "jw",
+        "title": "Jurassic World",
+        "year": 2015,
+        "branch": "Jurassic World: The Park Finally Opens",
+        "why": "22 years after the first park, Hammond's dream is finally open on Isla Nublar, until a hybrid gets loose."
+       },
+       {
+        "id": "fk",
+        "title": "Jurassic World: Fallen Kingdom",
+        "year": 2018,
+        "branch": "Dinosaurs Loose: The Mainland Era",
+        "why": "The island's volcano erupts and the rescued animals are sold. <b>The ending changes the whole series.</b>"
+       },
+       {
+        "id": "dominion",
+        "title": "Jurassic World Dominion",
+        "year": 2022,
+        "branch": "Dinosaurs Loose: The Mainland Era",
+        "why": "Dinosaurs live everywhere, and Grant, Sattler and Malcolm return alongside Owen and Claire."
+       }
+      ]
+     },
+     {
+      "label": "Then the new era",
+      "items": [
+       {
+        "id": "rebirth",
+        "title": "Jurassic World Rebirth",
+        "year": 2025,
+        "branch": "Rebirth: The Equatorial Zone",
+        "why": "Five years after Dominion, with a new cast. It works on its own, but lands better once you know the earlier films."
+       }
+      ]
+     },
+     {
+      "label": "Optional: the Netflix series",
+      "items": [
+       {
+        "id": "camp",
+        "title": "Jurassic World Camp Cretaceous",
+        "year": 2020,
+        "kind": "tv",
+        "branch": "Jurassic World: The Park Finally Opens",
+        "why": "Animated. Six kids at Jurassic World's adventure camp are stranded when the park falls. Best after Jurassic World."
+       },
+       {
+        "id": "chaos",
+        "title": "Jurassic World: Chaos Theory",
+        "year": 2024,
+        "kind": "tv",
+        "branch": "Dinosaurs Loose: The Mainland Era",
+        "why": "Animated sequel to Camp Cretaceous, set after Fallen Kingdom. Its final season runs into Dominion's ending. Best after Fallen Kingdom."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "The order they came out, with the two animated Netflix series in their first-release years. For the films, release order and story order are the same.",
+    "groups": [],
+    "items": [
+     {
+      "id": "jp1",
+      "title": "Jurassic Park",
+      "year": 1993,
+      "branch": "The First Park: Isla Nublar"
+     },
+     {
+      "id": "lostworld",
+      "title": "The Lost World: Jurassic Park",
+      "year": 1997,
+      "branch": "Site B: Isla Sorna"
+     },
+     {
+      "id": "jp3",
+      "title": "Jurassic Park III",
+      "year": 2001,
+      "branch": "Site B: Isla Sorna"
+     },
+     {
+      "id": "jw",
+      "title": "Jurassic World",
+      "year": 2015,
+      "branch": "Jurassic World: The Park Finally Opens"
+     },
+     {
+      "id": "fk",
+      "title": "Jurassic World: Fallen Kingdom",
+      "year": 2018,
+      "branch": "Dinosaurs Loose: The Mainland Era"
+     },
+     {
+      "id": "camp",
+      "title": "Jurassic World Camp Cretaceous",
+      "year": 2020,
+      "kind": "tv",
+      "branch": "Jurassic World: The Park Finally Opens",
+      "why": "Premiered on Netflix in 2020 and ran for five seasons."
+     },
+     {
+      "id": "dominion",
+      "title": "Jurassic World Dominion",
+      "year": 2022,
+      "branch": "Dinosaurs Loose: The Mainland Era"
+     },
+     {
+      "id": "chaos",
+      "title": "Jurassic World: Chaos Theory",
+      "year": 2024,
+      "kind": "tv",
+      "branch": "Dinosaurs Loose: The Mainland Era",
+      "why": "Premiered on Netflix in 2024 and ran for four seasons."
+     },
+     {
+      "id": "rebirth",
+      "title": "Jurassic World Rebirth",
+      "year": 2025,
+      "branch": "Rebirth: The Equatorial Zone"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order. The films never put a calendar year on screen, so the labels use the gaps between them; the usual 1993 to 2027 years are worked out from release dates and those gaps. The short film Battle at Big Rock, set a year after Fallen Kingdom, is left out.",
+    "groups": [],
+    "items": [
+     {
+      "id": "jp1",
+      "title": "Jurassic Park",
+      "year": 1993,
+      "branch": "The First Park: Isla Nublar",
+      "setLabel": "The first park"
+     },
+     {
+      "id": "lostworld",
+      "title": "The Lost World: Jurassic Park",
+      "year": 1997,
+      "branch": "Site B: Isla Sorna",
+      "setLabel": "Four years later"
+     },
+     {
+      "id": "jp3",
+      "title": "Jurassic Park III",
+      "year": 2001,
+      "branch": "Site B: Isla Sorna",
+      "setLabel": "After The Lost World",
+      "why": "Guides usually put it eight years after the first park, from the release dates; the film does not say."
+     },
+     {
+      "id": "jw",
+      "title": "Jurassic World",
+      "year": 2015,
+      "branch": "Jurassic World: The Park Finally Opens",
+      "setLabel": "22 years after the first park"
+     },
+     {
+      "id": "camp",
+      "title": "Jurassic World Camp Cretaceous",
+      "year": 2020,
+      "kind": "tv",
+      "branch": "Jurassic World: The Park Finally Opens",
+      "setLabel": "During and after Jurassic World",
+      "why": "Starts the same week as Jurassic World and follows the kids through the months they are stranded after the park falls."
+     },
+     {
+      "id": "fk",
+      "title": "Jurassic World: Fallen Kingdom",
+      "year": 2018,
+      "branch": "Dinosaurs Loose: The Mainland Era",
+      "setLabel": "Three years after Jurassic World"
+     },
+     {
+      "id": "chaos",
+      "title": "Jurassic World: Chaos Theory",
+      "year": 2024,
+      "kind": "tv",
+      "branch": "Dinosaurs Loose: The Mainland Era",
+      "setLabel": "Six years after Camp Cretaceous",
+      "why": "Set between Fallen Kingdom and Dominion; the final season catches up with Dominion's climax."
+     },
+     {
+      "id": "dominion",
+      "title": "Jurassic World Dominion",
+      "year": 2022,
+      "branch": "Dinosaurs Loose: The Mainland Era",
+      "setLabel": "Four years after Fallen Kingdom"
+     },
+     {
+      "id": "rebirth",
+      "title": "Jurassic World Rebirth",
+      "year": 2025,
+      "branch": "Rebirth: The Equatorial Zone",
+      "setLabel": "Five years after Dominion"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Jurassic Park movies in?",
+    "a": "Watch them in release order: Jurassic Park, The Lost World: Jurassic Park, Jurassic Park III, Jurassic World, Jurassic World: Fallen Kingdom, Jurassic World Dominion and Jurassic World Rebirth. For these films release order is also story order, so there is nothing to rearrange."
+   },
+   {
+    "q": "How many Jurassic Park movies are there?",
+    "a": "Seven, as of December 2026: three Jurassic Park films (1993 to 2001), three Jurassic World films (2015 to 2022) and Jurassic World Rebirth (2025). There are also two animated Netflix series, Camp Cretaceous and Chaos Theory, and a short film, Battle at Big Rock."
+   },
+   {
+    "q": "What are the Jurassic Park movies in chronological order?",
+    "a": "The same as release order. If you add the extras, Camp Cretaceous runs alongside and after Jurassic World, Battle at Big Rock is set a year after Fallen Kingdom, and Chaos Theory runs from after Fallen Kingdom into the climax of Dominion."
+   },
+   {
+    "q": "Do I need to watch Camp Cretaceous and Chaos Theory?",
+    "a": "No. The films never depend on them. Camp Cretaceous follows six kids stranded on Isla Nublar when Jurassic World falls, and Chaos Theory picks them up six years later, with its final season running into the ending of Dominion. Watch them if you want more of that era."
+   },
+   {
+    "q": "Is Jurassic World connected to Jurassic Park?",
+    "a": "Yes. Jurassic World is a direct sequel set 22 years after the first park, on the same island, Isla Nublar, and Henry Wu returns from the first film. Dominion brings back Alan Grant, Ellie Sattler and Ian Malcolm."
+   },
+   {
+    "q": "Where does Jurassic World Rebirth fit in the timeline?",
+    "a": "Rebirth is set five years after Dominion, when most dinosaurs have died out away from the equator. It has a new cast and works as a fresh start, but it follows on from the world Dominion left behind."
+   },
+   {
+    "q": "Will there be another Jurassic World movie?",
+    "a": "A sequel to Rebirth is reported to be in development, written by David Koepp with the Rebirth leads expected back. Director Gareth Edwards left the project in August 2026. J.A. Bayona was reported in October 2026 as the frontrunner to replace him, but Universal had not announced a director, title or release date as of December 2026."
+   }
+  ],
+  "trailers": {
+   "jp1": {
+    "yt": "_jKEqDKpJLw",
+    "ch": "Amblin Entertainment"
+   },
+   "lostworld": {
+    "yt": "AWu3yneSmcQ",
+    "ch": "Amblin Entertainment"
+   },
+   "jp3": {
+    "yt": "EwhpCA6Lsr0",
+    "ch": "Amblin Entertainment"
+   },
+   "jw": {
+    "yt": "RFinNxS5KN4",
+    "ch": "Universal Pictures"
+   },
+   "camp": {
+    "yt": "CRTIrK3Kku8",
+    "ch": "Netflix"
+   },
+   "fk": {
+    "yt": "vn9mMeWcgoM",
+    "ch": "Universal Pictures"
+   },
+   "chaos": {
+    "yt": "ftbjh-3OsuA",
+    "ch": "Jurassic World"
+   },
+   "dominion": {
+    "yt": "fb5ELWi-ekk",
+    "ch": "Universal Pictures"
+   },
+   "rebirth": {
+    "yt": "jan5CFWs9ic",
+    "ch": "Universal Pictures"
+   }
+  }
  }
 }

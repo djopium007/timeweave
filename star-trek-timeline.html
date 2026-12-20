@@ -17000,12 +17000,761 @@ class Component extends DCLogic {
         "What is next. Blumhouse bought into the franchise in 2025. A new Saw film directed by Mike P. Nelson was reported in late 2026 as aiming for 2028, with no plot announced."
       ]
     },
+    jurassic: {
+      "id": "jurassic",
+      "title": "Jurassic Park",
+      "accent": "#C8860D",
+      "tagline": "Seven films, two islands, a park that finally opens and falls, and dinosaurs that end up everywhere.",
+      "blurb": "One straight line across seven films: a park that fails, an island left wild, a park that finally opens and falls, then dinosaurs everywhere.",
+      "meta": "7 films · 2 series · 6 branches",
+      "framing": "Jurassic Park never time travels and never reboots. It is one straight line that moves outward: one island park that fails before it opens, a second island where the animals ran wild, a rebuilt park that falls 22 years later, dinosaurs loose on the mainland, and by Rebirth a world whose climate has proved inhospitable to most of them. The branches below are those eras in story order, with the two Netflix series and the short film slotted in where they happen. Michael Crichton's novels tell a different version of the story and sit in their own branch.",
+      "forkLabel": "Isla Nublar · life finds a way",
+      "films": [
+        "Jurassic Park (1993)",
+        "The Lost World: Jurassic Park (1997)",
+        "Jurassic Park III (2001)",
+        "Jurassic World (2015)",
+        "Jurassic World: Fallen Kingdom (2018)",
+        "Jurassic World Dominion (2022)",
+        "Jurassic World Rebirth (2025)"
+      ],
+      "branches": [
+        {
+          "id": "b1",
+          "title": "The First Park: Isla Nublar",
+          "color": "#ffb02e",
+          "films": [
+            "Jurassic Park"
+          ],
+          "summary": "InGen brings dinosaurs back from amber DNA, and the park fails in a single stormy weekend before it ever opens.",
+          "nodes": [
+            {
+              "era": "65 million years ago",
+              "type": "event",
+              "text": "Mosquitoes that fed on dinosaur blood are trapped in tree sap that hardens into amber. Dominion's extended-edition prologue stages this era, ending with a Giganotosaurus killing a T. rex.",
+              "tags": [
+                {
+                  "label": "Amber DNA",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Before the first park",
+              "type": "event",
+              "text": "John Hammond's InGen clones dinosaurs from that amber DNA, fills the gaps with frog DNA and makes every animal female so none can breed. The park is built on Isla Nublar, off Costa Rica.",
+              "tags": [
+                {
+                  "label": "InGen",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "The first park",
+              "type": "death",
+              "text": "A raptor kills a park worker during a transfer. The investors' lawyer Donald Gennaro demands an inspection: Hammond invites Alan Grant and Ellie Sattler, Gennaro brings Ian Malcolm, and Hammond's grandchildren Lex and Tim join the tour.",
+              "tags": [
+                {
+                  "label": "Velociraptors",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "The first park",
+              "type": "turning-point",
+              "text": "Programmer Dennis Nedry, paid by Biosyn's Lewis Dodgson, shuts down security during a storm to smuggle embryos out in a fake shaving-cream can. The fences go dead.",
+              "tags": [
+                {
+                  "label": "Biosyn",
+                  "kind": "event"
+                },
+                {
+                  "label": "Dennis Nedry",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The first park",
+              "type": "death",
+              "text": "The T. rex breaks out, eats Gennaro and injures Malcolm. A Dilophosaurus kills Nedry, and the embryo can is lost in the mud.",
+              "tags": [
+                {
+                  "label": "Rexy",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The first park",
+              "type": "paradox",
+              "text": "Grant finds hatched eggs in the wild. The frog DNA has let some of the all-female animals change sex: life has found a way.",
+              "tags": [
+                {
+                  "label": "Life finds a way",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "The first park",
+              "type": "death",
+              "text": "Rebooting the system frees the raptors. They kill chief engineer Ray Arnold and game warden Robert Muldoon.",
+              "tags": [
+                {
+                  "label": "Robert Muldoon",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "The first park",
+              "type": "resolution",
+              "text": "The T. rex crashes into the visitor centre and kills the last raptors. Hammond, Grant, Sattler, Malcolm, Lex and Tim escape by helicopter, and the park never opens.",
+              "tags": [
+                {
+                  "label": "Park abandoned",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "title": "Site B: Isla Sorna",
+          "color": "#39d98a",
+          "films": [
+            "The Lost World: Jurassic Park",
+            "Jurassic Park III"
+          ],
+          "summary": "The secret second island where InGen bred its animals, left to run wild, then raided, then fenced off by law.",
+          "nodes": [
+            {
+              "era": "Four years later",
+              "type": "event",
+              "text": "A British family's daughter is attacked by Compsognathus on a beach on Isla Sorna. The scandal lets Hammond's nephew Peter Ludlow take control of InGen.",
+              "tags": [
+                {
+                  "label": "Peter Ludlow",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Four years later",
+              "type": "turning-point",
+              "text": "Hammond reveals Site B, the island where InGen bred its animals. Abandoned after a hurricane, they have lived wild ever since. Malcolm goes to bring back his girlfriend, Sarah Harding, who is already there documenting them.",
+              "tags": [
+                {
+                  "label": "Site B",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Four years later",
+              "type": "event",
+              "text": "Ludlow's InGen hunters, led by Roland Tembo, round up animals for a park in San Diego. Nick Van Owen frees them and takes an injured baby T. rex back to the team's trailer.",
+              "tags": [
+                {
+                  "label": "Roland Tembo",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Four years later",
+              "type": "death",
+              "text": "Two adult T. rexes push the trailer over a cliff edge and kill Eddie Carr. Compsognathus kill Dieter Stark, the T. rexes kill several hunters in a night attack on the camp, and raptors pick off more in the long grass, including Ajay Sidhu.",
+              "tags": [
+                {
+                  "label": "Eddie Carr",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Four years later",
+              "type": "death",
+              "text": "The captured male T. rex escapes from the ship that brings it to San Diego and rampages through the city. Ludlow is killed by the infant T. rex.",
+              "tags": [
+                {
+                  "label": "San Diego",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Four years later",
+              "type": "resolution",
+              "text": "The male T. rex and its infant are shipped back to Isla Sorna, and Hammond calls for the island to be left alone as a sanctuary.",
+              "tags": [
+                {
+                  "label": "Sorna sanctuary",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "After The Lost World",
+              "type": "event",
+              "text": "Eric Kirby goes missing on Isla Sorna after a parasailing accident. His parents, Paul and Amanda, trick Grant into guiding an illegal rescue flight.",
+              "tags": [
+                {
+                  "label": "Eric Kirby",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "After The Lost World",
+              "type": "death",
+              "text": "A Spinosaurus downs their plane and kills the mercenaries Cooper and Nash, then kills a T. rex in a fight. Raptors later kill Udesky.",
+              "tags": [
+                {
+                  "label": "Spinosaurus",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "After The Lost World",
+              "type": "turning-point",
+              "text": "Grant's assistant Billy Brennan stole two raptor eggs, which is why the pack keeps hunting them. The group hands the eggs back, and Grant uses Billy's replica raptor resonating chamber to calm the pack.",
+              "tags": [
+                {
+                  "label": "Resonating chamber",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "After The Lost World",
+              "type": "resolution",
+              "text": "Ellie, reached by satellite phone, sends the Navy and Marines. Billy turns out to be alive, and three Pteranodons fly off the island toward new territory.",
+              "tags": [
+                {
+                  "label": "Pteranodons escape",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "title": "Jurassic World: The Park Finally Opens",
+          "color": "#28d7e0",
+          "films": [
+            "Jurassic World",
+            "Jurassic World Camp Cretaceous (series)"
+          ],
+          "summary": "Hammond's dream finally opens on Isla Nublar, runs for years, and falls to a hybrid built to sell tickets.",
+          "nodes": [
+            {
+              "era": "Between the films",
+              "type": "event",
+              "text": "On his deathbed Hammond entrusts his dream to Simon Masrani, whose company owns InGen and builds Jurassic World on Isla Nublar. The first park's visitor centre is left standing, overgrown, in a closed-off part of the island.",
+              "tags": [
+                {
+                  "label": "Simon Masrani",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "22 years after the first park",
+              "type": "event",
+              "text": "Jurassic World is a busy resort. Owen Grady is training four raptors, Blue, Charlie, Delta and Echo, while InGen's Vic Hoskins wants them as military weapons.",
+              "tags": [
+                {
+                  "label": "Blue",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "22 years after the first park",
+              "type": "turning-point",
+              "text": "Henry Wu's hybrid, the Indominus rex, fakes an escape, breaks free and claws out its tracker. It kills for sport, wipes out a containment unit and smashes the aviary.",
+              "tags": [
+                {
+                  "label": "Indominus rex",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "22 years after the first park",
+              "type": "death",
+              "text": "Masrani dies when his helicopter crashes into the aviary. Claire's assistant Zara is eaten by the Mosasaurus, and Hoskins is killed by a raptor.",
+              "tags": [
+                {
+                  "label": "Simon Masrani",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "22 years after the first park",
+              "type": "turning-point",
+              "text": "The raptors side with the Indominus, which turns out to be part raptor, until Owen wins Blue back. Charlie, Delta and Echo are all killed.",
+              "tags": [
+                {
+                  "label": "Raptor squad",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "22 years after the first park",
+              "type": "resolution",
+              "text": "Claire lures the first park's T. rex out with a flare. Rexy and Blue drive the Indominus to the lagoon, where the Mosasaurus drags it under. Wu has already been flown out with hybrid embryos.",
+              "tags": [
+                {
+                  "label": "Rexy",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "During and after Jurassic World",
+              "type": "event",
+              "text": "Camp Cretaceous (Netflix, 5 seasons): six kids at the park's new adventure camp, later called the Nublar Six, are stranded when the park falls. They survive for months, first on Isla Nublar and then on a private island, before they are rescued.",
+              "tags": [
+                {
+                  "label": "Nublar Six",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "title": "Dinosaurs Loose: The Mainland Era",
+          "color": "#ff2a1f",
+          "films": [
+            "Jurassic World: Fallen Kingdom",
+            "Battle at Big Rock (short)",
+            "Jurassic World: Chaos Theory (series)",
+            "Jurassic World Dominion"
+          ],
+          "summary": "Isla Nublar's volcano erupts, the rescued animals are sold, and a girl's choice lets them loose on the mainland for good.",
+          "nodes": [
+            {
+              "era": "Three years after Jurassic World",
+              "type": "event",
+              "text": "Six months after the park falls, mercenaries take a bone sample from the Indominus at the bottom of the lagoon. Three years after Jurassic World, Isla Nublar's volcano is about to erupt, and Claire now runs the Dinosaur Protection Group.",
+              "tags": [
+                {
+                  "label": "Indominus bone",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Three years after Jurassic World",
+              "type": "turning-point",
+              "text": "Benjamin Lockwood, Hammond's old partner, pays for a rescue, but his aide Eli Mills is using it as cover. Ken Wheatley's mercenaries ship the animals to Lockwood's estate for auction as the island burns.",
+              "tags": [
+                {
+                  "label": "Eli Mills",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Three years after Jurassic World",
+              "type": "death",
+              "text": "Mills kills Lockwood when Lockwood learns of the auction and orders him to call the police.",
+              "tags": [
+                {
+                  "label": "Maisie Lockwood",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Three years after Jurassic World",
+              "type": "death",
+              "text": "Wu's new hybrid, the Indoraptor, kills Wheatley and the auctioneer. Mills tells Maisie she was made from Lockwood's late daughter, Charlotte; Dominion later explains how. Blue knocks the Indoraptor onto a horned skull.",
+              "tags": [
+                {
+                  "label": "Indoraptor",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Three years after Jurassic World",
+              "type": "turning-point",
+              "text": "With poison gas filling the vault, Maisie opens the doors and the dinosaurs escape into the mainland. Rexy kills Mills as he flees with the Indominus bone, which she crushes underfoot. Blue chooses to stay free, and Malcolm tells the Senate the new era has begun.",
+              "tags": [
+                {
+                  "label": "The mainland release",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "One year after the escape",
+              "type": "event",
+              "text": "Battle at Big Rock (short film): a family camping in Big Rock National Park is caught between a Nasutoceratops and an Allosaurus.",
+              "tags": [
+                {
+                  "label": "Short film",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Six years after Camp Cretaceous",
+              "type": "event",
+              "text": "Chaos Theory (Netflix, 4 seasons): the grown-up Nublar Six reunite to uncover who is hunting them in a world full of loose dinosaurs. The final season reaches Biosyn Valley during Dominion's climax.",
+              "tags": [
+                {
+                  "label": "Nublar Six",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Four years after the escape",
+              "type": "event",
+              "text": "Dinosaurs now live wild around the world and are traded on a black market. Owen and Claire hide Maisie in the Sierra Nevada, where Blue arrives with a baby, Beta, born without a mate.",
+              "tags": [
+                {
+                  "label": "Beta",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Four years after the escape",
+              "type": "turning-point",
+              "text": "Biosyn's Lewis Dodgson has Maisie and Beta kidnapped. Giant locusts, created by Wu at Biosyn, are stripping crops not grown from Biosyn seed, so Ellie recruits Grant to investigate, with Malcolm working inside Biosyn.",
+              "tags": [
+                {
+                  "label": "Locusts",
+                  "kind": "tech"
+                },
+                {
+                  "label": "Lewis Dodgson",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Four years after the escape",
+              "type": "event",
+              "text": "Owen and Claire track Maisie to a dinosaur market in Malta, then fly with pilot Kayla Watts into Biosyn Valley in the Dolomites, where a Quetzalcoatlus brings their plane down.",
+              "tags": [
+                {
+                  "label": "Biosyn Valley",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Four years after the escape",
+              "type": "turning-point",
+              "text": "Wu reveals that Charlotte Lockwood created Maisie from her own DNA alone and edited out the disease that killed her. Studying Maisie and Beta lets him release a locust carrying a pathogen that wipes out the swarm.",
+              "tags": [
+                {
+                  "label": "Charlotte Lockwood",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Four years after the escape",
+              "type": "death",
+              "text": "Dodgson flees with embryos and is killed by Dilophosaurus. Rexy and a Therizinosaurus kill the Giganotosaurus.",
+              "tags": [
+                {
+                  "label": "Giganotosaurus",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Four years after the escape",
+              "type": "resolution",
+              "text": "Biosyn is exposed, Beta is returned to Blue, and Grant, Sattler and Malcolm head off to testify. People start learning to live alongside dinosaurs.",
+              "tags": [
+                {
+                  "label": "Coexistence",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "title": "Rebirth: The Equatorial Zone",
+          "color": "#b07cff",
+          "films": [
+            "Jurassic World Rebirth"
+          ],
+          "summary": "Earth's climate has proved inhospitable to most dinosaurs, and the last big ones survive on islands near the equator.",
+          "nodes": [
+            {
+              "era": "17 years before Rebirth",
+              "type": "death",
+              "text": "At a secret InGen research site on Île Saint-Hubert, a dropped candy wrapper jams a security door, and a mutant hybrid, the Distortus rex, kills a technician. The facility is abandoned.",
+              "tags": [
+                {
+                  "label": "Distortus rex",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Five years after Dominion",
+              "type": "event",
+              "text": "Most dinosaurs have died out away from the equator and survive in a band of tropical islands closed to people. Martin Krebs of the drug company ParkerGenix hires operative Zora Bennett and paleontologist Henry Loomis to take blood from the biggest animal on land, at sea and in the air.",
+              "tags": [
+                {
+                  "label": "ParkerGenix",
+                  "kind": "event"
+                },
+                {
+                  "label": "Zora Bennett",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Five years after Dominion",
+              "type": "death",
+              "text": "Duncan Kincaid's boat crew picks up the Delgado family after a Mosasaurus sinks their sailboat. The team gets its Mosasaurus sample, but a Mosasaurus and Spinosaurus attack wrecks the boat and kills Bobby Atwater.",
+              "tags": [
+                {
+                  "label": "Mosasaurus",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Five years after Dominion",
+              "type": "death",
+              "text": "On Île Saint-Hubert a Spinosaurus kills Nina on the shore. The team then takes blood from a Titanosaurus and from a Quetzalcoatlus egg, and a Quetzalcoatlus swallows LeClerc.",
+              "tags": [
+                {
+                  "label": "Quetzalcoatlus",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Five years after Dominion",
+              "type": "event",
+              "text": "Separated from the team, the Delgados cross the island on their own: Isabella adopts a baby Aquilops she calls Dolores, and a T. rex chases the family's raft downriver.",
+              "tags": [
+                {
+                  "label": "Dolores",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Five years after Dominion",
+              "type": "death",
+              "text": "At the old InGen compound Krebs turns a gun on the group to keep the samples. Mutadons hunt them through the tunnels, and the Distortus rex kills Krebs.",
+              "tags": [
+                {
+                  "label": "Mutadons",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Five years after Dominion",
+              "type": "resolution",
+              "text": "Duncan draws the Distortus rex away with a flare and survives. Zora and Loomis decide to give the samples' data to the world instead of letting ParkerGenix patent the heart drug.",
+              "tags": [
+                {
+                  "label": "Open science",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "title": "Crichton's Novels: A Separate Canon",
+          "color": "#9DB0C4",
+          "films": [
+            "Jurassic Park (novel, 1990)",
+            "The Lost World (novel, 1995)"
+          ],
+          "summary": "The two books the films came from tell a darker, different version. Fans debate how much of them still counts.",
+          "nodes": [
+            {
+              "era": "Novel, 1990",
+              "type": "paradox",
+              "text": "In Michael Crichton's novel, Hammond is killed by Procompsognathus and Malcolm appears to die of his injuries. The films keep both men alive.",
+              "tags": [
+                {
+                  "label": "Canon dispute",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Novel, 1995",
+              "type": "paradox",
+              "text": "The Lost World novel brings Malcolm back and sends him to Site B, where Dodgson is killed by the T. rexes. The film keeps the island and the trailer on the cliff but changes most of the plot.",
+              "tags": [
+                {
+                  "label": "Canon dispute",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Rebirth, 2025",
+              "type": "event",
+              "text": "Rebirth puts the first novel's T. rex river-raft chase on screen more than thirty years after the book.",
+              "tags": [
+                {
+                  "label": "Book scene filmed",
+                  "kind": "event"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "John Hammond",
+          "role": "InGen's founder. Dreams up the park, watches it fail, then argues for leaving Isla Sorna alone.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Alan Grant",
+          "role": "Paleontologist who survives Isla Nublar and Isla Sorna, then returns to stop Biosyn in Dominion.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Ellie Sattler",
+          "role": "Paleobotanist. Restores the power in the first film and uncovers Biosyn's locusts in Dominion.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Ian Malcolm",
+          "role": "Chaos theorist. 'Life finds a way.' Goes to Site B, warns the Senate, and blows the whistle on Biosyn.",
+          "color": "#39d98a"
+        },
+        {
+          "name": "Henry Wu",
+          "role": "InGen's chief geneticist from the first park on. Builds the Indominus and Indoraptor, creates Biosyn's locusts, then ends the plague he caused.",
+          "color": "#28d7e0"
+        },
+        {
+          "name": "Lewis Dodgson",
+          "role": "Biosyn man who pays Nedry for embryos in the first film and runs Biosyn by Dominion.",
+          "color": "#ff2a1f"
+        },
+        {
+          "name": "Owen Grady",
+          "role": "Ex-Navy raptor trainer at Jurassic World and Blue's alpha.",
+          "color": "#28d7e0"
+        },
+        {
+          "name": "Claire Dearing",
+          "role": "Ran Jurassic World's operations, then founded the Dinosaur Protection Group.",
+          "color": "#28d7e0"
+        },
+        {
+          "name": "Maisie Lockwood",
+          "role": "Charlotte Lockwood's genetic copy. Frees the dinosaurs at the end of Fallen Kingdom.",
+          "color": "#ff2a1f"
+        },
+        {
+          "name": "Blue",
+          "role": "The last of Owen's raptors. Survives the Indominus, chooses freedom, and has Beta on her own.",
+          "color": "#28d7e0"
+        },
+        {
+          "name": "Rexy",
+          "role": "The first park's T. rex. Kills the last raptors in the first film, fights the Indominus alongside Blue, and with a Therizinosaurus brings down the Giganotosaurus in Dominion.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Zora Bennett",
+          "role": "Covert operative hired by ParkerGenix in Rebirth; chooses to make the samples' data freely available.",
+          "color": "#b07cff"
+        },
+        {
+          "name": "Henry Loomis",
+          "role": "Paleontologist on the Rebirth expedition.",
+          "color": "#b07cff"
+        },
+        {
+          "name": "Darius Bowman",
+          "role": "Dinosaur-mad leader of the Nublar Six in Camp Cretaceous and Chaos Theory.",
+          "color": "#28d7e0"
+        }
+      ],
+      "items": [
+        {
+          "name": "Amber DNA",
+          "desc": "Dinosaur blood from mosquitoes in amber, gaps filled with frog DNA. The frog DNA is what lets the animals breed."
+        },
+        {
+          "name": "Isla Nublar",
+          "desc": "Island off Costa Rica: the first park, then Jurassic World, then destroyed by its volcano in Fallen Kingdom."
+        },
+        {
+          "name": "Isla Sorna (Site B)",
+          "desc": "InGen's breeding island, setting of The Lost World and Jurassic Park III."
+        },
+        {
+          "name": "Indominus rex",
+          "desc": "Jurassic World's hybrid attraction, part T. rex and part raptor, with camouflage."
+        },
+        {
+          "name": "Indoraptor",
+          "desc": "Wu's weaponised hybrid prototype in Fallen Kingdom, built from the Indominus."
+        },
+        {
+          "name": "Biosyn's locusts",
+          "desc": "Giant engineered locusts in Dominion that eat every crop except Biosyn's."
+        },
+        {
+          "name": "Distortus rex",
+          "desc": "Rebirth's mutant hybrid, left behind at InGen's Île Saint-Hubert facility."
+        },
+        {
+          "name": "Raptor resonating chamber",
+          "desc": "Billy's replica of a raptor's call organ, used by Grant in Jurassic Park III."
+        },
+        {
+          "name": "Shaving-cream can",
+          "desc": "Nedry's embryo smuggler, lost in the mud in the first film."
+        }
+      ],
+      "themes": [
+        "One line, no resets. Every film follows the last in story order, so release order is the timeline.",
+        "Two islands. Isla Nublar is the showroom and Isla Sorna is the factory; The Lost World and Jurassic Park III never set foot on Nublar.",
+        "Life finds a way. Breeding in the first park, the escape in Jurassic World, the mainland release in Fallen Kingdom and the die-off in Rebirth are the same idea four times.",
+        "The shows count. Camp Cretaceous runs alongside Jurassic World; Chaos Theory is set after Fallen Kingdom and runs into Dominion.",
+        "What is next. A sequel to Rebirth is reported to be in development, written by David Koepp with the Rebirth leads expected back. Gareth Edwards left the project in August 2026, and no new director, title or release date had been announced as of December 2026."
+      ]
+    },
   };
 
   comingSoon = [
     { id:'spiderverse', title:'Spider-Verse', accent:'#C2185B', tagline:'Spider-people cross between universes along the canon web.', meta:'Multiverse · many worlds' },
     { id:'avatar', title:'Avatar', accent:'#29A3C9', tagline:'Decades on Pandora as the saga expands sequel by sequel.', meta:'3 films · decade jumps' },
-    { id:'jurassic', title:'Jurassic Park', accent:'#C8860D', tagline:'A park that keeps reopening across a sprawling dinosaur saga.', meta:'7 films · park & world eras' },
     { id:'monsterverse', title:'MonsterVerse', accent:'#2E8FA0', tagline:'Godzilla and Kong collide in one shared monster timeline.', meta:'Shared universe · Titans' },
     { id:'mib', title:'Men in Black', accent:'#5A6B8C', tagline:'Alien cover-ups and a time-jump that rewrites the past.', meta:'4 films · time-jump branch' },
     { id:'pirates', title:'Pirates of the Caribbean', accent:'#2BB3A3', tagline:'Cursed crews, a ten-year bargain and a flashback that rewrites Jack.', meta:'5 films · curses & time-skips' },
@@ -17343,7 +18092,7 @@ class Component extends DCLogic {
   };
 
   // ---------- watch order ----------
-  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond','wizarding','halloween','middleearth','saw'];
+  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond','wizarding','halloween','middleearth','saw','jurassic'];
   WO_NOUN = { dune: 'read and watch' };
   WO_NOUN_TITLE = { dune: 'Read and Watch' };
   // Public URL slugs: the searched phrase (Ahrefs US, keywords/ CSV), lowercase + hyphens.
@@ -17377,6 +18126,7 @@ class Component extends DCLogic {
     halloween:    { wo: 'halloween-movies-in-order',          map: 'halloween-timeline' },
     middleearth:  { wo: 'lord-of-the-rings-movies-in-order',  map: 'lord-of-the-rings-timeline' },
     saw:          { wo: 'saw-movies-in-order',                map: 'saw-timeline' },
+    jurassic:     { wo: 'jurassic-park-movies-in-order',      map: 'jurassic-park-timeline' },
   };
   woPath = (id) => { const s = this.SLUGS[id]; return s && s.wo ? '/' + s.wo : '/'; };
   mapPath = (id) => { const s = this.SLUGS[id]; return s && s.map ? '/' + s.map : '/timeline'; };
@@ -17426,7 +18176,7 @@ class Component extends DCLogic {
     if (this.state.woData || this.state.woLoading) return;
     this.setState({ woLoading: true });
     try {
-      const res = await fetch('/assets/watch-orders.json?v=e4cceb6f13');
+      const res = await fetch('/assets/watch-orders.json?v=575923de45');
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const json = await res.json();
       this.setState({ woData: json, woLoading: false });
@@ -18196,7 +18946,7 @@ class Component extends DCLogic {
     starwars: 'stars', startrek: 'stars', alien: 'stars', dune: 'stars', marvel: 'stars', dc: 'stars',
     conjuring: 'mist', twilight: 'mist', predator: 'mist', apes: 'mist',
     fast: 'speed', johnwick: 'speed', bourne: 'speed', rambo: 'speed', bond: 'speed',
-    wizarding: 'mist', halloween: 'mist', middleearth: 'mist', saw: 'mist',
+    wizarding: 'mist', halloween: 'mist', middleearth: 'mist', saw: 'mist', jurassic: 'mist',
   };
   initMotion = () => {
     if (this._moObs || typeof MutationObserver === 'undefined' || typeof IntersectionObserver === 'undefined') return;

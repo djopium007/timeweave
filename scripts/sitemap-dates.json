@@ -1,7 +1,7 @@
 {
  "/": {
-  "fp": "78dc01a1bc141b09",
-  "lastmod": "2026-12-19"
+  "fp": "6303d0196d3b6360",
+  "lastmod": "2026-12-20"
  },
  "/queue": {
   "fp": "805140cf5a699781",
@@ -119,6 +119,10 @@
   "fp": "820c94805d55aa09",
   "lastmod": "2026-12-19"
  },
+ "/jurassic-park-movies-in-order": {
+  "fp": "e124b7b2a2cf2691",
+  "lastmod": "2026-12-20"
+ },
  "/terminator-timeline": {
   "fp": "84401ce0b2fc51e8",
   "lastmod": "2026-11-08"
@@ -223,6 +227,10 @@
   "fp": "16c4b72eaeaf369f",
   "lastmod": "2026-12-19"
  },
+ "/jurassic-park-timeline": {
+  "fp": "e7fde3f6c68ae7d5",
+  "lastmod": "2026-12-20"
+ },
  "/posters/die-hard": {
   "fp": "e176adaac4d6ae2f",
   "lastmod": "2026-11-08"
@@ -276,8 +284,8 @@
   "lastmod": "2026-11-08"
  },
  "/all-franchises": {
-  "fp": "1c8eebf101f7c88c",
-  "lastmod": "2026-12-19"
+  "fp": "8e4a13eeb3112723",
+  "lastmod": "2026-12-20"
  },
  "/print-guide": {
   "fp": "8ecddf270ab0bf95",
