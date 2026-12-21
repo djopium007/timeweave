@@ -470,7 +470,7 @@ for (const f of ['posters/thanks.html', 'check-email.html', 'admin.html']) emit(
 const GENRES = [
   { id: 'scifi', label: 'Sci-fi', heading: 'Sci-fi franchises',
     blurb: 'Time travel, galaxy-wide wars, simulated worlds and machines sent back to rewrite the future.',
-    ids: ['starwars', 'startrek', 'dune', 'matrix', 'terminator', 'bttf', 'apes', 'transformers', 'tron', 'tenet', 'jurassic'] },
+    ids: ['starwars', 'startrek', 'dune', 'matrix', 'terminator', 'bttf', 'apes', 'transformers', 'tron', 'tenet', 'jurassic', 'avatar'] },
   { id: 'superhero', label: 'Superhero', heading: 'Superhero franchises',
     blurb: 'Shared universes, multiverse resets and the timelines that tie dozens of films together.',
     ids: ['marvel', 'dc', 'xmen'] },

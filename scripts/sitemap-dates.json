@@ -1,7 +1,7 @@
 {
  "/": {
-  "fp": "6303d0196d3b6360",
-  "lastmod": "2026-12-20"
+  "fp": "504c835e9637b906",
+  "lastmod": "2026-12-21"
  },
  "/queue": {
   "fp": "805140cf5a699781",
@@ -123,6 +123,10 @@
   "fp": "e124b7b2a2cf2691",
   "lastmod": "2026-12-20"
  },
+ "/avatar-movies-in-order": {
+  "fp": "fc328d4734cf1e23",
+  "lastmod": "2026-12-21"
+ },
  "/terminator-timeline": {
   "fp": "84401ce0b2fc51e8",
   "lastmod": "2026-11-08"
@@ -231,6 +235,10 @@
   "fp": "e7fde3f6c68ae7d5",
   "lastmod": "2026-12-20"
  },
+ "/avatar-timeline": {
+  "fp": "6239988571c3cfab",
+  "lastmod": "2026-12-21"
+ },
  "/posters/die-hard": {
   "fp": "e176adaac4d6ae2f",
   "lastmod": "2026-11-08"
@@ -284,8 +292,8 @@
   "lastmod": "2026-11-08"
  },
  "/all-franchises": {
-  "fp": "8e4a13eeb3112723",
-  "lastmod": "2026-12-20"
+  "fp": "391f7e71c7ae97a7",
+  "lastmod": "2026-12-21"
  },
  "/print-guide": {
   "fp": "8ecddf270ab0bf95",

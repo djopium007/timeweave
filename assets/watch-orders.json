@@ -8712,5 +8712,139 @@
     "ch": "Universal Pictures"
    }
   }
+ },
+ "avatar": {
+  "id": "avatar",
+  "intro": "Three films on one straight line: release order is also story order, so there is no wrong way in. Just don't skip The Way of Water, because Fire and Ash follows straight on from it.",
+  "orders": {
+   "first": {
+    "note": "Watch the three films in the order they came out. Each one follows on from the last, and Fire and Ash picks up shortly after The Way of Water ends. The tie-in comics and games are optional: none of the films depends on them.",
+    "groups": [
+     {
+      "label": "The Avatar films",
+      "items": [
+       {
+        "id": "avatar1",
+        "title": "Avatar",
+        "year": 2009,
+        "branch": "Jake Sully and the Omaticaya",
+        "why": "Jake goes to Pandora as a spy for the mining company and ends up leading the Na'vi against it. <b>Everything after builds on this one.</b>"
+       },
+       {
+        "id": "wayofwater",
+        "title": "Avatar: The Way of Water",
+        "year": 2022,
+        "branch": "The Sky People Return",
+        "why": "More than a decade later the Sky People come back to stay, and Jake's family flees to the reef clans with a familiar enemy on their trail."
+       },
+       {
+        "id": "fireandash",
+        "title": "Avatar: Fire and Ash",
+        "year": 2025,
+        "branch": "Fire and Ash: The Mangkwan War",
+        "why": "Picks up shortly after The Way of Water, with the family still grieving. <b>Watch The Way of Water first:</b> this one follows straight on."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "items": [
+     {
+      "id": "avatar1",
+      "title": "Avatar",
+      "year": 2009,
+      "branch": "Jake Sully and the Omaticaya"
+     },
+     {
+      "id": "wayofwater",
+      "title": "Avatar: The Way of Water",
+      "year": 2022,
+      "branch": "The Sky People Return"
+     },
+     {
+      "id": "fireandash",
+      "title": "Avatar: Fire and Ash",
+      "year": 2025,
+      "branch": "Fire and Ash: The Mangkwan War"
+     }
+    ],
+    "note": "The order they came out. For Avatar, release order and story order are the same.",
+    "groups": []
+   },
+   "chrono": {
+    "items": [
+     {
+      "id": "avatar1",
+      "title": "Avatar",
+      "year": 2009,
+      "branch": "Jake Sully and the Omaticaya",
+      "setLabel": "Jake arrives on Pandora"
+     },
+     {
+      "id": "wayofwater",
+      "title": "Avatar: The Way of Water",
+      "year": 2022,
+      "branch": "The Sky People Return",
+      "setLabel": "More than a decade later",
+      "why": "Disney's synopsis says more than a decade after the first film; Cameron has put the gap at about 15 years."
+     },
+     {
+      "id": "fireandash",
+      "title": "Avatar: Fire and Ash",
+      "year": 2025,
+      "branch": "Fire and Ash: The Mangkwan War",
+      "setLabel": "Shortly after The Way of Water"
+     }
+    ],
+    "note": "Story order. The films never put a calendar year on screen, so the labels use the gaps they state. Official guides date the first film to 2154, and The Way of Water is usually placed in 2169 to 2170. The graphic novel The High Ground and the game Frontiers of Pandora fill the gap between the first two films.",
+    "groups": []
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Avatar movies in?",
+    "a": "Watch them in release order: Avatar (2009), Avatar: The Way of Water (2022) and Avatar: Fire and Ash (2025). Release order is also story order, so there is nothing to rearrange."
+   },
+   {
+    "q": "How many Avatar movies are there?",
+    "a": "Three, as of December 2026: Avatar (2009), Avatar: The Way of Water (2022) and Avatar: Fire and Ash (2025). Disney has two more on its slate, Avatar 4 for 21 December 2029 and Avatar 5 for 19 December 2031."
+   },
+   {
+    "q": "How long after Avatar is The Way of Water set?",
+    "a": "More than a decade later. Disney's synopsis says more than a decade, and James Cameron has put it at about 15 years. Jake and Neytiri now have teenage children. The films never show a calendar year; official guides date the first film to 2154."
+   },
+   {
+    "q": "When does Avatar: Fire and Ash take place?",
+    "a": "Shortly after The Way of Water. The Sully family is still grieving Neteyam, and the film follows straight on from the second film's ending, so watch that one first."
+   },
+   {
+    "q": "Is James Cameron's Avatar connected to Avatar: The Last Airbender?",
+    "a": "No. Avatar: The Last Airbender, its animated sequels and the 2010 film The Last Airbender are a separate franchise. This guide covers James Cameron's Avatar films set on Pandora."
+   },
+   {
+    "q": "Are the Avatar comics and games canon?",
+    "a": "Some are. The graphic novel Avatar: The High Ground, which bridges the first two films, and the game Avatar: Frontiers of Pandora, set as the humans return, are treated as part of the films' story. The 2009 tie-in Avatar: The Game is not. You don't need any of them to follow the films."
+   },
+   {
+    "q": "Will there be an Avatar 4?",
+    "a": "Disney confirmed Avatar 4 for 21 December 2029 and Avatar 5 for 19 December 2031 in November 2026, though the producers call the dates tentative. Part of Avatar 4 was filmed alongside Fire and Ash, and Cameron has said the characters will be about eight years older when it starts."
+   }
+  ],
+  "trailers": {
+   "avatar1": {
+    "yt": "5PSNL1qE6VY",
+    "ch": "20th Century Studios"
+   },
+   "wayofwater": {
+    "yt": "d9MyW72ELq0",
+    "ch": "Avatar"
+   },
+   "fireandash": {
+    "yt": "nb_fFj_0rq8",
+    "ch": "Avatar"
+   }
+  }
  }
 }
