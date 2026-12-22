@@ -401,7 +401,7 @@ ${bingeHtml}
 ${section(`The order to ${noun} ${f.title} for the first time`, `<p>${esc(stripTags(wo.orders.first.note))}</p>` + firstGroups)}
 ${section(`${f.title} in release order`, `<p>${esc(stripTags(wo.orders.release.note))}</p>` + listOf(wo.orders.release.items || []))}
 ${section(`${f.title} in chronological order`, `<p>${esc(stripTags(wo.orders.chrono.note))}</p>` + listOf(wo.orders.chrono.items || []))}
-${(wo.faq && wo.faq.length) ? section('Common questions about the ' + woPhrase(f), wo.faq.map((q) => `<h3>${esc(q.q)}</h3><p>${esc(q.a)}</p>`).join('')) : ''}
+${(wo.faq && wo.faq.length) ? section('Common questions about the ' + woPhrase(f).replace(/^the /i, ''), wo.faq.map((q) => `<h3>${esc(q.q)}</h3><p>${esc(q.a)}</p>`).join('')) : ''}
 <p><a href="${SITE}${mapUrl(f)}">The ${esc(f.title)} branch map</a> &middot; <a href="${SITE}/all-franchises">All movie franchises in order</a></p>
 </article></noscript>`;
   }
@@ -470,7 +470,7 @@ for (const f of ['posters/thanks.html', 'check-email.html', 'admin.html']) emit(
 const GENRES = [
   { id: 'scifi', label: 'Sci-fi', heading: 'Sci-fi franchises',
     blurb: 'Time travel, galaxy-wide wars, simulated worlds and machines sent back to rewrite the future.',
-    ids: ['starwars', 'startrek', 'dune', 'matrix', 'terminator', 'bttf', 'apes', 'transformers', 'tron', 'tenet', 'jurassic', 'avatar'] },
+    ids: ['starwars', 'startrek', 'dune', 'matrix', 'terminator', 'bttf', 'apes', 'transformers', 'tron', 'tenet', 'jurassic', 'avatar', 'hungergames'] },
   { id: 'superhero', label: 'Superhero', heading: 'Superhero franchises',
     blurb: 'Shared universes, multiverse resets and the timelines that tie dozens of films together.',
     ids: ['marvel', 'dc', 'xmen'] },

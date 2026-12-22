@@ -9262,5 +9262,219 @@
     "ch": "Sony Pictures Entertainment"
    }
   }
+ },
+ "hungergames": {
+  "id": "hungergames",
+  "intro": "The Hunger Games is one timeline, not several: the films were simply released out of order. Katniss's four films come first and are the place to start; the two prequels go back 64 and 24 years to show how Snow and Haymitch became the men she meets.",
+  "orders": {
+   "first": {
+    "note": "Watch Katniss's four films first, in release order: they are the story the prequels were written to deepen, and both prequels assume you know how it ends. Then go back for Snow's origin and Haymitch's Games.",
+    "groups": [
+     {
+      "label": "Start here: Katniss's story",
+      "items": [
+       {
+        "id": "hg1",
+        "title": "The Hunger Games",
+        "year": 2012,
+        "branch": "Katniss's Games: the 74th and 75th",
+        "why": "Katniss volunteers for her sister in the 74th Games. <b>Start here.</b>"
+       },
+       {
+        "id": "hg2",
+        "title": "The Hunger Games: Catching Fire",
+        "year": 2013,
+        "branch": "Katniss's Games: the 74th and 75th",
+        "why": "The next year's Third Quarter Quell sends her back into the arena with past victors."
+       },
+       {
+        "id": "hg3",
+        "title": "The Hunger Games: Mockingjay - Part 1",
+        "year": 2014,
+        "branch": "The Second Rebellion and After",
+        "why": "District 13 makes her the Mockingjay of an open war."
+       },
+       {
+        "id": "hg4",
+        "title": "The Hunger Games: Mockingjay - Part 2",
+        "year": 2015,
+        "branch": "The Second Rebellion and After",
+        "why": "The assault on the Capitol and the end of Snow. <b>Katniss's story ends here.</b>"
+       }
+      ]
+     },
+     {
+      "label": "Then go back: the prequels",
+      "items": [
+       {
+        "id": "hgballad",
+        "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+        "year": 2023,
+        "branch": "The 10th Hunger Games: Snow and Lucy Gray",
+        "why": "64 years earlier: an 18-year-old Snow mentors Lucy Gray in the 10th Games. Best once you know who he becomes."
+       },
+       {
+        "id": "hgsunrise",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "year": 2026,
+        "branch": "The 50th Hunger Games: Haymitch's Quarter Quell",
+        "why": "24 years before Katniss: Haymitch's Quarter Quell. Its epilogue jumps past Mockingjay, so watch it last."
+       }
+      ]
+     }
+    ]
+   },
+   "release": {
+    "note": "The order the films came out. For a first watch this is also the order we recommend.",
+    "items": [
+     {
+      "id": "hg1",
+      "title": "The Hunger Games",
+      "year": 2012,
+      "branch": "Katniss's Games: the 74th and 75th"
+     },
+     {
+      "id": "hg2",
+      "title": "The Hunger Games: Catching Fire",
+      "year": 2013,
+      "branch": "Katniss's Games: the 74th and 75th"
+     },
+     {
+      "id": "hg3",
+      "title": "The Hunger Games: Mockingjay - Part 1",
+      "year": 2014,
+      "branch": "The Second Rebellion and After"
+     },
+     {
+      "id": "hg4",
+      "title": "The Hunger Games: Mockingjay - Part 2",
+      "year": 2015,
+      "branch": "The Second Rebellion and After"
+     },
+     {
+      "id": "hgballad",
+      "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "year": 2023,
+      "branch": "The 10th Hunger Games: Snow and Lucy Gray",
+      "why": "The first prequel, made eight years after Mockingjay - Part 2."
+     },
+     {
+      "id": "hgsunrise",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": 2026,
+      "branch": "The 50th Hunger Games: Haymitch's Quarter Quell",
+      "why": "The second prequel. Its epilogue is the last scene in the story."
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order, by Hunger Games number. The films never give calendar years, so the labels count from Katniss's 74th Games. Sunrise on the Reaping's epilogue is set years after Mockingjay - Part 2.",
+    "items": [
+     {
+      "id": "hgballad",
+      "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "year": 2023,
+      "branch": "The 10th Hunger Games: Snow and Lucy Gray",
+      "setLabel": "10th Games, 64 years before Katniss"
+     },
+     {
+      "id": "hgsunrise",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": 2026,
+      "branch": "The 50th Hunger Games: Haymitch's Quarter Quell",
+      "setLabel": "50th Games, 24 years before Katniss",
+      "why": "Its short epilogue jumps decades ahead, to after Mockingjay - Part 2."
+     },
+     {
+      "id": "hg1",
+      "title": "The Hunger Games",
+      "year": 2012,
+      "branch": "Katniss's Games: the 74th and 75th",
+      "setLabel": "74th Games"
+     },
+     {
+      "id": "hg2",
+      "title": "The Hunger Games: Catching Fire",
+      "year": 2013,
+      "branch": "Katniss's Games: the 74th and 75th",
+      "setLabel": "The next year: the 75th Games"
+     },
+     {
+      "id": "hg3",
+      "title": "The Hunger Games: Mockingjay - Part 1",
+      "year": 2014,
+      "branch": "The Second Rebellion and After",
+      "setLabel": "Straight after the Quell"
+     },
+     {
+      "id": "hg4",
+      "title": "The Hunger Games: Mockingjay - Part 2",
+      "year": 2015,
+      "branch": "The Second Rebellion and After",
+      "setLabel": "The end of the war"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Hunger Games movies in?",
+    "a": "For a first watch, go in release order: The Hunger Games (2012), Catching Fire (2013), Mockingjay - Part 1 (2014), Mockingjay - Part 2 (2015), then the prequels The Ballad of Songbirds & Snakes (2023) and Sunrise on the Reaping (2026). The prequels lean on what you already know about Snow, Haymitch and Katniss."
+   },
+   {
+    "q": "How many Hunger Games movies are there?",
+    "a": "Six: four films about Katniss Everdeen (2012 to 2015) and two prequels, The Ballad of Songbirds & Snakes (2023) and Sunrise on the Reaping (2026)."
+   },
+   {
+    "q": "What is the chronological order of the Hunger Games movies?",
+    "a": "The Ballad of Songbirds & Snakes (the 10th Games), Sunrise on the Reaping (the 50th Games), The Hunger Games (the 74th), Catching Fire (the 75th), Mockingjay - Part 1 and Mockingjay - Part 2. Sunrise on the Reaping ends with an epilogue set years after Mockingjay - Part 2."
+   },
+   {
+    "q": "When is The Ballad of Songbirds & Snakes set?",
+    "a": "At the 10th Hunger Games, 64 years before Katniss's Games. It follows an 18-year-old Coriolanus Snow, long before he is president, as he mentors Lucy Gray Baird of District 12."
+   },
+   {
+    "q": "When does Sunrise on the Reaping take place?",
+    "a": "At the 50th Hunger Games, the Second Quarter Quell, 24 years before Katniss's Games. It is Haymitch Abernathy's story: 16 years old, reaped on his birthday, in a Games with 48 tributes instead of 24."
+   },
+   {
+    "q": "Should I watch Sunrise on the Reaping before the original Hunger Games?",
+    "a": "It works best after them. It explains why Haymitch is the mentor Katniss meets, its last scenes involve Katniss's parents, and its epilogue brings back Katniss and Peeta years after the war."
+   },
+   {
+    "q": "Is Lucy Gray Baird related to Katniss or Lenore Dove?",
+    "a": "Lucy Gray and Lenore Dove share the Baird name and both belong to the Covey, a family of travelling musicians. Lucy Gray's song The Hanging Tree reaches Katniss through her father. The films never say what happened to Lucy Gray."
+   },
+   {
+    "q": "Will there be another Hunger Games movie?",
+    "a": "Nothing is announced as of December 2026. Lionsgate has said it will wait for Suzanne Collins to write another book, and she has not announced one."
+   }
+  ],
+  "trailers": {
+   "hg1": {
+    "yt": "mfmrPu43DF8",
+    "ch": "Lionsgate Movies"
+   },
+   "hg2": {
+    "yt": "joPveEKnxaw",
+    "ch": "Lionsgate Movies"
+   },
+   "hg3": {
+    "yt": "3PkkHsuMrho",
+    "ch": "Rotten Tomatoes Trailers"
+   },
+   "hg4": {
+    "yt": "s3kJ7RMXw-0",
+    "ch": "LionsgateFilmsUK"
+   },
+   "hgballad": {
+    "yt": "RDE6Uz73A7g",
+    "ch": "Lionsgate Movies"
+   },
+   "hgsunrise": {
+    "yt": "fS35YSjopjE",
+    "ch": "Lionsgate Movies"
+   }
+  }
  }
 }
