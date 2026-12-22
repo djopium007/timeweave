@@ -8846,5 +8846,421 @@
     "ch": "Avatar"
    }
   }
+ },
+ "residentevil": {
+  "id": "residentevil",
+  "intro": "Resident Evil on screen is four separate continuities and a standalone 2026 film, not one timeline. The six Milla Jovovich films are one story about Alice and are the place to start. Everything else is optional, and none of it continues her story.",
+  "orders": {
+   "first": {
+    "note": "Start with Paul W.S. Anderson's six films in release order: they are one continuous story about Alice. The two reboots stand alone and can be watched any time. Capcom's animated films follow the games' own heroes, so they are optional, and best in story order.",
+    "groups": [
+     {
+      "label": "The Alice saga",
+      "items": [
+       {
+        "id": "re1",
+        "title": "Resident Evil",
+        "year": 2002,
+        "branch": "The Hive and the Fall of Raccoon City",
+        "why": "Alice wakes with no memory above Umbrella's underground lab, the Hive. <b>Everything in the saga starts here.</b>"
+       },
+       {
+        "id": "re2",
+        "title": "Resident Evil: Apocalypse",
+        "year": 2004,
+        "branch": "The Hive and the Fall of Raccoon City",
+        "why": "Picks up straight after: the outbreak reaches Raccoon City, with Jill Valentine and Nemesis."
+       },
+       {
+        "id": "re3",
+        "title": "Resident Evil: Extinction",
+        "year": 2007,
+        "branch": "Alice's Wasteland: The World After Raccoon City",
+        "why": "Years later, the world is desert and Umbrella is cloning Alice. Claire Redfield joins."
+       },
+       {
+        "id": "re4",
+        "title": "Resident Evil: Afterlife",
+        "year": 2010,
+        "branch": "Alice's Wasteland: The World After Raccoon City",
+        "why": "The hunt for a safe haven called Arcadia, and Alice's first fight with Albert Wesker."
+       },
+       {
+        "id": "re5",
+        "title": "Resident Evil: Retribution",
+        "year": 2012,
+        "branch": "The Last Stand: Alice's Endgame",
+        "why": "Straight after Afterlife. Leon Kennedy and Ada Wong turn up, and the ending sets up the finale."
+       },
+       {
+        "id": "re6",
+        "title": "Resident Evil: The Final Chapter",
+        "year": 2016,
+        "branch": "The Last Stand: Alice's Endgame",
+        "why": "Alice goes back to the Hive, and finds out who she really is. <b>The saga ends here.</b>"
+       }
+      ]
+     },
+     {
+      "label": "The reboots (standalone)",
+      "items": [
+       {
+        "id": "rewtrc",
+        "title": "Resident Evil: Welcome to Raccoon City",
+        "year": 2021,
+        "branch": "Welcome to Raccoon City: The 2021 Reboot",
+        "why": "A fresh start that adapts the first two games into one night in 1998. No Alice."
+       },
+       {
+        "id": "re2026",
+        "title": "Resident Evil",
+        "year": 2026,
+        "branch": "Resident Evil (2026): One Delivery to Raccoon City",
+        "why": "Zach Cregger's standalone film: one courier, one package, one night in Raccoon City. No link to the other films."
+       }
+      ]
+     },
+     {
+      "label": "Optional: Capcom's animated films (the games' timeline)",
+      "items": [
+       {
+        "id": "redegen",
+        "title": "Resident Evil: Degeneration",
+        "year": 2008,
+        "branch": "Capcom's Animated Canon: Leon, Claire and Chris",
+        "why": "Leon and Claire at an airport outbreak, set in 2005."
+       },
+       {
+        "id": "reid",
+        "title": "Resident Evil: Infinite Darkness (series)",
+        "year": 2021,
+        "branch": "Capcom's Animated Canon: Leon, Claire and Chris",
+        "why": "A four-episode Netflix series: Leon inside a White House outbreak, set in 2006."
+       },
+       {
+        "id": "redamn",
+        "title": "Resident Evil: Damnation",
+        "year": 2012,
+        "branch": "Capcom's Animated Canon: Leon, Claire and Chris",
+        "why": "Leon in a civil war fought with parasites and Tyrants, set in 2011."
+       },
+       {
+        "id": "revend",
+        "title": "Resident Evil: Vendetta",
+        "year": 2017,
+        "branch": "Capcom's Animated Canon: Leon, Claire and Chris",
+        "why": "Chris, Leon and Rebecca Chambers against a bio-weapons dealer in New York, set in 2014."
+       },
+       {
+        "id": "redeath",
+        "title": "Resident Evil: Death Island",
+        "year": 2023,
+        "branch": "Capcom's Animated Canon: Leon, Claire and Chris",
+        "why": "The first time Leon, Chris, Jill, Claire and Rebecca team up, on Alcatraz in 2015."
+       }
+      ]
+     },
+     {
+      "label": "Optional: the Netflix series",
+      "items": [
+       {
+        "id": "renet",
+        "title": "Resident Evil (Netflix series)",
+        "year": 2022,
+        "branch": "Netflix's Resident Evil: The Wesker Twins",
+        "why": "One season in two timelines, 2022 and 2036. It was cancelled on cliffhangers, so watch it last if at all."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "Everything in the order it came out. The animated films and the reboots sit between the Alice films by date, but none of them continue her story.",
+    "groups": [],
+    "items": [
+     {
+      "id": "re1",
+      "title": "Resident Evil",
+      "year": 2002,
+      "branch": "The Hive and the Fall of Raccoon City"
+     },
+     {
+      "id": "re2",
+      "title": "Resident Evil: Apocalypse",
+      "year": 2004,
+      "branch": "The Hive and the Fall of Raccoon City"
+     },
+     {
+      "id": "re3",
+      "title": "Resident Evil: Extinction",
+      "year": 2007,
+      "branch": "Alice's Wasteland: The World After Raccoon City"
+     },
+     {
+      "id": "redegen",
+      "title": "Resident Evil: Degeneration",
+      "year": 2008,
+      "branch": "Capcom's Animated Canon: Leon, Claire and Chris"
+     },
+     {
+      "id": "re4",
+      "title": "Resident Evil: Afterlife",
+      "year": 2010,
+      "branch": "Alice's Wasteland: The World After Raccoon City"
+     },
+     {
+      "id": "re5",
+      "title": "Resident Evil: Retribution",
+      "year": 2012,
+      "branch": "The Last Stand: Alice's Endgame"
+     },
+     {
+      "id": "redamn",
+      "title": "Resident Evil: Damnation",
+      "year": 2012,
+      "branch": "Capcom's Animated Canon: Leon, Claire and Chris"
+     },
+     {
+      "id": "re6",
+      "title": "Resident Evil: The Final Chapter",
+      "year": 2016,
+      "branch": "The Last Stand: Alice's Endgame"
+     },
+     {
+      "id": "revend",
+      "title": "Resident Evil: Vendetta",
+      "year": 2017,
+      "branch": "Capcom's Animated Canon: Leon, Claire and Chris"
+     },
+     {
+      "id": "reid",
+      "title": "Resident Evil: Infinite Darkness (series)",
+      "year": 2021,
+      "branch": "Capcom's Animated Canon: Leon, Claire and Chris"
+     },
+     {
+      "id": "rewtrc",
+      "title": "Resident Evil: Welcome to Raccoon City",
+      "year": 2021,
+      "branch": "Welcome to Raccoon City: The 2021 Reboot"
+     },
+     {
+      "id": "renet",
+      "title": "Resident Evil (Netflix series)",
+      "year": 2022,
+      "branch": "Netflix's Resident Evil: The Wesker Twins"
+     },
+     {
+      "id": "redeath",
+      "title": "Resident Evil: Death Island",
+      "year": 2023,
+      "branch": "Capcom's Animated Canon: Leon, Claire and Chris"
+     },
+     {
+      "id": "re2026",
+      "title": "Resident Evil",
+      "year": 2026,
+      "branch": "Resident Evil (2026): One Delivery to Raccoon City"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Resident Evil has no single timeline, so this list runs each continuity in its own story order: the Alice saga, then the two reboots, then Capcom's animated films by the years the games' timeline gives them, then the Netflix series. The Alice films never give calendar years, so their labels give the gaps.",
+    "groups": [],
+    "items": [
+     {
+      "id": "re1",
+      "title": "Resident Evil",
+      "year": 2002,
+      "branch": "The Hive and the Fall of Raccoon City",
+      "setLabel": "The Hive outbreak"
+     },
+     {
+      "id": "re2",
+      "title": "Resident Evil: Apocalypse",
+      "year": 2004,
+      "branch": "The Hive and the Fall of Raccoon City",
+      "setLabel": "Straight after the Hive"
+     },
+     {
+      "id": "re3",
+      "title": "Resident Evil: Extinction",
+      "year": 2007,
+      "branch": "Alice's Wasteland: The World After Raccoon City",
+      "setLabel": "Years after Raccoon City"
+     },
+     {
+      "id": "re4",
+      "title": "Resident Evil: Afterlife",
+      "year": 2010,
+      "branch": "Alice's Wasteland: The World After Raccoon City",
+      "setLabel": "After Extinction"
+     },
+     {
+      "id": "re5",
+      "title": "Resident Evil: Retribution",
+      "year": 2012,
+      "branch": "The Last Stand: Alice's Endgame",
+      "setLabel": "Straight after Afterlife"
+     },
+     {
+      "id": "re6",
+      "title": "Resident Evil: The Final Chapter",
+      "year": 2016,
+      "branch": "The Last Stand: Alice's Endgame",
+      "setLabel": "After Retribution"
+     },
+     {
+      "id": "rewtrc",
+      "title": "Resident Evil: Welcome to Raccoon City",
+      "year": 2021,
+      "branch": "Welcome to Raccoon City: The 2021 Reboot",
+      "setLabel": "1998 (reboot)"
+     },
+     {
+      "id": "re2026",
+      "title": "Resident Evil",
+      "year": 2026,
+      "branch": "Resident Evil (2026): One Delivery to Raccoon City",
+      "setLabel": "Outbreak night, no year given",
+      "why": "Standalone: it never says when it is set, or whether this is the games' 1998 outbreak."
+     },
+     {
+      "id": "redegen",
+      "title": "Resident Evil: Degeneration",
+      "year": 2008,
+      "branch": "Capcom's Animated Canon: Leon, Claire and Chris",
+      "setLabel": "2005 (games' timeline)"
+     },
+     {
+      "id": "reid",
+      "title": "Resident Evil: Infinite Darkness (series)",
+      "year": 2021,
+      "branch": "Capcom's Animated Canon: Leon, Claire and Chris",
+      "setLabel": "2006 (games' timeline)",
+      "why": "Flashbacks go back to a war in 2000."
+     },
+     {
+      "id": "redamn",
+      "title": "Resident Evil: Damnation",
+      "year": 2012,
+      "branch": "Capcom's Animated Canon: Leon, Claire and Chris",
+      "setLabel": "2011 (games' timeline)"
+     },
+     {
+      "id": "revend",
+      "title": "Resident Evil: Vendetta",
+      "year": 2017,
+      "branch": "Capcom's Animated Canon: Leon, Claire and Chris",
+      "setLabel": "2014 (games' timeline)"
+     },
+     {
+      "id": "redeath",
+      "title": "Resident Evil: Death Island",
+      "year": 2023,
+      "branch": "Capcom's Animated Canon: Leon, Claire and Chris",
+      "setLabel": "2015 (games' timeline)",
+      "why": "Opens with a flashback to the 1998 Raccoon City outbreak."
+     },
+     {
+      "id": "renet",
+      "title": "Resident Evil (Netflix series)",
+      "year": 2022,
+      "branch": "Netflix's Resident Evil: The Wesker Twins",
+      "setLabel": "2022 and 2036",
+      "why": "Its showrunner said the games all happened before it, but it is usually treated as its own continuity."
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Resident Evil movies in?",
+    "a": "Start with the six Milla Jovovich films in release order: Resident Evil (2002), Apocalypse (2004), Extinction (2007), Afterlife (2010), Retribution (2012) and The Final Chapter (2016). They tell one story. Resident Evil: Welcome to Raccoon City (2021) and Resident Evil (2026) are separate fresh starts you can watch any time. Capcom's animated films are optional and follow the games' characters."
+   },
+   {
+    "q": "How many Resident Evil movies are there?",
+    "a": "Twelve films and two series. Live action: the six Anderson films (2002 to 2016), Welcome to Raccoon City (2021) and Resident Evil (2026). Animated: Degeneration (2008), Damnation (2012), Vendetta (2017) and Death Island (2023). The series are Infinite Darkness (Netflix, 2021, animated) and Resident Evil (Netflix, 2022, live action)."
+   },
+   {
+    "q": "Are the animated Resident Evil movies connected to the Milla Jovovich films?",
+    "a": "No. Degeneration, Damnation, Vendetta, Death Island and Infinite Darkness are Capcom's own productions, set in the games' timeline between Resident Evil 4 and Resident Evil 7. Alice never appears in them, and nothing from the Anderson films carries over."
+   },
+   {
+    "q": "Is Resident Evil (2026) connected to the other movies?",
+    "a": "No. Zach Cregger's film is a standalone story about Bryan, a medical courier (Austin Abrams), trying to deliver part of a cure across Raccoon City on the night it falls. It does not continue the Anderson films or Welcome to Raccoon City, uses no game characters, and never says what year it is set in."
+   },
+   {
+    "q": "Where does Resident Evil: Welcome to Raccoon City fit?",
+    "a": "It is a 2021 reboot that ignores the Alice films and adapts the first two games into one night in 1998, with Claire and Chris Redfield, Jill Valentine, Leon Kennedy and Albert Wesker. Its mid-credits scene set up a sequel that was never made, and the 2026 film is not that sequel."
+   },
+   {
+    "q": "Is Alice in the Resident Evil games?",
+    "a": "No. Alice was created for the 2002 film and stars in all six Anderson films, but she has never appeared in a game. That is why the films and the games go such different ways."
+   },
+   {
+    "q": "Is the Netflix Resident Evil series canon?",
+    "a": "Its showrunner, Andrew Dabb, said the games all happened before the show, which is set in 2022 and 2036. Most guides still treat it as its own continuity. Netflix cancelled it in August 2022 after one season of eight episodes, so both timelines end on cliffhangers."
+   },
+   {
+    "q": "Will there be a sequel to Resident Evil (2026)?",
+    "a": "Nothing had been announced as of December 2026. Zach Cregger has said he has ideas for more, but his next film, The Flood, is dated for 2028."
+   }
+  ],
+  "trailers": {
+   "re1": {
+    "yt": "HhBAIDHvRTc",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "re2": {
+    "yt": "nzF3yoF7N_E",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "re3": {
+    "yt": "eDMjVARsCOk",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "re4": {
+    "yt": "SRRN6MvCdeg",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "re5": {
+    "yt": "hoyMT-7wEqs",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "redamn": {
+    "yt": "MNK1qT7RGvc",
+    "ch": "SonyPicturesDVD"
+   },
+   "re6": {
+    "yt": "79Sd4GtOXuI",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "revend": {
+    "yt": "Uw2Styd2RAU",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "reid": {
+    "yt": "P-js-Eww1OI",
+    "ch": "Netflix"
+   },
+   "rewtrc": {
+    "yt": "4q6UGCyHZCI",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "renet": {
+    "yt": "Tx6onHvOqwA",
+    "ch": "Netflix"
+   },
+   "redeath": {
+    "yt": "L-vkuA8oqMY",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "re2026": {
+    "yt": "mNd1gb19A-c",
+    "ch": "Sony Pictures Entertainment"
+   }
+  }
  }
 }
