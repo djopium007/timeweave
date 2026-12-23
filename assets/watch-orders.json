@@ -9476,5 +9476,232 @@
     "ch": "Lionsgate Movies"
    }
   }
+ },
+ "indianajones": {
+  "id": "indianajones",
+  "intro": "Five films and one life, but not made in story order: Temple of Doom is set a year before Raiders, and the TV series goes back to Indy's childhood. For a first watch, release order is still the best way in.",
+  "orders": {
+   "first": {
+    "note": "Watch the five films in the order they came out. Raiders introduces Indy, Marion and the tone, and Temple of Doom works fine second even though it is set a year earlier. The Young Indiana Jones Chronicles is optional extra history, not needed for any film.",
+    "groups": [
+     {
+      "label": "The original trilogy",
+      "items": [
+       {
+        "id": "raiders",
+        "title": "Raiders of the Lost Ark",
+        "year": 1981,
+        "branch": "Fortune and Glory: 1935 to 1936",
+        "why": "1936: the Ark of the Covenant, the Nazis and Marion. <b>Start here; every later film looks back to it.</b>"
+       },
+       {
+        "id": "temple",
+        "title": "Indiana Jones and the Temple of Doom",
+        "year": 1984,
+        "branch": "Fortune and Glory: 1935 to 1936",
+        "why": "A prequel set in 1935, a year before Raiders, with Short Round and Willie Scott. Nothing in it depends on Raiders."
+       },
+       {
+        "id": "crusade",
+        "title": "Indiana Jones and the Last Crusade",
+        "year": 1989,
+        "branch": "The Grail Years: 1937 to 1938",
+        "why": "1938, with Sean Connery as Indy's father and a prologue showing Indy as a boy in 1912. The original send-off."
+       }
+      ]
+     },
+     {
+      "label": "Then the later films",
+      "items": [
+       {
+        "id": "skull",
+        "title": "Indiana Jones and the Kingdom of the Crystal Skull",
+        "year": 2008,
+        "branch": "War and Cold War: 1944 to 1957",
+        "why": "1957, nearly 20 years on: Soviets, a crystal skull and Marion's return, plus the son Indy never knew."
+       },
+       {
+        "id": "dial",
+        "title": "Indiana Jones and the Dial of Destiny",
+        "year": 2023,
+        "branch": "The Last Adventure: 1969",
+        "why": "1969 and Indy's last adventure. It follows on from Crystal Skull and closes the story of Indy and Marion."
+       }
+      ]
+     },
+     {
+      "label": "Optional: the TV series",
+      "items": [
+       {
+        "id": "youngindy",
+        "title": "The Young Indiana Jones Chronicles",
+        "year": 1992,
+        "kind": "tv",
+        "branch": "Young Indy: Growing Up in History",
+        "why": "Indy's childhood and youth, from 1908 to the early 1920s, around real history. Dip in after the films if you want more."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "The order they came out. The Young Indiana Jones Chronicles aired on ABC in 1992 and 1993, followed by four TV films.",
+    "groups": [],
+    "items": [
+     {
+      "id": "raiders",
+      "title": "Raiders of the Lost Ark",
+      "year": 1981,
+      "branch": "Fortune and Glory: 1935 to 1936"
+     },
+     {
+      "id": "temple",
+      "title": "Indiana Jones and the Temple of Doom",
+      "year": 1984,
+      "branch": "Fortune and Glory: 1935 to 1936"
+     },
+     {
+      "id": "crusade",
+      "title": "Indiana Jones and the Last Crusade",
+      "year": 1989,
+      "branch": "The Grail Years: 1937 to 1938"
+     },
+     {
+      "id": "youngindy",
+      "title": "The Young Indiana Jones Chronicles",
+      "year": 1992,
+      "kind": "tv",
+      "branch": "Young Indy: Growing Up in History",
+      "why": "Aired on ABC in 1992 and 1993, then continued in four TV films from 1994 to 1996."
+     },
+     {
+      "id": "skull",
+      "title": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "year": 2008,
+      "branch": "War and Cold War: 1944 to 1957"
+     },
+     {
+      "id": "dial",
+      "title": "Indiana Jones and the Dial of Destiny",
+      "year": 2023,
+      "branch": "The Last Adventure: 1969"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order, by the years the films put on screen. The Last Crusade opens with a 1912 prologue and Dial of Destiny with a 1944 one, but each is placed by its main story. The 2024 game Indiana Jones and the Great Circle, set in 1937, fits between Raiders and The Last Crusade.",
+    "groups": [],
+    "items": [
+     {
+      "id": "youngindy",
+      "title": "The Young Indiana Jones Chronicles",
+      "year": 1992,
+      "kind": "tv",
+      "branch": "Young Indy: Growing Up in History",
+      "setLabel": "1908 to the early 1920s",
+      "why": "Covers Indy's boyhood, World War I and his student years. The Last Crusade's 1912 prologue falls inside this stretch."
+     },
+     {
+      "id": "temple",
+      "title": "Indiana Jones and the Temple of Doom",
+      "year": 1984,
+      "branch": "Fortune and Glory: 1935 to 1936",
+      "setLabel": "1935",
+      "why": "A year before Raiders, which is why story order starts with the second film."
+     },
+     {
+      "id": "raiders",
+      "title": "Raiders of the Lost Ark",
+      "year": 1981,
+      "branch": "Fortune and Glory: 1935 to 1936",
+      "setLabel": "1936"
+     },
+     {
+      "id": "crusade",
+      "title": "Indiana Jones and the Last Crusade",
+      "year": 1989,
+      "branch": "The Grail Years: 1937 to 1938",
+      "setLabel": "1938",
+      "why": "Two years after Raiders. Its prologue goes back to Indy as a Boy Scout in 1912."
+     },
+     {
+      "id": "skull",
+      "title": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "year": 2008,
+      "branch": "War and Cold War: 1944 to 1957",
+      "setLabel": "1957"
+     },
+     {
+      "id": "dial",
+      "title": "Indiana Jones and the Dial of Destiny",
+      "year": 2023,
+      "branch": "The Last Adventure: 1969",
+      "setLabel": "1969",
+      "why": "Opens with a 1944 prologue in the war, then jumps to 1969."
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Indiana Jones movies in?",
+    "a": "Watch them in release order: Raiders of the Lost Ark, Indiana Jones and the Temple of Doom, Indiana Jones and the Last Crusade, Indiana Jones and the Kingdom of the Crystal Skull and Indiana Jones and the Dial of Destiny. Temple of Doom is set first, but it stands on its own and works best after Raiders."
+   },
+   {
+    "q": "How many Indiana Jones movies are there?",
+    "a": "Five, as of December 2026: Raiders of the Lost Ark (1981), Temple of Doom (1984), The Last Crusade (1989), Kingdom of the Crystal Skull (2008) and Dial of Destiny (2023). There is also a TV series, The Young Indiana Jones Chronicles (1992 to 1993), with four TV films after it, and the 2024 game Indiana Jones and the Great Circle."
+   },
+   {
+    "q": "What are the Indiana Jones movies in chronological order?",
+    "a": "Temple of Doom (1935), Raiders of the Lost Ark (1936), The Last Crusade (1938), Kingdom of the Crystal Skull (1957) and Dial of Destiny (1969). The Young Indiana Jones Chronicles comes before all of them, and the game The Great Circle (1937) fits between Raiders and The Last Crusade."
+   },
+   {
+    "q": "Is Temple of Doom a prequel to Raiders of the Lost Ark?",
+    "a": "Yes. It came out three years after Raiders but is set in 1935, a year earlier. It does not refer to Raiders, and Marion does not appear, so it can be watched before or after it."
+   },
+   {
+    "q": "Do I need to watch The Young Indiana Jones Chronicles?",
+    "a": "No. None of the films depend on it. It follows Indy as a boy and a young man, from 1908 into the early 1920s, meeting real historical figures and fighting in World War I. Harrison Ford appears once, as a 50-year-old Indy in 1950."
+   },
+   {
+    "q": "Where does Indiana Jones and the Great Circle fit in the timeline?",
+    "a": "The game is set in 1937, between Raiders of the Lost Ark (1936) and The Last Crusade (1938). It was made with Lucasfilm Games, and its 2025 expansion, The Order of Giants, takes place during the game's Vatican chapter."
+   },
+   {
+    "q": "What happened to Mutt in Dial of Destiny?",
+    "a": "Mutt, Indy and Marion's son from Kingdom of the Crystal Skull, does not appear. Dial of Destiny reveals that he joined the army and was killed in the Vietnam War, and that his death drove Indy and Marion apart before 1969."
+   },
+   {
+    "q": "Will there be another Indiana Jones movie?",
+    "a": "Nothing has been announced as of December 2026. In January 2026 two Indiana Jones TV series in development, an animated show and a live-action series about Abner Ravenwood, were reported cancelled, and Kathleen Kennedy said she did not think anyone was interested in exploring Indy right now, though she did not think he would ever be done."
+   }
+  ],
+  "trailers": {
+   "raiders": {
+    "yt": "0xQSIdSRlAk",
+    "ch": "Paramount Movies"
+   },
+   "temple": {
+    "yt": "WBdyLyijZhU",
+    "ch": "Paramount Movies"
+   },
+   "crusade": {
+    "yt": "DKg36LBVgfg",
+    "ch": "Paramount Movies"
+   },
+   "youngindy": {
+    "yt": "wenluyakGwg",
+    "ch": "Amblin Entertainment"
+   },
+   "skull": {
+    "yt": "kTJy1rFBtVw",
+    "ch": "Paramount Movies"
+   },
+   "dial": {
+    "yt": "eQfMbSe7F2g",
+    "ch": "Lucasfilm"
+   }
+  }
  }
 }
