@@ -9703,5 +9703,1065 @@
     "ch": "Lucasfilm"
    }
   }
+ },
+ "godzilla": {
+  "id": "godzilla",
+  "intro": "Thirty-nine films and twelve separate timelines, most of them restarting from the same 1954 attack. You do not need them all: the original, Minus One and Minus Zero are a strong start, and every era after that is a complete timeline you can take or skip.",
+  "orders": {
+   "first": {
+    "note": "There is no single Godzilla story to follow, so start with the original and the two Minus films, then pick an era. Each group below is a complete timeline that ignores the others, so you can stop after any of them.",
+    "groups": [
+     {
+      "label": "Start here",
+      "items": [
+       {
+        "id": "g1954",
+        "title": "Godzilla",
+        "year": 1954,
+        "branch": "Showa Era: The Original Series",
+        "why": "Where it all starts, and the film nearly every Toho reboot goes back to. A dark, serious film about the bomb, not a monster romp."
+       },
+       {
+        "id": "minusone",
+        "title": "Godzilla Minus One",
+        "year": 2023,
+        "branch": "Reiwa: Minus One and Minus Zero",
+        "why": "A 2023 reboot set before the 1954 film, about a failed kamikaze pilot and the family he finds. <b>No other film needed.</b>"
+       },
+       {
+        "id": "minuszero",
+        "title": "Godzilla Minus Zero",
+        "year": 2026,
+        "branch": "Reiwa: Minus One and Minus Zero",
+        "why": "Its direct sequel, two years later: Ghidorah arrives, and Noriko's link to Godzilla becomes the weapon."
+       }
+      ]
+     },
+     {
+      "label": "The Showa series (1955 to 1975)",
+      "items": [
+       {
+        "id": "raids",
+        "title": "Godzilla Raids Again",
+        "year": 1955,
+        "branch": "Showa Era: The Original Series",
+        "why": "A second Godzilla and the first monster fight, against Anguirus."
+       },
+       {
+        "id": "kkvg",
+        "title": "King Kong vs. Godzilla",
+        "year": 1962,
+        "branch": "Showa Era: The Original Series",
+        "why": "Godzilla wakes from the ice to face King Kong."
+       },
+       {
+        "id": "mothravs",
+        "title": "Mothra vs. Godzilla",
+        "year": 1964,
+        "branch": "Showa Era: The Original Series",
+        "why": "Mothra's egg turns up on a beach, and Godzilla is the villain at his most menacing."
+       },
+       {
+        "id": "ghidorah3",
+        "title": "Ghidorah, the Three-Headed Monster",
+        "year": 1964,
+        "branch": "Showa Era: The Original Series",
+        "why": "King Ghidorah's debut, and the film where Godzilla starts turning hero."
+       },
+       {
+        "id": "astro",
+        "title": "Invasion of Astro-Monster",
+        "year": 1965,
+        "branch": "Showa Era: The Original Series",
+        "why": "Aliens from Planet X borrow Godzilla and Rodan, then turn them on Earth."
+       },
+       {
+        "id": "ebirah",
+        "title": "Ebirah, Horror of the Deep",
+        "year": 1966,
+        "branch": "Showa Era: The Original Series",
+        "why": "An island adventure with a giant shrimp and a terrorist group."
+       },
+       {
+        "id": "sonof",
+        "title": "Son of Godzilla",
+        "year": 1967,
+        "branch": "Showa Era: The Original Series",
+        "why": "Godzilla becomes a father to Minilla."
+       },
+       {
+        "id": "allmonsters",
+        "title": "All Monsters Attack",
+        "year": 1969,
+        "branch": "Showa Era: The Original Series",
+        "why": "A boy's daydreams about Monster Island. <b>Fans treat it as outside the story.</b>"
+       },
+       {
+        "id": "hedorah",
+        "title": "Godzilla vs. Hedorah",
+        "year": 1971,
+        "branch": "Showa Era: The Original Series",
+        "why": "A strange, angry film about pollution."
+       },
+       {
+        "id": "gigan",
+        "title": "Godzilla vs. Gigan",
+        "year": 1972,
+        "branch": "Showa Era: The Original Series",
+        "why": "Gigan and King Ghidorah come to Earth with an alien invasion."
+       },
+       {
+        "id": "megalon",
+        "title": "Godzilla vs. Megalon",
+        "year": 1973,
+        "branch": "Showa Era: The Original Series",
+        "why": "Godzilla teams up with the robot Jet Jaguar."
+       },
+       {
+        "id": "mg1974",
+        "title": "Godzilla vs. Mechagodzilla",
+        "year": 1974,
+        "branch": "Showa Era: The Original Series",
+        "why": "Mechagodzilla's debut, and King Caesar's."
+       },
+       {
+        "id": "terrormg",
+        "title": "Terror of Mechagodzilla",
+        "year": 1975,
+        "branch": "Showa Era: The Original Series",
+        "why": "The direct sequel, and the last Showa film made."
+       },
+       {
+        "id": "dam",
+        "title": "Destroy All Monsters",
+        "year": 1968,
+        "branch": "Showa Era: The Original Series",
+        "why": "Made in 1968 but set at the end of the 20th century, so fans watch it last: every Showa monster in one finale."
+       }
+      ]
+     },
+     {
+      "label": "The Heisei series (one Godzilla, seven films)",
+      "items": [
+       {
+        "id": "return84",
+        "title": "The Return of Godzilla",
+        "year": 1984,
+        "branch": "Heisei Era: The One Continuous Godzilla",
+        "why": "A reboot that keeps only the 1954 film and makes Godzilla frightening again."
+       },
+       {
+        "id": "biollante",
+        "title": "Godzilla vs. Biollante",
+        "year": 1989,
+        "branch": "Heisei Era: The One Continuous Godzilla",
+        "why": "A rose, a scientist's grief and G-cells. Miki Saegusa's first film."
+       },
+       {
+        "id": "vskg",
+        "title": "Godzilla vs. King Ghidorah",
+        "year": 1991,
+        "branch": "Heisei Era: The One Continuous Godzilla",
+        "why": "Time travellers from the future try to erase Godzilla and create a bigger one."
+       },
+       {
+        "id": "vsmothra",
+        "title": "Godzilla vs. Mothra",
+        "year": 1992,
+        "branch": "Heisei Era: The One Continuous Godzilla",
+        "why": "Mothra and her dark counterpart Battra."
+       },
+       {
+        "id": "mg2",
+        "title": "Godzilla vs. Mechagodzilla II",
+        "year": 1993,
+        "branch": "Heisei Era: The One Continuous Godzilla",
+        "why": "G-Force's Mechagodzilla, Rodan and a baby Godzilla."
+       },
+       {
+        "id": "spacegodzilla",
+        "title": "Godzilla vs. SpaceGodzilla",
+        "year": 1994,
+        "branch": "Heisei Era: The One Continuous Godzilla",
+        "why": "A crystal-covered double from space."
+       },
+       {
+        "id": "destoroyah",
+        "title": "Godzilla vs. Destoroyah",
+        "year": 1995,
+        "branch": "Heisei Era: The One Continuous Godzilla",
+        "why": "Godzilla's heart melts down. <b>The only film where Godzilla dies of his own power.</b>"
+       }
+      ]
+     },
+     {
+      "label": "Shin Godzilla",
+      "items": [
+       {
+        "id": "shin",
+        "title": "Shin Godzilla",
+        "year": 2016,
+        "branch": "Reiwa: Shin Godzilla",
+        "why": "A clean reboot from 2016: Japan meets Godzilla for the first time, and the fight is in government meeting rooms."
+       }
+      ]
+     },
+     {
+      "label": "The MonsterVerse (Hollywood)",
+      "items": [
+       {
+        "id": "g2014",
+        "title": "Godzilla (2014)",
+        "year": 2014,
+        "branch": "MonsterVerse: Godzilla and Kong",
+        "why": "Legendary's reboot and its own continuity: Monarch, the MUTOs and Godzilla as a force of balance."
+       },
+       {
+        "id": "skull",
+        "title": "Kong: Skull Island",
+        "year": 2017,
+        "branch": "MonsterVerse: Godzilla and Kong",
+        "why": "No Godzilla, but it sets up Kong and is set in 1973. Watch it here or first."
+       },
+       {
+        "id": "kotm",
+        "title": "Godzilla: King of the Monsters",
+        "year": 2019,
+        "branch": "MonsterVerse: Godzilla and Kong",
+        "why": "Ghidorah, Mothra and Rodan join the fight."
+       },
+       {
+        "id": "gvk",
+        "title": "Godzilla vs. Kong",
+        "year": 2021,
+        "branch": "MonsterVerse: Godzilla and Kong",
+        "why": "The two titans meet, and the Hollow Earth opens up."
+       },
+       {
+        "id": "gxk",
+        "title": "Godzilla x Kong: The New Empire",
+        "year": 2024,
+        "branch": "MonsterVerse: Godzilla and Kong",
+        "why": "Kong finds his kind. Supernova follows in 2027."
+       }
+      ]
+     },
+     {
+      "label": "The Millennium era (each film its own timeline)",
+      "items": [
+       {
+        "id": "g2000",
+        "title": "Godzilla 2000: Millennium",
+        "year": 1999,
+        "branch": "Millennium Era: Four One-Film Restarts",
+        "why": "Godzilla as a force of nature, tracked by storm chasers."
+       },
+       {
+        "id": "megaguirus",
+        "title": "Godzilla vs. Megaguirus",
+        "year": 2000,
+        "branch": "Millennium Era: Four One-Film Restarts",
+        "why": "A world where 1954 ended differently."
+       },
+       {
+        "id": "gmk",
+        "title": "Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack",
+        "year": 2001,
+        "branch": "Millennium Era: Four One-Film Restarts",
+        "why": "Godzilla as a vengeful spirit of the war dead. A fan favourite."
+       },
+       {
+        "id": "againstmg",
+        "title": "Godzilla Against Mechagodzilla",
+        "year": 2002,
+        "branch": "Millennium Era: The Kiryu Saga",
+        "why": "The Kiryu saga begins: a Mechagodzilla built from the 1954 Godzilla's bones."
+       },
+       {
+        "id": "tokyosos",
+        "title": "Godzilla: Tokyo S.O.S.",
+        "year": 2003,
+        "branch": "Millennium Era: The Kiryu Saga",
+        "why": "The direct sequel, with Mothra."
+       },
+       {
+        "id": "finalwars",
+        "title": "Godzilla: Final Wars",
+        "year": 2004,
+        "branch": "Millennium Era: Four One-Film Restarts",
+        "why": "The 50th-anniversary blowout. It keeps no earlier film."
+       }
+      ]
+     },
+     {
+      "label": "Optional: the other versions",
+      "items": [
+       {
+        "id": "z1998",
+        "title": "Godzilla (1998)",
+        "year": 1998,
+        "branch": "TriStar: The American Zilla",
+        "why": "Hollywood's first remake, a fast, egg-laying lizard in New York. Toho later renamed it Zilla."
+       },
+       {
+        "id": "planet",
+        "title": "Godzilla: Planet of the Monsters",
+        "year": 2017,
+        "branch": "Reiwa: The Anime Trilogy",
+        "why": "The anime trilogy: humanity comes home after 20,000 years to a planet Godzilla rules."
+       },
+       {
+        "id": "city",
+        "title": "Godzilla: City on the Edge of Battle",
+        "year": 2018,
+        "branch": "Reiwa: The Anime Trilogy",
+        "why": "Part two of the anime trilogy, with a Mechagodzilla city."
+       },
+       {
+        "id": "eater",
+        "title": "Godzilla: The Planet Eater",
+        "year": 2018,
+        "branch": "Reiwa: The Anime Trilogy",
+        "why": "Part three: Ghidorah from another dimension."
+       }
+      ]
+     }
+    ]
+   },
+   "release": {
+    "note": "The order the films came out, 1954 to 2026. Expect the story to restart again and again: Toho reboots each era, Hollywood runs two continuities of its own, and two eras overlap in 2017 to 2018.",
+    "groups": [],
+    "items": [
+     {
+      "id": "g1954",
+      "title": "Godzilla",
+      "year": 1954,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "raids",
+      "title": "Godzilla Raids Again",
+      "year": 1955,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "kkvg",
+      "title": "King Kong vs. Godzilla",
+      "year": 1962,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "mothravs",
+      "title": "Mothra vs. Godzilla",
+      "year": 1964,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "ghidorah3",
+      "title": "Ghidorah, the Three-Headed Monster",
+      "year": 1964,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "astro",
+      "title": "Invasion of Astro-Monster",
+      "year": 1965,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "ebirah",
+      "title": "Ebirah, Horror of the Deep",
+      "year": 1966,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "sonof",
+      "title": "Son of Godzilla",
+      "year": 1967,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "dam",
+      "title": "Destroy All Monsters",
+      "year": 1968,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "allmonsters",
+      "title": "All Monsters Attack",
+      "year": 1969,
+      "branch": "Showa Era: The Original Series",
+      "why": "Mostly a boy's dream, so fans leave it out of the timeline."
+     },
+     {
+      "id": "hedorah",
+      "title": "Godzilla vs. Hedorah",
+      "year": 1971,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "gigan",
+      "title": "Godzilla vs. Gigan",
+      "year": 1972,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "megalon",
+      "title": "Godzilla vs. Megalon",
+      "year": 1973,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "mg1974",
+      "title": "Godzilla vs. Mechagodzilla",
+      "year": 1974,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "terrormg",
+      "title": "Terror of Mechagodzilla",
+      "year": 1975,
+      "branch": "Showa Era: The Original Series"
+     },
+     {
+      "id": "return84",
+      "title": "The Return of Godzilla",
+      "year": 1984,
+      "branch": "Heisei Era: The One Continuous Godzilla"
+     },
+     {
+      "id": "biollante",
+      "title": "Godzilla vs. Biollante",
+      "year": 1989,
+      "branch": "Heisei Era: The One Continuous Godzilla"
+     },
+     {
+      "id": "vskg",
+      "title": "Godzilla vs. King Ghidorah",
+      "year": 1991,
+      "branch": "Heisei Era: The One Continuous Godzilla"
+     },
+     {
+      "id": "vsmothra",
+      "title": "Godzilla vs. Mothra",
+      "year": 1992,
+      "branch": "Heisei Era: The One Continuous Godzilla"
+     },
+     {
+      "id": "mg2",
+      "title": "Godzilla vs. Mechagodzilla II",
+      "year": 1993,
+      "branch": "Heisei Era: The One Continuous Godzilla"
+     },
+     {
+      "id": "spacegodzilla",
+      "title": "Godzilla vs. SpaceGodzilla",
+      "year": 1994,
+      "branch": "Heisei Era: The One Continuous Godzilla"
+     },
+     {
+      "id": "destoroyah",
+      "title": "Godzilla vs. Destoroyah",
+      "year": 1995,
+      "branch": "Heisei Era: The One Continuous Godzilla"
+     },
+     {
+      "id": "z1998",
+      "title": "Godzilla (1998)",
+      "year": 1998,
+      "branch": "TriStar: The American Zilla"
+     },
+     {
+      "id": "g2000",
+      "title": "Godzilla 2000: Millennium",
+      "year": 1999,
+      "branch": "Millennium Era: Four One-Film Restarts"
+     },
+     {
+      "id": "megaguirus",
+      "title": "Godzilla vs. Megaguirus",
+      "year": 2000,
+      "branch": "Millennium Era: Four One-Film Restarts"
+     },
+     {
+      "id": "gmk",
+      "title": "Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack",
+      "year": 2001,
+      "branch": "Millennium Era: Four One-Film Restarts"
+     },
+     {
+      "id": "againstmg",
+      "title": "Godzilla Against Mechagodzilla",
+      "year": 2002,
+      "branch": "Millennium Era: The Kiryu Saga"
+     },
+     {
+      "id": "tokyosos",
+      "title": "Godzilla: Tokyo S.O.S.",
+      "year": 2003,
+      "branch": "Millennium Era: The Kiryu Saga"
+     },
+     {
+      "id": "finalwars",
+      "title": "Godzilla: Final Wars",
+      "year": 2004,
+      "branch": "Millennium Era: Four One-Film Restarts"
+     },
+     {
+      "id": "g2014",
+      "title": "Godzilla (2014)",
+      "year": 2014,
+      "branch": "MonsterVerse: Godzilla and Kong"
+     },
+     {
+      "id": "shin",
+      "title": "Shin Godzilla",
+      "year": 2016,
+      "branch": "Reiwa: Shin Godzilla"
+     },
+     {
+      "id": "skull",
+      "title": "Kong: Skull Island",
+      "year": 2017,
+      "branch": "MonsterVerse: Godzilla and Kong",
+      "why": "A Kong film with no Godzilla, included for the MonsterVerse."
+     },
+     {
+      "id": "planet",
+      "title": "Godzilla: Planet of the Monsters",
+      "year": 2017,
+      "branch": "Reiwa: The Anime Trilogy"
+     },
+     {
+      "id": "city",
+      "title": "Godzilla: City on the Edge of Battle",
+      "year": 2018,
+      "branch": "Reiwa: The Anime Trilogy"
+     },
+     {
+      "id": "eater",
+      "title": "Godzilla: The Planet Eater",
+      "year": 2018,
+      "branch": "Reiwa: The Anime Trilogy"
+     },
+     {
+      "id": "kotm",
+      "title": "Godzilla: King of the Monsters",
+      "year": 2019,
+      "branch": "MonsterVerse: Godzilla and Kong"
+     },
+     {
+      "id": "gvk",
+      "title": "Godzilla vs. Kong",
+      "year": 2021,
+      "branch": "MonsterVerse: Godzilla and Kong"
+     },
+     {
+      "id": "minusone",
+      "title": "Godzilla Minus One",
+      "year": 2023,
+      "branch": "Reiwa: Minus One and Minus Zero"
+     },
+     {
+      "id": "gxk",
+      "title": "Godzilla x Kong: The New Empire",
+      "year": 2024,
+      "branch": "MonsterVerse: Godzilla and Kong"
+     },
+     {
+      "id": "minuszero",
+      "title": "Godzilla Minus Zero",
+      "year": 2026,
+      "branch": "Reiwa: Minus One and Minus Zero"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order, one continuity at a time, since the timelines cannot be merged. Most Showa films show no year, so their labels give only what the films do (newspaper dates, '196X', '197X'). The Minus films are set earliest of all, in 1945 to 1949, but they are their own timeline.",
+    "groups": [],
+    "items": [
+     {
+      "id": "g1954",
+      "title": "Godzilla",
+      "year": 1954,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: 1954"
+     },
+     {
+      "id": "raids",
+      "title": "Godzilla Raids Again",
+      "year": 1955,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: 1955, on newspapers"
+     },
+     {
+      "id": "kkvg",
+      "title": "King Kong vs. Godzilla",
+      "year": 1962,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: 1962, on newspapers"
+     },
+     {
+      "id": "mothravs",
+      "title": "Mothra vs. Godzilla",
+      "year": 1964,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: 1964, on a newspaper"
+     },
+     {
+      "id": "ghidorah3",
+      "title": "Ghidorah, the Three-Headed Monster",
+      "year": 1964,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: 1965, on a newspaper"
+     },
+     {
+      "id": "astro",
+      "title": "Invasion of Astro-Monster",
+      "year": 1965,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: 196X"
+     },
+     {
+      "id": "ebirah",
+      "title": "Ebirah, Horror of the Deep",
+      "year": 1966,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: late 1960s"
+     },
+     {
+      "id": "sonof",
+      "title": "Son of Godzilla",
+      "year": 1967,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: late 1960s"
+     },
+     {
+      "id": "allmonsters",
+      "title": "All Monsters Attack",
+      "year": 1969,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: a boy's dream",
+      "why": "Fans leave it out: the monster scenes are a dream."
+     },
+     {
+      "id": "hedorah",
+      "title": "Godzilla vs. Hedorah",
+      "year": 1971,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: early 1970s"
+     },
+     {
+      "id": "gigan",
+      "title": "Godzilla vs. Gigan",
+      "year": 1972,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: early 1970s"
+     },
+     {
+      "id": "megalon",
+      "title": "Godzilla vs. Megalon",
+      "year": 1973,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: 197X"
+     },
+     {
+      "id": "mg1974",
+      "title": "Godzilla vs. Mechagodzilla",
+      "year": 1974,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: 1970s"
+     },
+     {
+      "id": "terrormg",
+      "title": "Terror of Mechagodzilla",
+      "year": 1975,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: after Mechagodzilla"
+     },
+     {
+      "id": "dam",
+      "title": "Destroy All Monsters",
+      "year": 1968,
+      "branch": "Showa Era: The Original Series",
+      "setLabel": "Showa: the end of the 20th century",
+      "why": "Released in 1968, but its narration sets it at the end of the century (1999 in both English dubs), so it goes last."
+     },
+     {
+      "id": "return84",
+      "title": "The Return of Godzilla",
+      "year": 1984,
+      "branch": "Heisei Era: The One Continuous Godzilla",
+      "setLabel": "Heisei: after 1954 only, mid-1980s",
+      "why": "The Heisei era keeps the 1954 film and nothing else."
+     },
+     {
+      "id": "biollante",
+      "title": "Godzilla vs. Biollante",
+      "year": 1989,
+      "branch": "Heisei Era: The One Continuous Godzilla",
+      "setLabel": "Heisei: five years later"
+     },
+     {
+      "id": "vskg",
+      "title": "Godzilla vs. King Ghidorah",
+      "year": 1991,
+      "branch": "Heisei Era: The One Continuous Godzilla",
+      "setLabel": "Heisei: 1992, with trips to 1944 and 2204"
+     },
+     {
+      "id": "vsmothra",
+      "title": "Godzilla vs. Mothra",
+      "year": 1992,
+      "branch": "Heisei Era: The One Continuous Godzilla",
+      "setLabel": "Heisei: 1993"
+     },
+     {
+      "id": "mg2",
+      "title": "Godzilla vs. Mechagodzilla II",
+      "year": 1993,
+      "branch": "Heisei Era: The One Continuous Godzilla",
+      "setLabel": "Heisei: 1994"
+     },
+     {
+      "id": "spacegodzilla",
+      "title": "Godzilla vs. SpaceGodzilla",
+      "year": 1994,
+      "branch": "Heisei Era: The One Continuous Godzilla",
+      "setLabel": "Heisei: mid-1990s"
+     },
+     {
+      "id": "destoroyah",
+      "title": "Godzilla vs. Destoroyah",
+      "year": 1995,
+      "branch": "Heisei Era: The One Continuous Godzilla",
+      "setLabel": "Heisei: 1996"
+     },
+     {
+      "id": "g2000",
+      "title": "Godzilla 2000: Millennium",
+      "year": 1999,
+      "branch": "Millennium Era: Four One-Film Restarts",
+      "setLabel": "Godzilla 2000: around 2000, after 1954 only"
+     },
+     {
+      "id": "megaguirus",
+      "title": "Godzilla vs. Megaguirus",
+      "year": 2000,
+      "branch": "Millennium Era: Four One-Film Restarts",
+      "setLabel": "Megaguirus: 1954 rewritten, then 1966, 1996 and five years later"
+     },
+     {
+      "id": "gmk",
+      "title": "Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack",
+      "year": 2001,
+      "branch": "Millennium Era: Four One-Film Restarts",
+      "setLabel": "GMK: early 2000s, after 1954 only"
+     },
+     {
+      "id": "againstmg",
+      "title": "Godzilla Against Mechagodzilla",
+      "year": 2002,
+      "branch": "Millennium Era: The Kiryu Saga",
+      "setLabel": "Kiryu saga: 1999, then four years later"
+     },
+     {
+      "id": "tokyosos",
+      "title": "Godzilla: Tokyo S.O.S.",
+      "year": 2003,
+      "branch": "Millennium Era: The Kiryu Saga",
+      "setLabel": "Kiryu saga: a year later"
+     },
+     {
+      "id": "finalwars",
+      "title": "Godzilla: Final Wars",
+      "year": 2004,
+      "branch": "Millennium Era: Four One-Film Restarts",
+      "setLabel": "Final Wars: the near future, no earlier film"
+     },
+     {
+      "id": "z1998",
+      "title": "Godzilla (1998)",
+      "year": 1998,
+      "branch": "TriStar: The American Zilla",
+      "setLabel": "TriStar: 1998"
+     },
+     {
+      "id": "skull",
+      "title": "Kong: Skull Island",
+      "year": 2017,
+      "branch": "MonsterVerse: Godzilla and Kong",
+      "setLabel": "MonsterVerse: 1973",
+      "why": "The earliest MonsterVerse film in story order, after a 1944 prologue."
+     },
+     {
+      "id": "g2014",
+      "title": "Godzilla (2014)",
+      "year": 2014,
+      "branch": "MonsterVerse: Godzilla and Kong",
+      "setLabel": "MonsterVerse: 1954 and 1999, then 2014"
+     },
+     {
+      "id": "kotm",
+      "title": "Godzilla: King of the Monsters",
+      "year": 2019,
+      "branch": "MonsterVerse: Godzilla and Kong",
+      "setLabel": "MonsterVerse: 2019"
+     },
+     {
+      "id": "gvk",
+      "title": "Godzilla vs. Kong",
+      "year": 2021,
+      "branch": "MonsterVerse: Godzilla and Kong",
+      "setLabel": "MonsterVerse: 2024"
+     },
+     {
+      "id": "gxk",
+      "title": "Godzilla x Kong: The New Empire",
+      "year": 2024,
+      "branch": "MonsterVerse: Godzilla and Kong",
+      "setLabel": "MonsterVerse: usually dated 2027"
+     },
+     {
+      "id": "shin",
+      "title": "Shin Godzilla",
+      "year": 2016,
+      "branch": "Reiwa: Shin Godzilla",
+      "setLabel": "Shin Godzilla: the present day, no earlier film"
+     },
+     {
+      "id": "planet",
+      "title": "Godzilla: Planet of the Monsters",
+      "year": 2017,
+      "branch": "Reiwa: The Anime Trilogy",
+      "setLabel": "Anime: about 20,000 years after humanity leaves Earth"
+     },
+     {
+      "id": "city",
+      "title": "Godzilla: City on the Edge of Battle",
+      "year": 2018,
+      "branch": "Reiwa: The Anime Trilogy",
+      "setLabel": "Anime: straight after"
+     },
+     {
+      "id": "eater",
+      "title": "Godzilla: The Planet Eater",
+      "year": 2018,
+      "branch": "Reiwa: The Anime Trilogy",
+      "setLabel": "Anime: straight after"
+     },
+     {
+      "id": "minusone",
+      "title": "Godzilla Minus One",
+      "year": 2023,
+      "branch": "Reiwa: Minus One and Minus Zero",
+      "setLabel": "Minus films: 1945 to 1947, no earlier film"
+     },
+     {
+      "id": "minuszero",
+      "title": "Godzilla Minus Zero",
+      "year": 2026,
+      "branch": "Reiwa: Minus One and Minus Zero",
+      "setLabel": "Minus films: 1949"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Godzilla movies in?",
+    "a": "Start with Godzilla (1954), then Godzilla Minus One (2023) and Godzilla Minus Zero (2026), which tell their own complete story. After that, pick an era: the Showa films (1955 to 1975), the Heisei films (1984 to 1995), Shin Godzilla, the MonsterVerse or the Millennium films. Each era is its own timeline, so watch it in release order and skip the rest if you like."
+   },
+   {
+    "q": "How many Godzilla movies are there?",
+    "a": "39 as of December 2026: 34 made by Toho in Japan, from Godzilla (1954) to Godzilla Minus Zero (2026), and 5 American films: Godzilla (1998) and four MonsterVerse films. Kong: Skull Island (2017) is a MonsterVerse film without Godzilla. The American re-edits Godzilla, King of the Monsters! (1956) and Godzilla 1985 are versions of the 1954 and 1984 films, not separate stories."
+   },
+   {
+    "q": "How many Godzilla timelines are there?",
+    "a": "Twelve in the films: the Showa series, the Heisei series, four Millennium films that each stand alone (Godzilla 2000, Megaguirus, GMK and Final Wars) plus the two-film Kiryu saga, the 1998 American film, the MonsterVerse, Shin Godzilla, the anime trilogy and the Minus films. Most Toho reboots keep the 1954 original and ignore everything in between."
+   },
+   {
+    "q": "Do I need to watch all the Godzilla movies in order?",
+    "a": "No. Toho restarts the story almost every era, so no film needs more than its own era. Godzilla Minus One, Shin Godzilla and Godzilla (2014) each work as a first Godzilla film."
+   },
+   {
+    "q": "Are the MonsterVerse movies connected to the Japanese Godzilla films?",
+    "a": "No. Legendary's MonsterVerse (Godzilla 2014, Kong: Skull Island, King of the Monsters, Godzilla vs. Kong and The New Empire) is a separate Hollywood continuity with its own history, and so is Godzilla (1998)."
+   },
+   {
+    "q": "Is Godzilla Minus Zero a sequel to Godzilla Minus One?",
+    "a": "Yes. It came out in November 2026 and is set in 1949, two years after Minus One, with Shikishima, Noriko and Akiko back. It is not connected to the 1954 film or any other era."
+   },
+   {
+    "q": "What is the next Godzilla movie?",
+    "a": "Godzilla x Kong: Supernova, the next MonsterVerse film, directed by Grant Sputore and dated for 26 March 2027. No third Minus film has been announced as of December 2026."
+   },
+   {
+    "q": "Where should I start if I have never seen a Godzilla movie?",
+    "a": "Godzilla Minus One is the easiest way in: it needs no other film, and its sequel Minus Zero continues the story. For the classic version, start with the 1954 original; for big Hollywood monster fights, start with Godzilla (2014)."
+   }
+  ],
+  "trailers": {
+   "g1954": {
+    "yt": "GuV-Vb1PlSU",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "raids": {
+    "yt": "4b179urNFlQ",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "kkvg": {
+    "yt": "WtgFm2LxJx4",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "mothravs": {
+    "yt": "lRlttjvvvzE",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "ghidorah3": {
+    "yt": "87lLDKzpw0o",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "astro": {
+    "yt": "2j7k5VpZJ7E",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "ebirah": {
+    "yt": "oP9juL09Cww",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "sonof": {
+    "yt": "QWHCn5Y2WcQ",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "dam": {
+    "yt": "lcdEtOA9ekI",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "allmonsters": {
+    "yt": "hVMK4BeQNBs",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "hedorah": {
+    "yt": "jdm8xgG5rR8",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "gigan": {
+    "yt": "7wuS1WS-0FY",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "megalon": {
+    "yt": "leqmMWzVJNI",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "mg1974": {
+    "yt": "Q6nue5cHYJc",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "terrormg": {
+    "yt": "ZfbTB7bu6aI",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "return84": {
+    "yt": "hhnPJ9wLTFI",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "biollante": {
+    "yt": "1tSl0A5oPz4",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "vskg": {
+    "yt": "IP3pN6S32Jk",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "vsmothra": {
+    "yt": "SHvrEdqYXHg",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "mg2": {
+    "yt": "Lggl4LVqBag",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "spacegodzilla": {
+    "yt": "u0LTRmEoTjM",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "destoroyah": {
+    "yt": "NCNyFPRzI8c",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "megaguirus": {
+    "yt": "3_2bY-5olJQ",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "tokyosos": {
+    "yt": "KNrIPkAOsmc",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "finalwars": {
+    "yt": "rXNM802ip-Q",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "shin": {
+    "yt": "eNox1a18qqw",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "minusone": {
+    "yt": "r7DqccP1Q_4",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "minuszero": {
+    "yt": "pWJjYoqVSjQ",
+    "ch": "GODZILLA OFFICIAL by TOHO"
+   },
+   "z1998": {
+    "yt": "TAfd8SaG4T8",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "g2000": {
+    "yt": "ykM1erwrtiA",
+    "ch": "Sony Pics at Home"
+   },
+   "gmk": {
+    "yt": "JFKVedgBpdo",
+    "ch": "Sony Pics at Home"
+   },
+   "againstmg": {
+    "yt": "PzBdwPGePTE",
+    "ch": "Sony Pics at Home"
+   },
+   "g2014": {
+    "yt": "vIu85WQTPRc",
+    "ch": "Godzilla: King of the Monsters"
+   },
+   "skull": {
+    "yt": "44LdLqgOpjo",
+    "ch": "Warner Bros."
+   },
+   "kotm": {
+    "yt": "wVDtmouV9kM",
+    "ch": "Warner Bros."
+   },
+   "gvk": {
+    "yt": "odM92ap8_c0",
+    "ch": "Warner Bros."
+   },
+   "gxk": {
+    "yt": "lV1OOlGwExM",
+    "ch": "Warner Bros."
+   },
+   "planet": {
+    "yt": "pYwAbBI0r5o",
+    "ch": "TOHO animation"
+   },
+   "city": {
+    "yt": "_-SeQD22Csc",
+    "ch": "TOHO animation"
+   },
+   "eater": {
+    "yt": "lxnR5hq6sSQ",
+    "ch": "TOHO animation"
+   }
+  }
  }
 }
