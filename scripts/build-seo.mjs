@@ -482,7 +482,7 @@ const GENRES = [
     ids: ['johnwick', 'bourne', 'bond', 'fast', 'rambo', 'indianajones', 'mi'] },
   { id: 'fantasy', label: 'Fantasy', heading: 'Fantasy franchises',
     blurb: 'Wizards, vampires, visions and stories told twice from the other side.',
-    ids: ['twilight', 'wizarding', 'middleearth'] },
+    ids: ['twilight', 'wizarding', 'middleearth', 'shrek'] },
   { id: 'anime', label: 'Anime', heading: 'Anime franchises',
     blurb: 'Series, films and recaps where the watch order is half the battle.',
     ids: [], empty: 'The first anime map is being picked now.' },

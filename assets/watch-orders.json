@@ -11033,5 +11033,304 @@
     "ch": "Paramount Pictures"
    }
   }
+ },
+ "shrek": {
+  "id": "shrek",
+  "intro": "Four Shrek films, two Puss in Boots films and a pile of specials. The Shrek films run in story order; the only twist is the first Puss in Boots film, a prequel set before Puss meets Shrek.",
+  "orders": {
+   "first": {
+    "note": "Watch the four Shrek films in release order, then the two Puss in Boots films. Puss in Boots (2011) is a prequel, but it was made for people who already know Puss from Shrek 2, and The Last Wish is set after the Shrek films. The TV specials and the Netflix series are extras.",
+    "groups": [
+     {
+      "label": "The Shrek films",
+      "items": [
+       {
+        "id": "shrek1",
+        "title": "Shrek",
+        "year": 2001,
+        "branch": "The Ogre and the Princess",
+        "why": "The swamp, Donkey, Farquaad and the rescue of Fiona. <b>Start here.</b>"
+       },
+       {
+        "id": "shrek2",
+        "title": "Shrek 2",
+        "year": 2004,
+        "branch": "Far Far Away: Meet the Parents",
+        "why": "Meeting Fiona's parents, the Fairy Godmother, and Puss in Boots's first appearance. Many fans' favourite."
+       },
+       {
+        "id": "shrek3",
+        "title": "Shrek the Third",
+        "year": 2007,
+        "branch": "The Next King: Artie and the Triplets",
+        "why": "The king dies and Shrek hunts for another heir, Artie. Ends with the ogre triplets."
+       },
+       {
+        "id": "shrek4",
+        "title": "Shrek Forever After",
+        "year": 2010,
+        "branch": "The World Without Shrek: Rumpelstiltskin's Deal",
+        "why": "Rumpelstiltskin's contract erases the day Shrek was born. <b>The one alternate world in the series, and it resets by the end.</b>"
+       }
+      ]
+     },
+     {
+      "label": "Then Puss in Boots",
+      "items": [
+       {
+        "id": "puss1",
+        "title": "Puss in Boots",
+        "year": 2011,
+        "branch": "Before the Swamp: Puss in Boots's Early Days",
+        "why": "A prequel: Puss's past with Humpty Dumpty and Kitty Softpaws, before he meets Shrek."
+       },
+       {
+        "id": "lastwish",
+        "title": "Puss in Boots: The Last Wish",
+        "year": 2022,
+        "branch": "Puss's Last Life",
+        "why": "Puss on his last life, hunted by Death. <b>Set after the Shrek films; best watched last.</b>"
+       }
+      ]
+     },
+     {
+      "label": "Optional: specials and the series",
+      "items": [
+       {
+        "id": "halls",
+        "title": "Shrek the Halls",
+        "year": 2007,
+        "kind": "TV special",
+        "branch": "The Next King: Artie and the Triplets",
+        "why": "A half-hour Christmas special, set after Shrek the Third."
+       },
+       {
+        "id": "scared",
+        "title": "Scared Shrekless",
+        "year": 2010,
+        "kind": "TV special",
+        "branch": "The World Without Shrek: Rumpelstiltskin's Deal",
+        "why": "A half-hour Halloween special, set after Shrek Forever After."
+       },
+       {
+        "id": "pussseries",
+        "title": "The Adventures of Puss in Boots",
+        "year": 2015,
+        "kind": "tv",
+        "branch": "Before the Swamp: Puss in Boots's Early Days",
+        "why": "Netflix's six-season animated series, billed as a prequel to the 2011 film. Its place in canon is disputed."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "The order they came out, from 2001 to 2022, with two of the TV specials and the Netflix series in their release years. Shrek 5 is due on 30 June 2027.",
+    "groups": [],
+    "items": [
+     {
+      "id": "shrek1",
+      "title": "Shrek",
+      "year": 2001,
+      "branch": "The Ogre and the Princess",
+      "why": "Won the first Oscar for Best Animated Feature."
+     },
+     {
+      "id": "shrek2",
+      "title": "Shrek 2",
+      "year": 2004,
+      "branch": "Far Far Away: Meet the Parents"
+     },
+     {
+      "id": "shrek3",
+      "title": "Shrek the Third",
+      "year": 2007,
+      "branch": "The Next King: Artie and the Triplets"
+     },
+     {
+      "id": "halls",
+      "title": "Shrek the Halls",
+      "year": 2007,
+      "kind": "TV special",
+      "branch": "The Next King: Artie and the Triplets"
+     },
+     {
+      "id": "shrek4",
+      "title": "Shrek Forever After",
+      "year": 2010,
+      "branch": "The World Without Shrek: Rumpelstiltskin's Deal"
+     },
+     {
+      "id": "scared",
+      "title": "Scared Shrekless",
+      "year": 2010,
+      "kind": "TV special",
+      "branch": "The World Without Shrek: Rumpelstiltskin's Deal"
+     },
+     {
+      "id": "puss1",
+      "title": "Puss in Boots",
+      "year": 2011,
+      "branch": "Before the Swamp: Puss in Boots's Early Days"
+     },
+     {
+      "id": "pussseries",
+      "title": "The Adventures of Puss in Boots",
+      "year": 2015,
+      "kind": "tv",
+      "branch": "Before the Swamp: Puss in Boots's Early Days",
+      "why": "Ran on Netflix for six seasons, 2015 to 2018."
+     },
+     {
+      "id": "lastwish",
+      "title": "Puss in Boots: The Last Wish",
+      "year": 2022,
+      "branch": "Puss's Last Life",
+      "why": "Came out 11 years after the first Puss in Boots film."
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order puts the Puss in Boots prequel first and The Last Wish last, with the Shrek films in their release order between them. No film gives a year, so each entry is placed by what the films show. Guides disagree on where the Netflix series goes.",
+    "groups": [],
+    "items": [
+     {
+      "id": "pussseries",
+      "title": "The Adventures of Puss in Boots",
+      "year": 2015,
+      "kind": "tv",
+      "branch": "Before the Swamp: Puss in Boots's Early Days",
+      "setLabel": "Before Puss in Boots, by most guides",
+      "why": "Placement disputed: billed as a prequel to the 2011 film, and some guides list it after."
+     },
+     {
+      "id": "puss1",
+      "title": "Puss in Boots",
+      "year": 2011,
+      "branch": "Before the Swamp: Puss in Boots's Early Days",
+      "setLabel": "Before Puss meets Shrek",
+      "why": "A prequel: no film says how long before Shrek 2 it is."
+     },
+     {
+      "id": "shrek1",
+      "title": "Shrek",
+      "year": 2001,
+      "branch": "The Ogre and the Princess",
+      "setLabel": "Shrek meets Donkey and Fiona"
+     },
+     {
+      "id": "shrek2",
+      "title": "Shrek 2",
+      "year": 2004,
+      "branch": "Far Far Away: Meet the Parents",
+      "setLabel": "Right after the honeymoon"
+     },
+     {
+      "id": "shrek3",
+      "title": "Shrek the Third",
+      "year": 2007,
+      "branch": "The Next King: Artie and the Triplets",
+      "setLabel": "After Shrek 2"
+     },
+     {
+      "id": "halls",
+      "title": "Shrek the Halls",
+      "year": 2007,
+      "kind": "TV special",
+      "branch": "The Next King: Artie and the Triplets",
+      "setLabel": "The triplets' first Christmas"
+     },
+     {
+      "id": "shrek4",
+      "title": "Shrek Forever After",
+      "year": 2010,
+      "branch": "The World Without Shrek: Rumpelstiltskin's Deal",
+      "setLabel": "The triplets' first birthday",
+      "why": "Its opening flashback goes back to before the first film."
+     },
+     {
+      "id": "scared",
+      "title": "Scared Shrekless",
+      "year": 2010,
+      "kind": "TV special",
+      "branch": "The World Without Shrek: Rumpelstiltskin's Deal",
+      "setLabel": "After Shrek Forever After"
+     },
+     {
+      "id": "lastwish",
+      "title": "Puss in Boots: The Last Wish",
+      "year": 2022,
+      "branch": "Puss's Last Life",
+      "setLabel": "After the Shrek films",
+      "why": "Puss already knows Shrek and Donkey, and ends up sailing for Far Far Away."
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Shrek movies in?",
+    "a": "For a first watch, release order: Shrek (2001), Shrek 2 (2004), Shrek the Third (2007), Shrek Forever After (2010), then the spin-offs Puss in Boots (2011) and Puss in Boots: The Last Wish (2022)."
+   },
+   {
+    "q": "How many Shrek movies are there?",
+    "a": "Six films as of December 2026: four Shrek films and two Puss in Boots spin-offs. Shrek 5 is due on 30 June 2027. There are also TV specials, short films and a Netflix series, The Adventures of Puss in Boots."
+   },
+   {
+    "q": "What is the Shrek movies' chronological order?",
+    "a": "Puss in Boots (2011) comes first, as a prequel set before Puss meets Shrek. Then Shrek, Shrek 2, Shrek the Third and Shrek Forever After, which run in release order. Puss in Boots: The Last Wish is set after the Shrek films, so it goes last."
+   },
+   {
+    "q": "Where does Puss in Boots fit in the Shrek timeline?",
+    "a": "Before Shrek 2, where Puss first meets Shrek as a hired assassin. The film never says how long before, and most guides put it first in story order. It is still best watched after the Shrek films, because it assumes you already know Puss."
+   },
+   {
+    "q": "Do I need to watch Shrek before Puss in Boots: The Last Wish?",
+    "a": "No, it works on its own, but it plays better if you have. It follows on from Puss in Boots (2011), Shrek and Donkey appear only in a brief glimpse, and the ending, with Puss sailing for Far Far Away, is a nod to the Shrek films."
+   },
+   {
+    "q": "Does Shrek Forever After change the timeline?",
+    "a": "Only for one day. Rumpelstiltskin's contract erases the day Shrek was born and makes a different Far Far Away, but Fiona's kiss breaks the contract and Shrek is sent back to the triplets' birthday party, so nothing in the alternate world carries over."
+   },
+   {
+    "q": "When does Shrek 5 come out?",
+    "a": "30 June 2027, after two delays (it was first dated for July 2026, then December 2026). Mike Myers, Eddie Murphy and Cameron Diaz return, Zendaya voices the grown-up Felicia, and Walt Dohrn and Conrad Vernon direct. DreamWorks has not released a plot as of December 2026. A Donkey spin-off follows in June 2028."
+   },
+   {
+    "q": "Do I need to watch the Shrek specials and The Adventures of Puss in Boots?",
+    "a": "No. Shrek the Halls, Scared Shrekless and the short films are fun extras, and none of the films refers to them. The Netflix series is a Puss in Boots prequel whose place in canon is disputed."
+   }
+  ],
+  "trailers": {
+   "shrek1": {
+    "yt": "HobeWN9DnsY",
+    "ch": "Universal Kids"
+   },
+   "shrek2": {
+    "yt": "iuNghO1XsHI",
+    "ch": "Universal Kids"
+   },
+   "shrek3": {
+    "yt": "fROtD_aE-yE",
+    "ch": "Universal Kids"
+   },
+   "shrek4": {
+    "yt": "tJtlzGGZWqY",
+    "ch": "Universal Kids"
+   },
+   "puss1": {
+    "yt": "Znuq-daWfLE",
+    "ch": "Universal Kids"
+   },
+   "lastwish": {
+    "yt": "xgZLXyqbYOc",
+    "ch": "Universal Pictures"
+   },
+   "pussseries": {
+    "yt": "_AwN3kIY7xY",
+    "ch": "Netflix Family"
+   }
+  }
  }
 }
