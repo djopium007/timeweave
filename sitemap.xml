@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://reelorder.com/</loc><lastmod>2026-12-25</lastmod><priority>1.0</priority></url>
+  <url><loc>https://reelorder.com/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
   <url><loc>https://reelorder.com/queue</loc><lastmod>2026-11-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://reelorder.com/contribute</loc><lastmod>2026-11-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://reelorder.com/contact</loc><lastmod>2026-11-08</lastmod><priority>0.4</priority></url>
@@ -36,6 +36,7 @@
   <url><loc>https://reelorder.com/hunger-games-movies-in-order</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://reelorder.com/indiana-jones-movies-in-order</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://reelorder.com/godzilla-movies-in-order</loc><lastmod>2026-12-25</lastmod><priority>0.9</priority></url>
+  <url><loc>https://reelorder.com/mission-impossible-movies-in-order</loc><lastmod>2026-12-26</lastmod><priority>0.9</priority></url>
   <url><loc>https://reelorder.com/terminator-timeline</loc><lastmod>2026-11-08</lastmod><priority>0.9</priority></url>
   <url><loc>https://reelorder.com/x-men-timeline</loc><lastmod>2026-11-08</lastmod><priority>0.9</priority></url>
   <url><loc>https://reelorder.com/dune-timeline</loc><lastmod>2026-11-08</lastmod><priority>0.9</priority></url>
@@ -68,6 +69,7 @@
   <url><loc>https://reelorder.com/hunger-games-timeline</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://reelorder.com/indiana-jones-timeline</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
   <url><loc>https://reelorder.com/godzilla-timeline</loc><lastmod>2026-12-25</lastmod><priority>0.9</priority></url>
+  <url><loc>https://reelorder.com/mission-impossible-timeline</loc><lastmod>2026-12-26</lastmod><priority>0.9</priority></url>
   <url><loc>https://reelorder.com/posters/die-hard</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://reelorder.com/posters/aliens</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://reelorder.com/posters/indiana-jones</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
@@ -81,7 +83,7 @@
   <url><loc>https://reelorder.com/posters/road-house</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://reelorder.com/posters/terminator</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://reelorder.com/posters/the-matrix</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://reelorder.com/all-franchises</loc><lastmod>2026-12-25</lastmod><priority>0.9</priority></url>
+  <url><loc>https://reelorder.com/all-franchises</loc><lastmod>2026-12-26</lastmod><priority>0.9</priority></url>
   <url><loc>https://reelorder.com/print-guide</loc><lastmod>2026-12-15</lastmod><priority>0.3</priority></url>
   <url><loc>https://reelorder.com/privacy</loc><lastmod>2026-12-15</lastmod><priority>0.2</priority></url>
   <url><loc>https://reelorder.com/terms</loc><lastmod>2026-12-15</lastmod><priority>0.2</priority></url>

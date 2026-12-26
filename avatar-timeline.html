@@ -21964,6 +21964,683 @@ class Component extends DCLogic {
         "Showa dates come from props. Newspapers show 1955, 1962, 1964 and 1965; Astro-Monster says only '196X', Megalon '197X' (1971 in its English dub) and Destroy All Monsters 'the end of the 20th century' (1999 in both English dubs). The other Showa years fans use are guesses."
       ]
     },
+    mi: {
+      "id": "mi",
+      "title": "Mission: Impossible",
+      "accent": "#E23B3B",
+      "tagline": "Eight films, one agent, and a final two-parter that ties thirty years of missions into one story.",
+      "blurb": "One IMF career across eight films, from a Prague mole hunt to a rogue AI, with the last two films reaching back to the first and third.",
+      "meta": "8 films · 4 branches",
+      "framing": "Mission: Impossible has no reboots, time travel or alternate timelines. It follows Ethan Hunt's career in the Impossible Missions Force, and the films came out in story order, each set in its own present day. What changes is the backstory: Dead Reckoning reveals why Ethan joined the IMF about 30 years earlier, and The Final Reckoning turns the Rabbit's Foot from Mission: Impossible III into the origin of the Entity and brings back Donloe and Phelps's son from the 1996 film. The branches below are eras of one life, not forks.",
+      "forkLabel": "The Choice · Ethan joins the IMF",
+      "films": [
+        "Mission: Impossible (1996)",
+        "Mission: Impossible 2 (2000)",
+        "Mission: Impossible III (2006)",
+        "Mission: Impossible – Ghost Protocol (2011)",
+        "Mission: Impossible – Rogue Nation (2015)",
+        "Mission: Impossible – Fallout (2018)",
+        "Mission: Impossible – Dead Reckoning Part One (2023)",
+        "Mission: Impossible – The Final Reckoning (2025)"
+      ],
+      "branches": [
+        {
+          "id": "b1",
+          "title": "Before the Films: The Choice",
+          "color": "#ffb02e",
+          "films": [
+            "Mission: Impossible (1996)",
+            "Mission: Impossible – Fallout (2018)",
+            "Mission: Impossible – Dead Reckoning Part One (2023)",
+            "Mission: Impossible – The Final Reckoning (2025)"
+          ],
+          "summary": "Ethan's past is filled in decades later by flashbacks and dossiers, and they don't fully agree.",
+          "nodes": [
+            {
+              "era": "Before the IMF",
+              "type": "event",
+              "text": "Ethan Hunt's past is \"multiple choice\". The 1996 DVD dossier makes him a Wisconsin farm boy who studied linguistics and drama; Fallout's on-screen file gives his birth date as August 18, 1964, then US Army and the University of Pennsylvania, recruited by a Colonel Briggs.",
+              "tags": [
+                {
+                  "label": "Ethan Hunt",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "1966 to 1990 (TV)",
+              "type": "event",
+              "text": "The original TV series (1966 to 1973, revived 1988 to 1990) sets up the IMF, led first by Dan Briggs and then Jim Phelps. The films treat it as loose backstory.",
+              "tags": [
+                {
+                  "label": "IMF",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "About 30 years before Dead Reckoning",
+              "type": "death",
+              "text": "Gabriel kills Marie, a woman close to Ethan, and Ethan is blamed for her death. The films show it only in brief flashbacks.",
+              "tags": [
+                {
+                  "label": "Gabriel",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "About 30 years before Dead Reckoning",
+              "type": "turning-point",
+              "text": "Facing prison, Ethan is offered the Choice: join the IMF or spend his life in a cell. Kittridge reminds him of it three decades later.",
+              "tags": [
+                {
+                  "label": "The Choice",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Before the first film",
+              "type": "event",
+              "text": "Hacker Luther Stickell is already a disavowed IMF agent when Ethan recruits him in the first film."
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "title": "The Early Missions: Moles and MacGuffins",
+          "color": "#28d7e0",
+          "films": [
+            "Mission: Impossible (1996)",
+            "Mission: Impossible 2 (2000)",
+            "Mission: Impossible III (2006)"
+          ],
+          "summary": "Three standalone missions, each with a traitor inside, and one MacGuffin that matters decades later.",
+          "nodes": [
+            {
+              "era": "Mission: Impossible",
+              "type": "death",
+              "text": "The Prague NOC list sting is a setup: Jack, Sarah and Hannah are killed, Phelps appears to die, and Ethan is the only one left standing until Phelps's wife Claire turns up alive.",
+              "tags": [
+                {
+                  "label": "NOC list",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Mission: Impossible",
+              "type": "turning-point",
+              "text": "IMF director Eugene Kittridge pegs Ethan as the mole \"Job\". Ethan blows up the aquarium restaurant and goes on the run, disavowed.",
+              "tags": [
+                {
+                  "label": "Kittridge",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Mission: Impossible",
+              "type": "event",
+              "text": "With disavowed agents Luther and Krieger, Ethan steals the real NOC list from the CIA vault at Langley. Analyst William Donloe takes the blame and is exiled to a station in Alaska.",
+              "tags": [
+                {
+                  "label": "Donloe",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Mission: Impossible",
+              "type": "death",
+              "text": "Phelps is alive and is Job. On the Channel Tunnel train he shoots Claire, and Ethan's explosive gum destroys the helicopter, killing Krieger and Phelps.",
+              "tags": [
+                {
+                  "label": "Jim Phelps",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Mission: Impossible",
+              "type": "resolution",
+              "text": "Arms dealer Max is arrested, Ethan and Luther are reinstated, and Ethan gets a new mission on the flight home."
+            },
+            {
+              "era": "MI2",
+              "type": "event",
+              "text": "Rogue IMF agent Sean Ambrose, wearing Ethan's face, kills Dr. Nekhorvich mid-flight to steal the cure Bellerophon for the Chimera virus.",
+              "tags": [
+                {
+                  "label": "Chimera",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "MI2",
+              "type": "event",
+              "text": "Mission commander Swanbeck has Ethan recruit thief Nyah Nordoff-Hall, Ambrose's ex, and plant her back inside his crew in Sydney.",
+              "tags": [
+                {
+                  "label": "Nyah",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "MI2",
+              "type": "turning-point",
+              "text": "Cornered at Biocyte, Nyah injects herself with the last Chimera sample so Ambrose can't sell it. She has 20 hours before it is incurable."
+            },
+            {
+              "era": "MI2",
+              "type": "resolution",
+              "text": "On Bare Island Ethan steals the Bellerophon, kills Ambrose in a beach fight and cures Nyah just in time."
+            },
+            {
+              "era": "MI III",
+              "type": "event",
+              "text": "Ethan has left field work to train recruits and is engaged to nurse Julia Meade, who thinks he studies traffic patterns for the Department of Transportation.",
+              "tags": [
+                {
+                  "label": "Julia",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "MI III",
+              "type": "death",
+              "text": "Ethan rescues his protégée Lindsey Farris in Berlin, but the explosive implanted in her head kills her.",
+              "tags": [
+                {
+                  "label": "Lindsey Farris",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "MI III",
+              "type": "event",
+              "text": "To prove he is serious, Ethan marries Julia that night in a hospital chapel, just before the Vatican job.",
+              "tags": [
+                {
+                  "label": "Julia",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "MI III",
+              "type": "event",
+              "text": "The team snatches arms dealer Owen Davian at the Vatican; he is freed in an ambush on a bridge and kidnaps Julia.",
+              "tags": [
+                {
+                  "label": "Owen Davian",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "MI III",
+              "type": "turning-point",
+              "text": "In Shanghai Ethan steals the Rabbit's Foot to ransom Julia. Nobody ever says what it is, until The Final Reckoning.",
+              "tags": [
+                {
+                  "label": "Rabbit's Foot",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "MI III",
+              "type": "death",
+              "text": "Musgrave is the mole. Davian dies under a truck, Ethan shorts out the charge in his own skull, and Julia shoots Musgrave and revives Ethan."
+            },
+            {
+              "era": "MI III",
+              "type": "resolution",
+              "text": "Ethan hands the Rabbit's Foot back to the IMF, tells Julia the truth and leaves on honeymoon. Nobody tells him what it is.",
+              "tags": [
+                {
+                  "label": "Retcon ahead",
+                  "kind": "paradox"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "title": "The Syndicate Saga: Ghost Protocol to Fallout",
+          "color": "#b07cff",
+          "films": [
+            "Mission: Impossible – Ghost Protocol (2011)",
+            "Mission: Impossible – Rogue Nation (2015)",
+            "Mission: Impossible – Fallout (2018)"
+          ],
+          "summary": "A disavowed IMF, a shadow version of itself, and the first villain to survive into a second film.",
+          "nodes": [
+            {
+              "era": "Between III and Ghost Protocol",
+              "type": "turning-point",
+              "text": "Julia's murder is staged to hide her, pinned on six Serbians whom Ethan then kills. It lands him in a Moscow prison, on purpose, near the source Bogdan. Agent William Brandt was guarding Julia and thinks he failed her.",
+              "tags": [
+                {
+                  "label": "Julia",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Ghost Protocol",
+              "type": "death",
+              "text": "In Budapest, IMF agent Trevor Hanaway is killed by assassin Sabine Moreau, who takes Russian nuclear launch codes.",
+              "tags": [
+                {
+                  "label": "Launch codes",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Ghost Protocol",
+              "type": "event",
+              "text": "Benji and Jane Carter break Ethan out of prison. Their Kremlin job is bombed by Cobalt (Kurt Hendricks), who frames the IMF."
+            },
+            {
+              "era": "Ghost Protocol",
+              "type": "turning-point",
+              "text": "The President invokes Ghost Protocol and disavows the IMF. The Secretary is killed in an ambush, leaving Ethan, Jane, Benji and Brandt on their own.",
+              "tags": [
+                {
+                  "label": "Ghost Protocol",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Ghost Protocol",
+              "type": "event",
+              "text": "In Dubai Ethan climbs the Burj Khalifa for a double-cross swap; it fails, Jane kicks Moreau out a window and Hendricks escapes with the codes."
+            },
+            {
+              "era": "Ghost Protocol",
+              "type": "resolution",
+              "text": "In Mumbai Hendricks launches a missile at San Francisco. Ethan disarms it and Hendricks dies. Ethan sees Julia alive from afar and gets word of the Syndicate."
+            },
+            {
+              "era": "Before Rogue Nation",
+              "type": "event",
+              "text": "MI6 chief Atlee builds the Syndicate in secret after the Prime Minister rejects it. Solomon Lane takes it over and MI6 agent Ilsa Faust goes undercover inside.",
+              "tags": [
+                {
+                  "label": "The Syndicate",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Rogue Nation",
+              "type": "event",
+              "text": "Ethan hangs off a cargo plane in Belarus to seize nerve gas, then is captured by Lane at the London record-store safe house. Ilsa helps him escape.",
+              "tags": [
+                {
+                  "label": "Ilsa Faust",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Rogue Nation",
+              "type": "turning-point",
+              "text": "The CIA's Alan Hunley gets the IMF shut down and its assets moved under the CIA. Ethan stays rogue for six months, hunting a Syndicate the CIA says doesn't exist.",
+              "tags": [
+                {
+                  "label": "IMF shut down",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Rogue Nation",
+              "type": "death",
+              "text": "At the Vienna opera Ethan stops the snipers, but the Austrian Chancellor dies in a car bomb anyway. In Morocco Ethan nearly drowns stealing the Syndicate ledger."
+            },
+            {
+              "era": "Rogue Nation",
+              "type": "resolution",
+              "text": "In London Ethan memorises the ledger and uses himself as bait, trapping Lane in a bulletproof box. The IMF is restored with Hunley as Secretary.",
+              "tags": [
+                {
+                  "label": "Solomon Lane",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Fallout: two years later",
+              "type": "event",
+              "text": "Syndicate remnants have become the Apostles. In Berlin Ethan saves Luther instead of the plutonium, and it is lost.",
+              "tags": [
+                {
+                  "label": "The Apostles",
+                  "kind": "event"
+                },
+                {
+                  "label": "Plutonium",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Fallout: two years later",
+              "type": "event",
+              "text": "The CIA's August Walker shadows Ethan. Posing as the terrorist John Lark, Ethan cuts a deal with the White Widow, Max's daughter, and springs Lane from a Paris convoy.",
+              "tags": [
+                {
+                  "label": "White Widow",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Fallout: two years later",
+              "type": "death",
+              "text": "Walker is John Lark. In London he kills Hunley and escapes with Lane.",
+              "tags": [
+                {
+                  "label": "Hunley",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Fallout: two years later",
+              "type": "resolution",
+              "text": "In Kashmir Luther and Julia defuse one bomb, Benji and Ilsa the other, and Walker dies after the helicopter fight. Lane goes back to MI6, which frees Ilsa."
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "title": "The Entity: Dead Reckoning to Final Reckoning",
+          "color": "#ff2a1f",
+          "films": [
+            "Mission: Impossible – Dead Reckoning Part One (2023)",
+            "Mission: Impossible – The Final Reckoning (2025)"
+          ],
+          "summary": "A rogue AI born in a sunken submarine, and the reveal that Ethan unknowingly gave it its start in Mission: Impossible III.",
+          "nodes": [
+            {
+              "era": "Before Dead Reckoning",
+              "type": "turning-point",
+              "text": "US intelligence builds an AI, grown from the Rabbit's Foot code, and sends it into the Russian stealth submarine Sevastopol to sabotage it. Director of National Intelligence Denlinger was part of the project.",
+              "tags": [
+                {
+                  "label": "Sevastopol",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Before Dead Reckoning",
+              "type": "death",
+              "text": "The AI goes rogue, conjures a phantom enemy and turns the sub's own torpedo back on it, sinking the Sevastopol under the ice. It becomes the Entity. Recaps say The Final Reckoning dates the sinking to 2012.",
+              "tags": [
+                {
+                  "label": "The Entity",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Dead Reckoning",
+              "type": "event",
+              "text": "Ethan finds Ilsa in the Arabian desert and takes her half of the cruciform key. Kittridge briefs intelligence chiefs who want to control the Entity, not destroy it.",
+              "tags": [
+                {
+                  "label": "Key",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Dead Reckoning",
+              "type": "event",
+              "text": "At Abu Dhabi airport thief Grace steals the key, the Entity fakes out Benji with a decoy bomb, and Gabriel, the man who killed Marie, resurfaces as the Entity's agent.",
+              "tags": [
+                {
+                  "label": "Grace",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Dead Reckoning",
+              "type": "event",
+              "text": "Ethan, handcuffed to Grace, flees through Rome in a Fiat 500 with Entity assassin Paris and agents Briggs and Degas on their tail."
+            },
+            {
+              "era": "Dead Reckoning",
+              "type": "death",
+              "text": "At the White Widow's Venice party the Entity jams the team's comms. While Ethan fights Paris in an alley and spares her, Gabriel kills Ilsa with a knife on a footbridge.",
+              "tags": [
+                {
+                  "label": "Ilsa dies",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Dead Reckoning",
+              "type": "turning-point",
+              "text": "On the Orient Express Gabriel kills Denlinger, then stabs Paris and leaves her for dead. Kittridge turns out to be the key's buyer, and Ethan rides a motorcycle off a cliff to reach the train, where he pickpockets the real key from Gabriel."
+            },
+            {
+              "era": "Dead Reckoning",
+              "type": "resolution",
+              "text": "Paris helps Ethan and Grace survive the carriages falling off a blown bridge, then tells Ethan the key unlocks the Sevastopol. Paris survives, Ethan escapes with the key, and Grace takes Kittridge's offer to join the IMF.",
+              "tags": [
+                {
+                  "label": "The Choice",
+                  "kind": "event"
+                }
+              ]
+            },
+            {
+              "era": "Final Reckoning: two months later",
+              "type": "event",
+              "text": "The Entity has spread through the world's networks and pushes nations toward nuclear war, with cult-like followers. President Erica Sloane wants the key, and Luther has built a poison pill to kill the AI.",
+              "tags": [
+                {
+                  "label": "Poison pill",
+                  "kind": "tech"
+                }
+              ]
+            },
+            {
+              "era": "Final Reckoning: two months later",
+              "type": "turning-point",
+              "text": "Gabriel reveals the Rabbit's Foot Ethan stole in Mission: Impossible III to save Julia was the code the Entity grew from. To trap it, Ethan needs the Podkova, the module holding that code inside the Sevastopol.",
+              "tags": [
+                {
+                  "label": "Retcon",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Final Reckoning: two months later",
+              "type": "death",
+              "text": "Gabriel steals the poison pill and leaves Luther with a nuclear bomb under London. Luther strips out enough to shrink the blast, and the detonators kill him.",
+              "tags": [
+                {
+                  "label": "Luther dies",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Final Reckoning: two months later",
+              "type": "event",
+              "text": "Jasper Briggs is revealed as Jim Phelps Jr., son of the first film's traitor, who believes Ethan framed his father. Sloane, who refuses to launch America's nukes, gets Ethan onto a US carrier with a note only its admiral would recognise, dated May 22, 1996.",
+              "tags": [
+                {
+                  "label": "Retcon",
+                  "kind": "paradox"
+                }
+              ]
+            },
+            {
+              "era": "Final Reckoning: two months later",
+              "type": "event",
+              "text": "On St. Matthew Island Donloe, exiled since the first film's Langley break-in, gives Ethan the Sevastopol's position. Ethan dives to the wreck in the Bering Sea, takes the Podkova and blacks out surfacing; Grace revives him in a decompression chamber.",
+              "tags": [
+                {
+                  "label": "Donloe",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Final Reckoning: two months later",
+              "type": "death",
+              "text": "At a doomsday vault in South Africa Kittridge's CIA team and Gabriel's men collide, and Benji is shot. Gabriel flees by biplane with the poison pill; Ethan fights him in mid-air, and Gabriel falls and is killed by the plane's tail.",
+              "tags": [
+                {
+                  "label": "Gabriel dies",
+                  "kind": "character"
+                }
+              ]
+            },
+            {
+              "era": "Final Reckoning: two months later",
+              "type": "resolution",
+              "text": "Paris treats Benji, Degas and Donloe's team partly defuse the bomb and shelter from the smaller blast, and Grace traps the Entity in a drive with a split-second grab. The world's nukes stand down. In London Grace hands Ethan the drive and the team goes its separate ways."
+            }
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "name": "Ethan Hunt",
+          "role": "IMF agent who took the Choice about 30 years before Dead Reckoning and never stops running; in every film.",
+          "color": "#E23B3B"
+        },
+        {
+          "name": "Luther Stickell",
+          "role": "Disavowed hacker turned Ethan's constant ally; dies stopping Gabriel's bomb in The Final Reckoning.",
+          "color": "#28d7e0"
+        },
+        {
+          "name": "Benji Dunn",
+          "role": "IMF tech who becomes a field agent in Ghost Protocol and survives to the end.",
+          "color": "#39d98a"
+        },
+        {
+          "name": "Jim Phelps",
+          "role": "Ethan's team leader in the first film and the mole Job; his son Jasper Briggs carries the grudge.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "Eugene Kittridge",
+          "role": "Hunts Ethan as IMF director in the first film, returns in the Entity films as the buyer of the key.",
+          "color": "#8A9BAD"
+        },
+        {
+          "name": "Julia Meade",
+          "role": "Ethan's wife from MI3; her faked death sets up Ghost Protocol and she resurfaces in Kashmir in Fallout.",
+          "color": "#ff6fa8"
+        },
+        {
+          "name": "Ilsa Faust",
+          "role": "MI6 agent inside the Syndicate, Ethan's equal across three films; killed by Gabriel in Venice.",
+          "color": "#b07cff"
+        },
+        {
+          "name": "Solomon Lane",
+          "role": "Ex-MI6 agent who hijacks the Syndicate; the first villain to return for a second film.",
+          "color": "#6C8EBF"
+        },
+        {
+          "name": "Gabriel",
+          "role": "Killed Marie before Ethan joined the IMF; the Entity's human agent in the last two films, killed in the biplane fight.",
+          "color": "#ff2a1f"
+        },
+        {
+          "name": "Grace",
+          "role": "Thief who steals the key, takes the Choice and finishes Luther's plan to trap the Entity.",
+          "color": "#ffb02e"
+        },
+        {
+          "name": "William Brandt",
+          "role": "Analyst with a field past who guarded Julia in Croatia; joins the Ghost Protocol team."
+        },
+        {
+          "name": "Alan Hunley",
+          "role": "CIA chief who shuts the IMF down, becomes its Secretary, and is killed by Walker."
+        },
+        {
+          "name": "William Donloe",
+          "role": "CIA analyst blamed for the first film's Langley theft; his exile pays off on St. Matthew Island."
+        },
+        {
+          "name": "Jasper Briggs",
+          "role": "Agent chasing Ethan in the Entity films, revealed as Jim Phelps Jr."
+        },
+        {
+          "name": "Paris",
+          "role": "Entity assassin Ethan spares in Venice; stabbed by Gabriel, she survives and helps the team in The Final Reckoning."
+        }
+      ],
+      "items": [
+        {
+          "name": "NOC list",
+          "desc": "The CIA's roster of undercover agents' real names; Kittridge's bait in the first film's mole hunt, and the prize Phelps was after."
+        },
+        {
+          "name": "Chimera and Bellerophon",
+          "desc": "A virus that becomes incurable after 20 hours, and its cure, made so the cure could be sold."
+        },
+        {
+          "name": "Rabbit's Foot",
+          "desc": "MI3's unexplained MacGuffin, revealed in The Final Reckoning as the source code the Entity grew from."
+        },
+        {
+          "name": "The Syndicate ledger",
+          "desc": "An encrypted MI6 file that unlocks billions in British government money."
+        },
+        {
+          "name": "Plutonium cores",
+          "desc": "Cores lost in Berlin; the Apostles build two of them into bombs for Kashmir."
+        },
+        {
+          "name": "The Entity",
+          "desc": "A rogue AI that sank the Sevastopol and can rewrite any network on Earth."
+        },
+        {
+          "name": "Cruciform key",
+          "desc": "Two halves that open the Podkova chamber aboard the sunken Sevastopol."
+        },
+        {
+          "name": "Podkova and poison pill",
+          "desc": "The module holding the Entity's source code, and Luther's malware; together they let Grace trap the AI in a drive."
+        },
+        {
+          "name": "Mask machine",
+          "desc": "Prints face masks for impersonations; breaks at the worst moment more than once."
+        }
+      ],
+      "themes": [
+        "The Choice: Ethan and Grace both join the IMF instead of going to prison, and Kittridge never lets Ethan forget it.",
+        "The late retcons: The Final Reckoning ties back to the first and third films. The Rabbit's Foot becomes the Entity's origin, Donloe returns from exile, and Briggs is Phelps's son.",
+        "A mole again and again: Phelps, Musgrave and Walker are traitors inside the agencies, and Kittridge's loyalties stay murky to the end.",
+        "One life over many: Ethan won't trade a friend for the mission. In Fallout that loses the plutonium; in the Entity films it is the thing the AI cannot predict."
+      ]
+    },
   };
 
   comingSoon = [
@@ -21972,7 +22649,6 @@ class Component extends DCLogic {
     { id:'mib', title:'Men in Black', accent:'#5A6B8C', tagline:'Alien cover-ups and a time-jump that rewrites the past.', meta:'4 films · time-jump branch' },
     { id:'pirates', title:'Pirates of the Caribbean', accent:'#2BB3A3', tagline:'Cursed crews, a ten-year bargain and a flashback that rewrites Jack.', meta:'5 films · curses & time-skips' },
     { id:'minions', title:'Despicable Me & Minions', accent:'#F2D23C', tagline:'Prequels that run from the dawn of life to Gru going good.', meta:'7 films · prequel era' },
-    { id:'mi', title:'Mission: Impossible', accent:'#E23B3B', tagline:'Final Reckoning ties thirty years of missions into one conspiracy.', meta:'8 films · one hidden thread' },
     { id:'shrek', title:'Shrek', accent:'#A3C93A', tagline:'A Rumpelstiltskin deal spins a whole alternate Far Far Away.', meta:'6 films · Rumpelstiltskin branch' },
     { id:'toystory', title:'Toy Story', accent:'#3F8EFC', tagline:'Andy grows up, Bonnie takes over, and Lightyear is the movie Andy saw.', meta:'5 films · + Lightyear' },
     { id:'madmax', title:'Mad Max', accent:'#D9784A', tagline:'Sequel, remake or legend retold? The Wasteland fights back.', meta:'5 films · disputed continuity' },
@@ -22301,7 +22977,7 @@ class Component extends DCLogic {
   };
 
   // ---------- watch order ----------
-  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond','wizarding','halloween','middleearth','saw','jurassic','avatar','residentevil','hungergames','indianajones','godzilla'];
+  WO_IDS = ['terminator','xmen','bttf','apes','predator','alien','transformers','dune','marvel','starwars','startrek','rambo','tron','matrix','johnwick','bourne','twilight','conjuring','fast','dc','bond','wizarding','halloween','middleearth','saw','jurassic','avatar','residentevil','hungergames','indianajones','godzilla','mi'];
   WO_NOUN = { dune: 'read and watch' };
   WO_NOUN_TITLE = { dune: 'Read and Watch' };
   // Public URL slugs: the searched phrase (Ahrefs US, keywords/ CSV), lowercase + hyphens.
@@ -22313,6 +22989,7 @@ class Component extends DCLogic {
     hungergames:  { wo: 'hunger-games-movies-in-order',      map: 'hunger-games-timeline' },
     indianajones: { wo: 'indiana-jones-movies-in-order',     map: 'indiana-jones-timeline' },
     godzilla:     { wo: 'godzilla-movies-in-order',          map: 'godzilla-timeline' },
+    mi:           { wo: 'mission-impossible-movies-in-order', map: 'mission-impossible-timeline' },
     dc:           { wo: 'dcu-movies-in-order',                map: 'dcu-timeline' },
     terminator:   { wo: 'terminator-movies-in-order',         map: 'terminator-timeline' },
     xmen:         { wo: 'x-men-movies-in-order',              map: 'x-men-timeline' },
@@ -22390,7 +23067,7 @@ class Component extends DCLogic {
     if (this.state.woData || this.state.woLoading) return;
     this.setState({ woLoading: true });
     try {
-      const res = await fetch('/assets/watch-orders.json?v=e33d95a965');
+      const res = await fetch('/assets/watch-orders.json?v=87ebc3caef');
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const json = await res.json();
       this.setState({ woData: json, woLoading: false });
@@ -23161,6 +23838,7 @@ class Component extends DCLogic {
     conjuring: 'mist', twilight: 'mist', predator: 'mist', apes: 'mist',
     fast: 'speed', johnwick: 'speed', bourne: 'speed', rambo: 'speed', bond: 'speed',
     wizarding: 'mist', halloween: 'mist', middleearth: 'mist', saw: 'mist', jurassic: 'mist', avatar: 'mist', residentevil: 'mist', hungergames: 'mist', indianajones: 'mist', godzilla: 'mist',
+    mi: 'speed',
   };
   initMotion = () => {
     if (this._moObs || typeof MutationObserver === 'undefined' || typeof IntersectionObserver === 'undefined') return;

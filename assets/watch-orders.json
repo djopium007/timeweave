@@ -10763,5 +10763,275 @@
     "ch": "TOHO animation"
    }
   }
+ },
+ "mi": {
+  "id": "mi",
+  "intro": "Eight films and one career, made in story order: release order and chronological order are the same. The order matters most at the end, where Dead Reckoning and The Final Reckoning tie back to the 1996 and 2006 films.",
+  "orders": {
+   "first": {
+    "note": "Watch them in release order, which is also story order. The first three films are mostly standalone, Ghost Protocol starts the team era, and Rogue Nation and Fallout are one story. Dead Reckoning and The Final Reckoning are a two-part finale that calls back to the first and third films, so don't skip those two.",
+    "groups": [
+     {
+      "label": "The early missions",
+      "items": [
+       {
+        "id": "mi1",
+        "title": "Mission: Impossible",
+        "year": 1996,
+        "branch": "The Early Missions: Moles and MacGuffins",
+        "why": "Prague, a mole hunt gone wrong and the CIA vault heist. <b>Start here: the last two films call back to it.</b>"
+       },
+       {
+        "id": "mi2",
+        "title": "Mission: Impossible 2",
+        "year": 2000,
+        "branch": "The Early Missions: Moles and MacGuffins",
+        "why": "A rogue agent, a virus and its cure in Sydney. The most standalone film; nothing later depends on it."
+       },
+       {
+        "id": "mi3",
+        "title": "Mission: Impossible III",
+        "year": 2006,
+        "branch": "The Early Missions: Moles and MacGuffins",
+        "why": "Ethan tries to settle down with Julia and steals the Rabbit's Foot. <b>Watch it: The Final Reckoning reveals what it was.</b>"
+       }
+      ]
+     },
+     {
+      "label": "The team years",
+      "items": [
+       {
+        "id": "ghost",
+        "title": "Mission: Impossible – Ghost Protocol",
+        "year": 2011,
+        "branch": "The Syndicate Saga: Ghost Protocol to Fallout",
+        "why": "The IMF is disavowed and a smaller team, with Benji and Brandt, stops a nuclear launch. The start of the team era."
+       },
+       {
+        "id": "rogue",
+        "title": "Mission: Impossible – Rogue Nation",
+        "year": 2015,
+        "branch": "The Syndicate Saga: Ghost Protocol to Fallout",
+        "why": "The Syndicate and Ilsa Faust arrive. Fallout follows straight on, so watch these two together."
+       },
+       {
+        "id": "fallout",
+        "title": "Mission: Impossible – Fallout",
+        "year": 2018,
+        "branch": "The Syndicate Saga: Ghost Protocol to Fallout",
+        "why": "Two years later: the Apostles, Walker and the plutonium. It closes Julia's story and Lane's."
+       }
+      ]
+     },
+     {
+      "label": "The two-part finale",
+      "items": [
+       {
+        "id": "deadreckoning",
+        "title": "Mission: Impossible – Dead Reckoning Part One",
+        "year": 2023,
+        "branch": "The Entity: Dead Reckoning to Final Reckoning",
+        "why": "The Entity, Gabriel and the two-part key. <b>Part one of the finale; ends on a cliffhanger.</b>"
+       },
+       {
+        "id": "finalreckoning",
+        "title": "Mission: Impossible – The Final Reckoning",
+        "year": 2025,
+        "branch": "The Entity: Dead Reckoning to Final Reckoning",
+        "why": "Two months later. Pays off the Rabbit's Foot, Donloe and Phelps, so it works best after the whole series."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "The order they came out, from 1996 to 2025. The 1966 TV series and its 1988 revival come before the films but are not needed for any of them.",
+    "groups": [],
+    "items": [
+     {
+      "id": "mi1",
+      "title": "Mission: Impossible",
+      "year": 1996,
+      "branch": "The Early Missions: Moles and MacGuffins"
+     },
+     {
+      "id": "mi2",
+      "title": "Mission: Impossible 2",
+      "year": 2000,
+      "branch": "The Early Missions: Moles and MacGuffins"
+     },
+     {
+      "id": "mi3",
+      "title": "Mission: Impossible III",
+      "year": 2006,
+      "branch": "The Early Missions: Moles and MacGuffins"
+     },
+     {
+      "id": "ghost",
+      "title": "Mission: Impossible – Ghost Protocol",
+      "year": 2011,
+      "branch": "The Syndicate Saga: Ghost Protocol to Fallout"
+     },
+     {
+      "id": "rogue",
+      "title": "Mission: Impossible – Rogue Nation",
+      "year": 2015,
+      "branch": "The Syndicate Saga: Ghost Protocol to Fallout"
+     },
+     {
+      "id": "fallout",
+      "title": "Mission: Impossible – Fallout",
+      "year": 2018,
+      "branch": "The Syndicate Saga: Ghost Protocol to Fallout",
+      "why": "Christopher McQuarrie, who directed Rogue Nation, became the first director to return; he made every film from here on."
+     },
+     {
+      "id": "deadreckoning",
+      "title": "Mission: Impossible – Dead Reckoning Part One",
+      "year": 2023,
+      "branch": "The Entity: Dead Reckoning to Final Reckoning",
+      "why": "First released as Dead Reckoning Part One; the sequel was retitled The Final Reckoning."
+     },
+     {
+      "id": "finalreckoning",
+      "title": "Mission: Impossible – The Final Reckoning",
+      "year": 2025,
+      "branch": "The Entity: Dead Reckoning to Final Reckoning"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order is the same as release order: each film is set in its own present day and the films rarely give a year. Dead Reckoning adds flashbacks to about 30 years earlier, when Ethan chose the IMF over prison, but that is backstory inside the film, not a film of its own.",
+    "groups": [],
+    "items": [
+     {
+      "id": "mi1",
+      "title": "Mission: Impossible",
+      "year": 1996,
+      "branch": "The Early Missions: Moles and MacGuffins",
+      "setLabel": "Ethan's first mission on film"
+     },
+     {
+      "id": "mi2",
+      "title": "Mission: Impossible 2",
+      "year": 2000,
+      "branch": "The Early Missions: Moles and MacGuffins",
+      "setLabel": "After the first film"
+     },
+     {
+      "id": "mi3",
+      "title": "Mission: Impossible III",
+      "year": 2006,
+      "branch": "The Early Missions: Moles and MacGuffins",
+      "setLabel": "Ethan has left field work to train recruits"
+     },
+     {
+      "id": "ghost",
+      "title": "Mission: Impossible – Ghost Protocol",
+      "year": 2011,
+      "branch": "The Syndicate Saga: Ghost Protocol to Fallout",
+      "setLabel": "After III: Julia's death has been staged"
+     },
+     {
+      "id": "rogue",
+      "title": "Mission: Impossible – Rogue Nation",
+      "year": 2015,
+      "branch": "The Syndicate Saga: Ghost Protocol to Fallout",
+      "setLabel": "After Ghost Protocol"
+     },
+     {
+      "id": "fallout",
+      "title": "Mission: Impossible – Fallout",
+      "year": 2018,
+      "branch": "The Syndicate Saga: Ghost Protocol to Fallout",
+      "setLabel": "Two years after Rogue Nation"
+     },
+     {
+      "id": "deadreckoning",
+      "title": "Mission: Impossible – Dead Reckoning Part One",
+      "year": 2023,
+      "branch": "The Entity: Dead Reckoning to Final Reckoning",
+      "setLabel": "About 30 years after Ethan joined the IMF",
+      "why": "Its flashbacks show Gabriel killing Marie and Ethan being offered the Choice, before the first film."
+     },
+     {
+      "id": "finalreckoning",
+      "title": "Mission: Impossible – The Final Reckoning",
+      "year": 2025,
+      "branch": "The Entity: Dead Reckoning to Final Reckoning",
+      "setLabel": "Two months after Dead Reckoning"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Mission: Impossible movies in?",
+    "a": "In release order, which is also story order: Mission: Impossible (1996), Mission: Impossible 2 (2000), Mission: Impossible III (2006), Ghost Protocol (2011), Rogue Nation (2015), Fallout (2018), Dead Reckoning Part One (2023) and The Final Reckoning (2025)."
+   },
+   {
+    "q": "How many Mission: Impossible movies are there?",
+    "a": "Eight, as of December 2026, all starring Tom Cruise as Ethan Hunt. They follow the TV series Mission: Impossible (1966 to 1973) and its revival (1988 to 1990)."
+   },
+   {
+    "q": "Are the Mission: Impossible movies in chronological order?",
+    "a": "Yes. Each film is set after the one before it, so release order and chronological order are the same. Dead Reckoning only adds flashbacks to about 30 years earlier, when Ethan was offered the choice of prison or the IMF."
+   },
+   {
+    "q": "Do I need to watch the TV series first?",
+    "a": "No. The films borrow the TV series' masks, gadgets and theme, and Jim Phelps appears in the first film, but none of the films needs the show to make sense."
+   },
+   {
+    "q": "Can I skip Mission: Impossible 2?",
+    "a": "Yes, if you are short on time. It is the most standalone film: its villain, its virus and Nyah never come back. The first and third films matter far more, because The Final Reckoning calls back to both."
+   },
+   {
+    "q": "Which films do I need before Dead Reckoning and The Final Reckoning?",
+    "a": "Ideally all six. If you are short on time, watch Mission: Impossible (1996) for Donloe, Kittridge and Phelps, Mission: Impossible III for the Rabbit's Foot, and Rogue Nation and Fallout for Ilsa Faust."
+   },
+   {
+    "q": "What is the Rabbit's Foot in Mission: Impossible?",
+    "a": "In Mission: Impossible III it is never explained: Ethan steals it in Shanghai to save Julia and hands it to the IMF. The Final Reckoning reveals it held the code that grew into the Entity, the rogue AI of the last two films."
+   },
+   {
+    "q": "Is The Final Reckoning the last Mission: Impossible movie?",
+    "a": "It was marketed as the final film and ends Ethan's fight with the Entity, but Ethan survives and the story is left open. As of December 2026 Paramount has not announced a ninth film; a February 2026 rumour that Chloé Zhao would direct one was not confirmed."
+   }
+  ],
+  "trailers": {
+   "mi1": {
+    "yt": "L8Pbjh4EZRk",
+    "ch": "Paramount Pictures"
+   },
+   "mi2": {
+    "yt": "hSPtsCQq52k",
+    "ch": "Paramount Pictures"
+   },
+   "mi3": {
+    "yt": "4oVva0muTE8",
+    "ch": "Paramount Pictures"
+   },
+   "ghost": {
+    "yt": "m31C9DofmSo",
+    "ch": "Paramount Pictures"
+   },
+   "rogue": {
+    "yt": "FjLSKvVDWyA",
+    "ch": "Paramount Movies"
+   },
+   "fallout": {
+    "yt": "wb49-oV0F78",
+    "ch": "Paramount Pictures"
+   },
+   "deadreckoning": {
+    "yt": "avz06PDqDbM",
+    "ch": "Paramount Pictures"
+   },
+   "finalreckoning": {
+    "yt": "fsQgc9pCyDU",
+    "ch": "Paramount Pictures"
+   }
+  }
  }
 }

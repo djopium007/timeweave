@@ -479,7 +479,7 @@ const GENRES = [
     ids: ['conjuring', 'halloween', 'saw', 'alien', 'predator', 'residentevil'] },
   { id: 'action', label: 'Action', heading: 'Action franchises',
     blurb: 'Assassins, spies, street racers and one soldier who never got to go home.',
-    ids: ['johnwick', 'bourne', 'bond', 'fast', 'rambo', 'indianajones'] },
+    ids: ['johnwick', 'bourne', 'bond', 'fast', 'rambo', 'indianajones', 'mi'] },
   { id: 'fantasy', label: 'Fantasy', heading: 'Fantasy franchises',
     blurb: 'Wizards, vampires, visions and stories told twice from the other side.',
     ids: ['twilight', 'wizarding', 'middleearth'] },
