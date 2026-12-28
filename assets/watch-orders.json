@@ -11630,5 +11630,245 @@
     "ch": "Amazon MGM Studios"
    }
   }
+ },
+ "minions": {
+  "id": "minions",
+  "intro": "Four Despicable Me films about Gru and three Minions films that act as prequels. Release order works well for a first watch; story order runs from 1920s Hollywood to Gru's family today.",
+  "orders": {
+   "first": {
+    "note": "Watch Gru's four films first, then the three Minions prequels in story order. The prequels lean on things you only know from the Gru films, like Gru's freeze ray, Dr. Nefario and Kyle.",
+    "groups": [
+     {
+      "label": "Gru's story",
+      "items": [
+       {
+        "id": "dm1",
+        "title": "Despicable Me",
+        "year": 2010,
+        "branch": "The Moon Heist: Gru Becomes a Dad",
+        "why": "Gru, the Moon heist and the three girls he adopts to pull it off. <b>Start here.</b>"
+       },
+       {
+        "id": "dm2",
+        "title": "Despicable Me 2",
+        "year": 2013,
+        "branch": "Agent Gru: The Anti-Villain League Years",
+        "why": "Gru joins the Anti-Villain League, meets Lucy and takes on El Macho."
+       },
+       {
+        "id": "dm3",
+        "title": "Despicable Me 3",
+        "year": 2017,
+        "branch": "Agent Gru: The Anti-Villain League Years",
+        "why": "Gru and Lucy lose their jobs, and Gru meets his twin brother Dru."
+       },
+       {
+        "id": "dm4",
+        "title": "Despicable Me 4",
+        "year": 2024,
+        "branch": "Gru Jr. and the Mayflower Hideout",
+        "why": "Gru Jr., the Mega Minions and the family in hiding from Maxime Le Mal."
+       }
+      ]
+     },
+     {
+      "label": "The Minions prequels",
+      "items": [
+       {
+        "id": "minions",
+        "title": "Minions",
+        "year": 2015,
+        "branch": "Kevin, Stuart and Bob: 1968",
+        "why": "Back to 1968: Kevin, Stuart and Bob go looking for a boss. Its last scene pays off best once you know Gru."
+       },
+       {
+        "id": "riseofgru",
+        "title": "Minions: The Rise of Gru",
+        "year": 2022,
+        "branch": "The Mini-Boss: Young Gru in the 1970s",
+        "why": "Young Gru in the 1970s, the Vicious 6 and how Dr. Nefario joined the team."
+       },
+       {
+        "id": "mm",
+        "title": "Minions & Monsters",
+        "year": 2026,
+        "branch": "James and Henry's Hollywood: Minions & Monsters",
+        "why": "A different tribe of Minions in 1920s Hollywood. Its credit gags make most sense after the Gru films."
+       }
+      ]
+     }
+    ]
+   },
+   "release": {
+    "note": "The order they came out, from 2010 to 2026. The Minions films were released between the Gru films but are set long before them.",
+    "items": [
+     {
+      "id": "dm1",
+      "title": "Despicable Me",
+      "year": 2010,
+      "branch": "The Moon Heist: Gru Becomes a Dad"
+     },
+     {
+      "id": "dm2",
+      "title": "Despicable Me 2",
+      "year": 2013,
+      "branch": "Agent Gru: The Anti-Villain League Years"
+     },
+     {
+      "id": "minions",
+      "title": "Minions",
+      "year": 2015,
+      "branch": "Kevin, Stuart and Bob: 1968",
+      "why": "The first prequel, set in 1968."
+     },
+     {
+      "id": "dm3",
+      "title": "Despicable Me 3",
+      "year": 2017,
+      "branch": "Agent Gru: The Anti-Villain League Years"
+     },
+     {
+      "id": "riseofgru",
+      "title": "Minions: The Rise of Gru",
+      "year": 2022,
+      "branch": "The Mini-Boss: Young Gru in the 1970s"
+     },
+     {
+      "id": "dm4",
+      "title": "Despicable Me 4",
+      "year": 2024,
+      "branch": "Gru Jr. and the Mayflower Hideout"
+     },
+     {
+      "id": "mm",
+      "title": "Minions & Monsters",
+      "year": 2026,
+      "branch": "James and Henry's Hollywood: Minions & Monsters",
+      "why": "The newest film, with a different tribe of Minions."
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order. Minions and Minions & Monsters both open with the Minions' history from the dawn of life. Only the Minions films give years; the Gru films are set in their own present day, in release order.",
+    "items": [
+     {
+      "id": "mm",
+      "title": "Minions & Monsters",
+      "year": 2026,
+      "branch": "James and Henry's Hollywood: Minions & Monsters",
+      "setLabel": "1920s Hollywood",
+      "why": "A different tribe of Minions, and the story is framed as a film within the film. Its credit gags jump to young Gru."
+     },
+     {
+      "id": "minions",
+      "title": "Minions",
+      "year": 2015,
+      "branch": "Kevin, Stuart and Bob: 1968",
+      "setLabel": "1968",
+      "why": "Kevin, Stuart and Bob leave the ice cave and end up following young Gru."
+     },
+     {
+      "id": "riseofgru",
+      "title": "Minions: The Rise of Gru",
+      "year": 2022,
+      "branch": "The Mini-Boss: Young Gru in the 1970s",
+      "setLabel": "The 1970s, Gru is 11",
+      "why": "Usually dated 1976; the film puts no year on screen."
+     },
+     {
+      "id": "dm1",
+      "title": "Despicable Me",
+      "year": 2010,
+      "branch": "The Moon Heist: Gru Becomes a Dad",
+      "setLabel": "Present day"
+     },
+     {
+      "id": "dm2",
+      "title": "Despicable Me 2",
+      "year": 2013,
+      "branch": "Agent Gru: The Anti-Villain League Years",
+      "setLabel": "After Despicable Me"
+     },
+     {
+      "id": "dm3",
+      "title": "Despicable Me 3",
+      "year": 2017,
+      "branch": "Agent Gru: The Anti-Villain League Years",
+      "setLabel": "After Despicable Me 2"
+     },
+     {
+      "id": "dm4",
+      "title": "Despicable Me 4",
+      "year": 2024,
+      "branch": "Gru Jr. and the Mayflower Hideout",
+      "setLabel": "After Despicable Me 3"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Despicable Me movies in?",
+    "a": "Release order is the easiest first watch: Despicable Me (2010), Despicable Me 2 (2013), Minions (2015), Despicable Me 3 (2017), Minions: The Rise of Gru (2022), Despicable Me 4 (2024) and Minions & Monsters (2026). You can also watch Gru's four films first and the three Minions prequels after."
+   },
+   {
+    "q": "What is the chronological order of the Despicable Me and Minions movies?",
+    "a": "Minions & Monsters (1920s Hollywood), Minions (1968), Minions: The Rise of Gru (the 1970s), then Despicable Me, Despicable Me 2, Despicable Me 3 and Despicable Me 4, which are set in their own present day in release order."
+   },
+   {
+    "q": "Do I need to watch Minions before Despicable Me?",
+    "a": "No. Minions is a prequel made after Despicable Me 2, and it works best once you know Gru: its last scene is the Minions meeting him as a boy. Nothing in the Gru films depends on it."
+   },
+   {
+    "q": "Where does Minions & Monsters fit in the timeline?",
+    "a": "It is set in 1920s Hollywood, before Minions, and follows a different tribe of Minions led by James and Henry, not Kevin, Stuart and Bob. A tour guide tells the story, and the ending reveals it was a movie the Minions were making. Its mid-credits gags jump to the Gru era, including how Gru's pet Kyle came to be."
+   },
+   {
+    "q": "What year are the Despicable Me movies set in?",
+    "a": "The Gru films never put a year on screen and are usually read as set when they came out. Minions is set in 1968, and The Rise of Gru in the 1970s, usually dated 1976, when Gru is 11 and three quarters."
+   },
+   {
+    "q": "How many Despicable Me movies are there?",
+    "a": "Seven feature films: four Despicable Me films and three Minions films. There are also many short Mini-Movies, which are fun extras but not needed for the story."
+   },
+   {
+    "q": "Will there be a Despicable Me 5?",
+    "a": "Not announced as of December 2026. In mid-2026 Illumination's Chris Meledandri said the team had not yet found the story for the next film, so there is no title or release date."
+   },
+   {
+    "q": "Are the Minions in Minions & Monsters the same as Kevin, Stuart and Bob?",
+    "a": "No. Minions & Monsters follows another tribe, with James, Henry, Ed and their leader Dick. Kevin, Stuart and Bob only turn up in its credit gags."
+   }
+  ],
+  "trailers": {
+   "dm1": {
+    "yt": "zzCZ1W_CUoI",
+    "ch": "Universal Pictures"
+   },
+   "dm2": {
+    "yt": "TlbnGSMJQbQ",
+    "ch": "Illumination"
+   },
+   "minions": {
+    "yt": "P9-FCC6I7u0",
+    "ch": "Illumination"
+   },
+   "dm3": {
+    "yt": "6DBi41reeF0",
+    "ch": "Illumination"
+   },
+   "riseofgru": {
+    "yt": "6DxjJzmYsXo",
+    "ch": "Illumination"
+   },
+   "dm4": {
+    "yt": "qQlr9-rF32A",
+    "ch": "Illumination"
+   },
+   "mm": {
+    "yt": "ZSdOwt-G49w",
+    "ch": "Illumination"
+   }
+  }
  }
 }
