@@ -1,7 +1,7 @@
 {
  "/": {
-  "fp": "26beba1b3f40a5d8",
-  "lastmod": "2026-12-26"
+  "fp": "17962c2c2d668de6",
+  "lastmod": "2026-12-28"
  },
  "/queue": {
   "fp": "805140cf5a699781",
@@ -151,6 +151,10 @@
   "fp": "d55cbd5b3b2b8ffe",
   "lastmod": "2026-12-26"
  },
+ "/rocky-movies-in-order": {
+  "fp": "cce4e6426b58b48a",
+  "lastmod": "2026-12-28"
+ },
  "/terminator-timeline": {
   "fp": "84401ce0b2fc51e8",
   "lastmod": "2026-11-08"
@@ -287,6 +291,10 @@
   "fp": "13a4b268ebf7664b",
   "lastmod": "2026-12-26"
  },
+ "/rocky-timeline": {
+  "fp": "df18190ac0801768",
+  "lastmod": "2026-12-28"
+ },
  "/posters/die-hard": {
   "fp": "e176adaac4d6ae2f",
   "lastmod": "2026-11-08"
@@ -340,8 +348,8 @@
   "lastmod": "2026-11-08"
  },
  "/all-franchises": {
-  "fp": "bc6248464bdd6f3d",
-  "lastmod": "2026-12-26"
+  "fp": "d25557683bb51069",
+  "lastmod": "2026-12-28"
  },
  "/print-guide": {
   "fp": "8ecddf270ab0bf95",

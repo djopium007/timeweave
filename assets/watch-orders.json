@@ -11332,5 +11332,303 @@
     "ch": "Netflix Family"
    }
   }
+ },
+ "rocky": {
+  "id": "rocky",
+  "intro": "Six Rocky films and three Creed films, all in one continuity and released in story order. The Creed films follow Apollo Creed's son, with Rocky as his trainer in the first two.",
+  "orders": {
+   "first": {
+    "note": "Watch them in release order, which is also story order: the six Rocky films, then the three Creed films. Creed works on its own, but it lands harder once you have seen Apollo die in Rocky IV and Rocky's last fight in Rocky Balboa.",
+    "groups": [
+     {
+      "label": "The Rocky films",
+      "items": [
+       {
+        "id": "rocky1",
+        "title": "Rocky",
+        "year": 1976,
+        "branch": "The Italian Stallion: Rocky and Rocky II",
+        "why": "A Philadelphia club fighter gets a shot at the champion and tries to go the distance. <b>Start here.</b>"
+       },
+       {
+        "id": "rocky2",
+        "title": "Rocky II",
+        "year": 1979,
+        "branch": "The Italian Stallion: Rocky and Rocky II",
+        "why": "The rematch with Apollo Creed, Rocky's marriage to Adrian, and the birth of their son."
+       },
+       {
+        "id": "rocky3",
+        "title": "Rocky III",
+        "year": 1982,
+        "branch": "Champion of the World: Rocky III and Rocky IV",
+        "why": "Rocky loses the title and Mickey to Clubber Lang, and Apollo becomes his trainer."
+       },
+       {
+        "id": "rocky4",
+        "title": "Rocky IV",
+        "year": 1985,
+        "branch": "Champion of the World: Rocky III and Rocky IV",
+        "why": "Ivan Drago kills Apollo, and Rocky fights him in Moscow on Christmas Day. <b>Creed II is its sequel.</b>"
+       },
+       {
+        "id": "rocky5",
+        "title": "Rocky V",
+        "year": 1990,
+        "branch": "Out of the Ring: Rocky V and Rocky Balboa",
+        "why": "Broke and barred from boxing, Rocky trains Tommy Gunn. The least liked, but it sets up Rocky's son and Mickey's gym."
+       },
+       {
+        "id": "balboa",
+        "title": "Rocky Balboa",
+        "year": 2006,
+        "branch": "Out of the Ring: Rocky V and Rocky Balboa",
+        "why": "Widowed and running a restaurant, Rocky fights one last exhibition. <b>A real ending for the Rocky films.</b>"
+       }
+      ]
+     },
+     {
+      "label": "Then the Creed films",
+      "items": [
+       {
+        "id": "creed1",
+        "title": "Creed",
+        "year": 2015,
+        "branch": "Apollo's Son: Creed and Creed II",
+        "why": "Apollo's son talks Rocky into training him, while Rocky fights cancer."
+       },
+       {
+        "id": "creed2",
+        "title": "Creed II",
+        "year": 2018,
+        "branch": "Apollo's Son: Creed and Creed II",
+        "why": "Adonis fights Ivan Drago's son. Rocky's last appearance."
+       },
+       {
+        "id": "creed3",
+        "title": "Creed III",
+        "year": 2023,
+        "branch": "Donnie's Own Fight: Creed III",
+        "why": "No Rocky: Adonis faces the childhood friend who went to prison for him."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "The order they came out, from 1976 to 2023. Story order is the same.",
+    "groups": [],
+    "items": [
+     {
+      "id": "rocky1",
+      "title": "Rocky",
+      "year": 1976,
+      "branch": "The Italian Stallion: Rocky and Rocky II",
+      "why": "Won Best Picture."
+     },
+     {
+      "id": "rocky2",
+      "title": "Rocky II",
+      "year": 1979,
+      "branch": "The Italian Stallion: Rocky and Rocky II",
+      "why": "Stallone's first time directing the series."
+     },
+     {
+      "id": "rocky3",
+      "title": "Rocky III",
+      "year": 1982,
+      "branch": "Champion of the World: Rocky III and Rocky IV"
+     },
+     {
+      "id": "rocky4",
+      "title": "Rocky IV",
+      "year": 1985,
+      "branch": "Champion of the World: Rocky III and Rocky IV",
+      "why": "Recut by Stallone in 2021 as Rocky IV: Rocky vs Drago."
+     },
+     {
+      "id": "rocky5",
+      "title": "Rocky V",
+      "year": 1990,
+      "branch": "Out of the Ring: Rocky V and Rocky Balboa",
+      "why": "John G. Avildsen, director of the first film, returned."
+     },
+     {
+      "id": "balboa",
+      "title": "Rocky Balboa",
+      "year": 2006,
+      "branch": "Out of the Ring: Rocky V and Rocky Balboa",
+      "why": "Came out 16 years after Rocky V."
+     },
+     {
+      "id": "creed1",
+      "title": "Creed",
+      "year": 2015,
+      "branch": "Apollo's Son: Creed and Creed II",
+      "why": "Directed by Ryan Coogler; Stallone was nominated for an Oscar."
+     },
+     {
+      "id": "creed2",
+      "title": "Creed II",
+      "year": 2018,
+      "branch": "Apollo's Son: Creed and Creed II"
+     },
+     {
+      "id": "creed3",
+      "title": "Creed III",
+      "year": 2023,
+      "branch": "Donnie's Own Fight: Creed III",
+      "why": "Michael B. Jordan's first film as director."
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order is release order. The first fight is on New Year's Day 1976 and Creed and Creed III open with flashbacks to 1998 and 2002; otherwise the films rarely give a year, so the labels below use the gaps they state.",
+    "groups": [],
+    "items": [
+     {
+      "id": "rocky1",
+      "title": "Rocky",
+      "year": 1976,
+      "branch": "The Italian Stallion: Rocky and Rocky II",
+      "setLabel": "Late 1975 to New Year's Day 1976"
+     },
+     {
+      "id": "rocky2",
+      "title": "Rocky II",
+      "year": 1979,
+      "branch": "The Italian Stallion: Rocky and Rocky II",
+      "setLabel": "Right after the first fight"
+     },
+     {
+      "id": "rocky3",
+      "title": "Rocky III",
+      "year": 1982,
+      "branch": "Champion of the World: Rocky III and Rocky IV",
+      "setLabel": "Years into Rocky's run as champion"
+     },
+     {
+      "id": "rocky4",
+      "title": "Rocky IV",
+      "year": 1985,
+      "branch": "Champion of the World: Rocky III and Rocky IV",
+      "setLabel": "After Rocky III; the fight is on Christmas Day"
+     },
+     {
+      "id": "rocky5",
+      "title": "Rocky V",
+      "year": 1990,
+      "branch": "Out of the Ring: Rocky V and Rocky Balboa",
+      "setLabel": "Straight after Moscow"
+     },
+     {
+      "id": "balboa",
+      "title": "Rocky Balboa",
+      "year": 2006,
+      "branch": "Out of the Ring: Rocky V and Rocky Balboa",
+      "setLabel": "Long after Rocky V; Adrian has died"
+     },
+     {
+      "id": "creed1",
+      "title": "Creed",
+      "year": 2015,
+      "branch": "Apollo's Son: Creed and Creed II",
+      "setLabel": "Opens in 1998, then Adonis as an adult",
+      "why": "Its 1998 opening is the only part set earlier than the film's own present."
+     },
+     {
+      "id": "creed2",
+      "title": "Creed II",
+      "year": 2018,
+      "branch": "Apollo's Son: Creed and Creed II",
+      "setLabel": "Three years after Creed"
+     },
+     {
+      "id": "creed3",
+      "title": "Creed III",
+      "year": 2023,
+      "branch": "Donnie's Own Fight: Creed III",
+      "setLabel": "Opens in 2002, then years after Creed II"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Rocky movies in?",
+    "a": "In release order, which is also story order: Rocky (1976), Rocky II (1979), Rocky III (1982), Rocky IV (1985), Rocky V (1990), Rocky Balboa (2006), Creed (2015), Creed II (2018) and Creed III (2023)."
+   },
+   {
+    "q": "How many Rocky movies are there?",
+    "a": "Nine as of December 2026: six Rocky films starring Sylvester Stallone and three Creed films starring Michael B. Jordan, the first two with Stallone as Rocky."
+   },
+   {
+    "q": "Do I need to see the Rocky films before Creed?",
+    "a": "Creed works on its own, but it leans on Rocky IV, where Apollo Creed is killed before his son is born, and on Rocky Balboa, which leaves Rocky alone at Adrian's restaurant. Creed II is a direct sequel to Rocky IV."
+   },
+   {
+    "q": "Can I skip Rocky V?",
+    "a": "If you are short on time, yes. It is the least liked film, and Rocky Balboa mostly stands without it. It does set up Rocky's brain damage, his return to the old neighbourhood, and his son Robert's story."
+   },
+   {
+    "q": "Which version of Rocky IV should I watch?",
+    "a": "Either. The 1985 theatrical cut is the one the later films grew from. Stallone's 2021 recut, Rocky IV: Rocky vs Drago, uses unseen footage, drops Paulie's robot and plays the story straighter, but the plot is the same."
+   },
+   {
+    "q": "Is Rocky in Creed III?",
+    "a": "No. Stallone does not appear in Creed III, so Creed II is Rocky's last appearance: he goes to Vancouver to make peace with his son and meet his grandson."
+   },
+   {
+    "q": "Who won the third fight between Rocky and Apollo?",
+    "a": "Apollo. Rocky III ends on the first punch of their private fight at Mickey's gym, and in Creed Rocky tells Adonis that Apollo won it."
+   },
+   {
+    "q": "Will there be a Creed 4 or a Rocky 7?",
+    "a": "Creed IV is in development: Michael B. Jordan has said it is definitely coming, but as of December 2026 it has no release date or start of filming. Prime Video's spin-off series Delphi has been filmed and renewed for a second season, with no premiere date yet. Stallone has said a Rocky VII will not happen, and the Drago spin-off film has been set aside."
+   },
+   {
+    "q": "Is I Play Rocky part of the Rocky series?",
+    "a": "No. I Play Rocky (2026) is a biopic about Sylvester Stallone getting the first Rocky made in 1976. It is about the real production, not the characters' story, so it is not in these watch orders."
+   }
+  ],
+  "trailers": {
+   "rocky1": {
+    "yt": "-Hk-LYcavrw",
+    "ch": "Amazon MGM Studios"
+   },
+   "rocky2": {
+    "yt": "A2P9ATb9Qx8",
+    "ch": "Amazon MGM Studios"
+   },
+   "rocky3": {
+    "yt": "o7vbDPUMWDc",
+    "ch": "Amazon MGM Studios"
+   },
+   "rocky4": {
+    "yt": "mIE5HYkzvV0",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "rocky5": {
+    "yt": "C2_k8p3RQx4",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "balboa": {
+    "yt": "_8te-MCX1xI",
+    "ch": "Revolution Studios"
+   },
+   "creed1": {
+    "yt": "N__-Apy1NjQ",
+    "ch": "Amazon MGM Studios"
+   },
+   "creed2": {
+    "yt": "cPNVNqn4T9I",
+    "ch": "Amazon MGM Studios"
+   },
+   "creed3": {
+    "yt": "AHmCH7iB_IM",
+    "ch": "Amazon MGM Studios"
+   }
+  }
  }
 }
