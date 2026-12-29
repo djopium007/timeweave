@@ -11870,5 +11870,200 @@
     "ch": "Illumination"
    }
   }
+ },
+ "pirates": {
+  "id": "pirates",
+  "intro": "Five films in one continuity, and release order is story order. The first three are a trilogy; On Stranger Tides is a standalone voyage, and Dead Men Tell No Tales brings Will and Elizabeth back to finish their story.",
+  "orders": {
+   "first": {
+    "note": "Watch all five in release order. If you're short on time, the trilogy works as a complete story, and On Stranger Tides is the one to skip: nothing in the fifth film depends on it except Barbossa's new ship and the Pearl in a bottle.",
+    "groups": [
+     {
+      "label": "The original trilogy",
+      "items": [
+       {
+        "id": "curse",
+        "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+        "year": 2003,
+        "branch": "The Curse of the Black Pearl",
+        "why": "Jack, Will, Elizabeth and Barbossa's cursed crew. <b>Start here.</b>"
+       },
+       {
+        "id": "dmc",
+        "title": "Pirates of the Caribbean: Dead Man's Chest",
+        "year": 2006,
+        "branch": "Dead Man's Chest: Jack's Debt Comes Due",
+        "why": "Jack's debt to Davy Jones comes due. It ends on a cliffhanger, so have the next one ready."
+       },
+       {
+        "id": "awe",
+        "title": "Pirates of the Caribbean: At World's End",
+        "year": 2007,
+        "branch": "At World's End: The Brethren Court",
+        "why": "The Brethren Court, Calypso and the maelstrom battle. Stay for the scene after the credits."
+       }
+      ]
+     },
+     {
+      "label": "Jack's later voyages",
+      "items": [
+       {
+        "id": "ost",
+        "title": "Pirates of the Caribbean: On Stranger Tides",
+        "year": 2011,
+        "branch": "On Stranger Tides: The Fountain of Youth",
+        "why": "A standalone hunt for the Fountain of Youth with Blackbeard. Will and Elizabeth are not in it."
+       },
+       {
+        "id": "dmtnt",
+        "title": "Pirates of the Caribbean: Dead Men Tell No Tales",
+        "year": 2017,
+        "branch": "Dead Men Tell No Tales: The Trident of Poseidon",
+        "why": "Will's son Henry and the Trident of Poseidon. It ends Will's curse, so watch it after At World's End."
+       }
+      ]
+     }
+    ]
+   },
+   "release": {
+    "note": "The order they came out, from 2003 to 2017. It is also the order the story happens in.",
+    "items": [
+     {
+      "id": "curse",
+      "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "year": 2003,
+      "branch": "The Curse of the Black Pearl"
+     },
+     {
+      "id": "dmc",
+      "title": "Pirates of the Caribbean: Dead Man's Chest",
+      "year": 2006,
+      "branch": "Dead Man's Chest: Jack's Debt Comes Due"
+     },
+     {
+      "id": "awe",
+      "title": "Pirates of the Caribbean: At World's End",
+      "year": 2007,
+      "branch": "At World's End: The Brethren Court",
+      "why": "Picks up straight from Dead Man's Chest's cliffhanger."
+     },
+     {
+      "id": "ost",
+      "title": "Pirates of the Caribbean: On Stranger Tides",
+      "year": 2011,
+      "branch": "On Stranger Tides: The Fountain of Youth",
+      "why": "Released four years after the trilogy, with a new director."
+     },
+     {
+      "id": "dmtnt",
+      "title": "Pirates of the Caribbean: Dead Men Tell No Tales",
+      "year": 2017,
+      "branch": "Dead Men Tell No Tales: The Trident of Poseidon",
+      "why": "Released as Salazar's Revenge in some countries."
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order is the same as release order. The earliest events, like Davy Jones and Calypso, Barbossa's mutiny and a young Jack facing Salazar, are only told in flashbacks and legends inside the films. No film shows a calendar year.",
+    "items": [
+     {
+      "id": "curse",
+      "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "year": 2003,
+      "branch": "The Curse of the Black Pearl",
+      "setLabel": "Eight years after Will is pulled from the sea",
+      "why": "Its legends reach back to Barbossa's mutiny, ten years before."
+     },
+     {
+      "id": "dmc",
+      "title": "Pirates of the Caribbean: Dead Man's Chest",
+      "year": 2006,
+      "branch": "Dead Man's Chest: Jack's Debt Comes Due",
+      "setLabel": "After The Curse of the Black Pearl",
+      "why": "Jack's thirteen years as captain are up."
+     },
+     {
+      "id": "awe",
+      "title": "Pirates of the Caribbean: At World's End",
+      "year": 2007,
+      "branch": "At World's End: The Brethren Court",
+      "setLabel": "After Dead Man's Chest",
+      "why": "Its credits scene jumps ten years ahead."
+     },
+     {
+      "id": "ost",
+      "title": "Pirates of the Caribbean: On Stranger Tides",
+      "year": 2011,
+      "branch": "On Stranger Tides: The Fountain of Youth",
+      "setLabel": "After At World's End",
+      "why": "The films don't say how long after."
+     },
+     {
+      "id": "dmtnt",
+      "title": "Pirates of the Caribbean: Dead Men Tell No Tales",
+      "year": 2017,
+      "branch": "Dead Men Tell No Tales: The Trident of Poseidon",
+      "setLabel": "Nine years after Henry visits the Dutchman",
+      "why": "Its flashback to a young Jack and Salazar is the earliest scene in the series."
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Pirates of the Caribbean movies in?",
+    "a": "Release order: The Curse of the Black Pearl (2003), Dead Man's Chest (2006), At World's End (2007), On Stranger Tides (2011) and Dead Men Tell No Tales (2017). The story happens in the same order."
+   },
+   {
+    "q": "What is the chronological order of the Pirates of the Caribbean movies?",
+    "a": "The same as release order. The earliest events in the series, like Barbossa's mutiny, Davy Jones and Calypso, and a young Jack trapping Salazar in the Devil's Triangle, are told in flashbacks inside the films rather than in a prequel."
+   },
+   {
+    "q": "Can I skip On Stranger Tides?",
+    "a": "Yes, if you want to. It is a standalone hunt for the Fountain of Youth without Will and Elizabeth. Dead Men Tell No Tales only needs two things from it: Barbossa has Blackbeard's ship and sword, and the Black Pearl is shrunk inside a bottle."
+   },
+   {
+    "q": "What year are the Pirates of the Caribbean movies set in?",
+    "a": "No film shows a calendar year. Fan guides place the series somewhere in the early to middle 18th century. The films only give gaps: the first film is eight years after Will is rescued at sea, Will serves ten years at a time on the Flying Dutchman, and Dead Men Tell No Tales opens nine years after its prologue."
+   },
+   {
+    "q": "Is there a scene after the credits?",
+    "a": "Yes, in all five. The best known are At World's End (Will comes home ten years later to Elizabeth and their son) and Dead Men Tell No Tales (a figure that looks like Davy Jones appears in the Turners' bedroom, which has never been explained on screen)."
+   },
+   {
+    "q": "Is Davy Jones back in Dead Men Tell No Tales?",
+    "a": "Only in the scene after the credits, and only maybe. A barnacled figure stands over the sleeping Will and Elizabeth and vanishes, leaving barnacles on the floor. Jones died in At World's End, and no film has followed this up."
+   },
+   {
+    "q": "Will there be a Pirates of the Caribbean 6?",
+    "a": "Nothing is announced as of December 2026. Producer Jerry Bruckheimer said in August 2026 that they are talking to Johnny Depp and working on a screenplay, and reports say Margot Robbie could lead it, but there is no director, cast, title or release date."
+   },
+   {
+    "q": "Are the movies based on the Disney ride?",
+    "a": "Yes. The series grew out of the Pirates of the Caribbean theme park ride, which first opened at Disneyland in 1967. The films' story is their own, and the ride later added Jack Sparrow."
+   }
+  ],
+  "trailers": {
+   "curse": {
+    "yt": "naQr0uTrH_s",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "dmc": {
+    "yt": "SNA-Ezahmok",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "awe": {
+    "yt": "HKSZtp_OGHY",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "ost": {
+    "yt": "Ax6md6HoZ2o",
+    "ch": "Walt Disney Studios, Ireland"
+   },
+   "dmtnt": {
+    "yt": "V1FNZRu4U0k",
+    "ch": "Disney Australia & New Zealand"
+   }
+  }
  }
 }

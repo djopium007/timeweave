@@ -482,7 +482,7 @@ const GENRES = [
     ids: ['johnwick', 'bourne', 'bond', 'fast', 'rambo', 'indianajones', 'mi', 'rocky'] },
   { id: 'fantasy', label: 'Fantasy', heading: 'Fantasy franchises',
     blurb: 'Wizards, vampires, visions and stories told twice from the other side.',
-    ids: ['twilight', 'wizarding', 'middleearth', 'shrek'] },
+    ids: ['twilight', 'wizarding', 'middleearth', 'shrek', 'pirates'] },
   { id: 'animated', label: 'Animated', heading: 'Animated franchises',
     blurb: 'Supervillain dads, yellow henchmen and prequels that go back to the dawn of time.',
     ids: ['minions'] },
