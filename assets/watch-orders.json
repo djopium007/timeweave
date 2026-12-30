@@ -12065,5 +12065,305 @@
     "ch": "Disney Australia & New Zealand"
    }
   }
+ },
+ "texaschainsaw": {
+  "id": "texaschainsaw",
+  "intro": "Nine films and five timelines, and only the 1974 original is shared by most of them. You do not need all nine: the original is a complete story, and every sequel line after it is a side road you can take on its own.",
+  "orders": {
+   "first": {
+    "note": "Start with the 1974 original, then pick a timeline. Hooper's own Part 2 is the classic sequel; the 2003 remake and its prequel are the most polished restart; the 2022 film and Texas Chainsaw 3D are each a direct sequel to the original that ignores everything else.",
+    "groups": [
+     {
+      "label": "Start here",
+      "items": [
+       {
+        "id": "tcm74",
+        "title": "The Texas Chain Saw Massacre",
+        "year": 1974,
+        "branch": "The 1973 Massacre",
+        "why": "Where everything starts: five friends, a farmhouse and Leatherface. <b>Every timeline except the remakes keeps this film.</b>"
+       }
+      ]
+     },
+     {
+      "label": "The original sequels",
+      "items": [
+       {
+        "id": "tcm2",
+        "title": "The Texas Chainsaw Massacre 2",
+        "year": 1986,
+        "branch": "The Sawyer Sequels",
+        "why": "Tobe Hooper's own sequel, thirteen years on: a darker, wilder horror comedy that names the family Sawyer."
+       },
+       {
+        "id": "tcm3",
+        "title": "Leatherface: The Texas Chainsaw Massacre III",
+        "year": 1990,
+        "branch": "The Sawyer Sequels",
+        "why": "A new set of Sawyer relatives and the chainsaw marked \"The Saw is Family\". Whether it follows Part 2 is disputed."
+       },
+       {
+        "id": "nextgen",
+        "title": "Texas Chainsaw Massacre: The Next Generation",
+        "year": 1995,
+        "branch": "The Next Generation",
+        "why": "Original co-writer Kim Henkel's strange 1990s return, with Renée Zellweger and Matthew McConaughey. For completists."
+       }
+      ]
+     },
+     {
+      "label": "The remake timeline",
+      "items": [
+       {
+        "id": "tcm03",
+        "title": "The Texas Chainsaw Massacre (2003)",
+        "year": 2003,
+        "branch": "The Hewitt Remakes",
+        "why": "A separate restart with a new family, the Hewitts, and Jessica Biel as the survivor. Watch it before its prequel."
+       },
+       {
+        "id": "beginning",
+        "title": "The Texas Chainsaw Massacre: The Beginning",
+        "year": 2006,
+        "branch": "The Hewitt Remakes",
+        "why": "The remake's prequel: Leatherface's birth in 1939 and the night in 1969 he first picks up the saw."
+       }
+      ]
+     },
+     {
+      "label": "Direct sequels to the original",
+      "items": [
+       {
+        "id": "tcm22",
+        "title": "Texas Chainsaw Massacre (2022)",
+        "year": 2022,
+        "branch": "Fifty Years Later",
+        "why": "Fifty years later, Leatherface returns and Sally Hardesty is waiting. Ignores every other sequel, so watch it straight after the original."
+       },
+       {
+        "id": "tc3d",
+        "title": "Texas Chainsaw 3D",
+        "year": 2013,
+        "branch": "Jed Sawyer's Timeline",
+        "why": "Picks up the day the original ends and ignores every other sequel: a baby from the Sawyer house grows up and comes home."
+       },
+       {
+        "id": "lf17",
+        "title": "Leatherface (2017)",
+        "year": 2017,
+        "branch": "Jed Sawyer's Timeline",
+        "why": "The prequel to Texas Chainsaw 3D: young Jed Sawyer's escape from a reformatory. Watch it after 3D so the twist lands."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "The order the films came out, 1974 to 2022. Expect the story to restart four times: The Next Generation in 1995, the remake in 2003, Texas Chainsaw 3D in 2013 and the 2022 film.",
+    "groups": [],
+    "items": [
+     {
+      "id": "tcm74",
+      "title": "The Texas Chain Saw Massacre",
+      "year": 1974,
+      "branch": "The 1973 Massacre"
+     },
+     {
+      "id": "tcm2",
+      "title": "The Texas Chainsaw Massacre 2",
+      "year": 1986,
+      "branch": "The Sawyer Sequels"
+     },
+     {
+      "id": "tcm3",
+      "title": "Leatherface: The Texas Chainsaw Massacre III",
+      "year": 1990,
+      "branch": "The Sawyer Sequels"
+     },
+     {
+      "id": "nextgen",
+      "title": "Texas Chainsaw Massacre: The Next Generation",
+      "year": 1995,
+      "branch": "The Next Generation"
+     },
+     {
+      "id": "tcm03",
+      "title": "The Texas Chainsaw Massacre (2003)",
+      "year": 2003,
+      "branch": "The Hewitt Remakes"
+     },
+     {
+      "id": "beginning",
+      "title": "The Texas Chainsaw Massacre: The Beginning",
+      "year": 2006,
+      "branch": "The Hewitt Remakes"
+     },
+     {
+      "id": "tc3d",
+      "title": "Texas Chainsaw 3D",
+      "year": 2013,
+      "branch": "Jed Sawyer's Timeline"
+     },
+     {
+      "id": "lf17",
+      "title": "Leatherface (2017)",
+      "year": 2017,
+      "branch": "Jed Sawyer's Timeline"
+     },
+     {
+      "id": "tcm22",
+      "title": "Texas Chainsaw Massacre (2022)",
+      "year": 2022,
+      "branch": "Fifty Years Later"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order, one timeline at a time, since the timelines cannot be merged. Labels give only the years and gaps the films state.",
+    "groups": [],
+    "items": [
+     {
+      "id": "lf17",
+      "title": "Leatherface (2017)",
+      "year": 2017,
+      "branch": "Jed Sawyer's Timeline",
+      "why": "The one prequel set before the original, made for the Texas Chainsaw 3D timeline.",
+      "setLabel": "Jed Sawyer's timeline: 1955, then ten years later"
+     },
+     {
+      "id": "tcm74",
+      "title": "The Texas Chain Saw Massacre",
+      "year": 1974,
+      "branch": "The 1973 Massacre",
+      "setLabel": "Summer 1973"
+     },
+     {
+      "id": "tcm2",
+      "title": "The Texas Chainsaw Massacre 2",
+      "year": 1986,
+      "branch": "The Sawyer Sequels",
+      "setLabel": "Sawyer sequels: 1986, thirteen years later"
+     },
+     {
+      "id": "tcm3",
+      "title": "Leatherface: The Texas Chainsaw Massacre III",
+      "year": 1990,
+      "branch": "The Sawyer Sequels",
+      "why": "Its opening says Sally died in 1977, years before this story.",
+      "setLabel": "Sawyer sequels: years after Part 2"
+     },
+     {
+      "id": "nextgen",
+      "title": "Texas Chainsaw Massacre: The Next Generation",
+      "year": 1995,
+      "branch": "The Next Generation",
+      "why": "Opens by referring back to the 1973 killings and two \"related incidents\" since.",
+      "setLabel": "Its own timeline: mid-1990s, prom night"
+     },
+     {
+      "id": "tc3d",
+      "title": "Texas Chainsaw 3D",
+      "year": 2013,
+      "branch": "Jed Sawyer's Timeline",
+      "setLabel": "Jed Sawyer's timeline: 1973, then decades later"
+     },
+     {
+      "id": "tcm22",
+      "title": "Texas Chainsaw Massacre (2022)",
+      "year": 2022,
+      "branch": "Fifty Years Later",
+      "setLabel": "About fifty years after 1973"
+     },
+     {
+      "id": "beginning",
+      "title": "The Texas Chainsaw Massacre: The Beginning",
+      "year": 2006,
+      "branch": "The Hewitt Remakes",
+      "why": "A separate continuity: the remake's prequel.",
+      "setLabel": "Remake timeline: 1939, then 1969"
+     },
+     {
+      "id": "tcm03",
+      "title": "The Texas Chainsaw Massacre (2003)",
+      "year": 2003,
+      "branch": "The Hewitt Remakes",
+      "setLabel": "Remake timeline: August 18, 1973"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Texas Chainsaw Massacre movies in?",
+    "a": "Start with The Texas Chain Saw Massacre (1974). After that, pick a timeline: The Texas Chainsaw Massacre 2 (1986) and Leatherface: The Texas Chainsaw Massacre III (1990) are the original sequels; The Texas Chainsaw Massacre (2003) and The Beginning (2006) are a separate remake; Texas Chainsaw Massacre (2022) and Texas Chainsaw 3D (2013) are each direct sequels to the original that ignore everything else, with Leatherface (2017) as 3D's prequel."
+   },
+   {
+    "q": "How many Texas Chainsaw Massacre movies are there?",
+    "a": "Nine, from The Texas Chain Saw Massacre (1974) to Texas Chainsaw Massacre (2022). Two of them, The Texas Chainsaw Massacre (2003) and The Beginning (2006), are a remake and its prequel."
+   },
+   {
+    "q": "How many timelines does Texas Chainsaw Massacre have?",
+    "a": "Five, depending on how you count. The original sequels (Part 2 and III), The Next Generation, Texas Chainsaw 3D with Leatherface (2017), and the 2022 film all go back to the 1974 film but ignore each other; the 2003 remake and The Beginning are a separate continuity. Guides disagree on whether III follows Part 2 and whether The Next Generation ignores both."
+   },
+   {
+    "q": "Do I need to watch all the sequels before Texas Chainsaw Massacre (2022)?",
+    "a": "No. The 2022 film is a direct sequel to the 1974 original only, set about fifty years later, so the original is all you need."
+   },
+   {
+    "q": "Is Leatherface (2017) a prequel to the original?",
+    "a": "Yes, it is set in 1955 and ten years later, before the 1974 film. It was made as a prequel for the Texas Chainsaw 3D timeline, so it fits best with 3D; the 2003 remake has its own prequel, The Beginning (2006)."
+   },
+   {
+    "q": "Is Texas Chainsaw Massacre a true story?",
+    "a": "No. The 1974 film presents itself as true, but the story is invented. It borrowed some details from the crimes of Ed Gein in Wisconsin."
+   },
+   {
+    "q": "What is Leatherface's real name?",
+    "a": "It changes by timeline: he is called Bubba in Part 2, Junior in III, Leather in The Next Generation, Thomas Hewitt in the 2003 remake and The Beginning, and Jedidiah (Jed) Sawyer in Texas Chainsaw 3D and Leatherface (2017). The 1974 film never names him."
+   },
+   {
+    "q": "Is The Next Generation the same film as The Return of the Texas Chainsaw Massacre?",
+    "a": "Yes. It was first released in 1995 as The Return of the Texas Chainsaw Massacre, and a re-cut version came out in 1997 as Texas Chainsaw Massacre: The Next Generation."
+   },
+   {
+    "q": "Will there be a new Texas Chainsaw Massacre movie?",
+    "a": "One is in development, but nothing is dated as of December 2026. A24 holds the rights, with Curry Barker hired in April 2026 to direct a new film (he said in December it was still only an outline) and JT Mollner set to direct a TV series. A separate animated reimagining of the 1974 film is aiming for 2027."
+   }
+  ],
+  "trailers": {
+   "tcm74": {
+    "yt": "-e3sv1NzrCA",
+    "ch": "Rotten Tomatoes Classic Trailers"
+   },
+   "tcm2": {
+    "yt": "VE49XnwIBck",
+    "ch": "Amazon MGM Studios"
+   },
+   "nextgen": {
+    "yt": "jmyDMs3ec5w",
+    "ch": "ScreamFactoryTV"
+   },
+   "tcm03": {
+    "yt": "janre4HxsX4",
+    "ch": "Movieclips"
+   },
+   "beginning": {
+    "yt": "lU-j7yER67Y",
+    "ch": "Arrow Video"
+   },
+   "tc3d": {
+    "yt": "gB0aHrd7rUo",
+    "ch": "Lionsgate Movies"
+   },
+   "lf17": {
+    "yt": "wt8wybR4sfk",
+    "ch": "Rotten Tomatoes Indie"
+   },
+   "tcm22": {
+    "yt": "zcI6SFiK_yk",
+    "ch": "Netflix"
+   }
+  }
  }
 }
