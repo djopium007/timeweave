@@ -12365,5 +12365,203 @@
     "ch": "Netflix"
    }
   }
+ },
+ "ghostbusters": {
+  "id": "ghostbusters",
+  "intro": "Five films, and four of them are one story: the two 1980s films, then Afterlife and Frozen Empire with Egon Spengler's family. The 2016 film is a reboot set in its own world, so you can watch it whenever you like, or skip it.",
+  "orders": {
+   "first": {
+    "note": "Watch the four main films in order, then the 2016 reboot as a standalone if you want it. Afterlife leans hard on the first film, so don't skip that one.",
+    "groups": [
+     {
+      "label": "The original team",
+      "items": [
+       {
+        "id": "gb84",
+        "title": "Ghostbusters",
+        "year": 1984,
+        "branch": "New York, 1984: The First Bust",
+        "why": "Where it all starts: three fired scientists, a firehouse, Slimer and the Stay Puft Marshmallow Man. <b>Everything in Afterlife and Frozen Empire builds on it.</b>"
+       },
+       {
+        "id": "gb2",
+        "title": "Ghostbusters II",
+        "year": 1989,
+        "branch": "Five Years Later: Vigo's New Year's Eve",
+        "why": "Five years later the team is out of business until a river of slime and Vigo the Carpathian bring them back. Lighter, and the last film with all four original stars."
+       }
+      ]
+     },
+     {
+      "label": "The Spengler family",
+      "items": [
+       {
+        "id": "afterlife",
+        "title": "Ghostbusters: Afterlife",
+        "year": 2021,
+        "branch": "Summerville: Egon's Last Stand",
+        "why": "Three decades on, Egon's daughter and grandchildren move to his Oklahoma farm and find what he was fighting. Best after the first film."
+       },
+       {
+        "id": "frozenempire",
+        "title": "Ghostbusters: Frozen Empire",
+        "year": 2024,
+        "branch": "Back to the Firehouse: Frozen Empire",
+        "why": "The Spenglers move into the old firehouse, and the original team joins them against an ice demon. Watch it straight after Afterlife."
+       }
+      ]
+     },
+     {
+      "label": "A separate reboot",
+      "items": [
+       {
+        "id": "gb16",
+        "title": "Ghostbusters (2016)",
+        "year": 2016,
+        "branch": "Ghostbusters (2016): A Separate Reboot",
+        "why": "A fresh start with four new Ghostbusters and no link to the other films. Watch it any time, or leave it out."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "The order the films came out, 1984 to 2024. The 2016 film is a reboot, and Afterlife picks up the original story again.",
+    "groups": [],
+    "items": [
+     {
+      "id": "gb84",
+      "title": "Ghostbusters",
+      "year": 1984,
+      "branch": "New York, 1984: The First Bust"
+     },
+     {
+      "id": "gb2",
+      "title": "Ghostbusters II",
+      "year": 1989,
+      "branch": "Five Years Later: Vigo's New Year's Eve"
+     },
+     {
+      "id": "gb16",
+      "title": "Ghostbusters (2016)",
+      "year": 2016,
+      "branch": "Ghostbusters (2016): A Separate Reboot",
+      "why": "A reboot in its own world: Afterlife ignores it."
+     },
+     {
+      "id": "afterlife",
+      "title": "Ghostbusters: Afterlife",
+      "year": 2021,
+      "branch": "Summerville: Egon's Last Stand"
+     },
+     {
+      "id": "frozenempire",
+      "title": "Ghostbusters: Frozen Empire",
+      "year": 2024,
+      "branch": "Back to the Firehouse: Frozen Empire"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order for the main line, then the reboot on its own. Labels use only the years and gaps the films give.",
+    "groups": [],
+    "items": [
+     {
+      "id": "gb84",
+      "title": "Ghostbusters",
+      "year": 1984,
+      "branch": "New York, 1984: The First Bust",
+      "setLabel": "1984"
+     },
+     {
+      "id": "gb2",
+      "title": "Ghostbusters II",
+      "year": 1989,
+      "branch": "Five Years Later: Vigo's New Year's Eve",
+      "setLabel": "Five years later, ending on New Year's Eve"
+     },
+     {
+      "id": "afterlife",
+      "title": "Ghostbusters: Afterlife",
+      "year": 2021,
+      "branch": "Summerville: Egon's Last Stand",
+      "setLabel": "About three decades after Ghostbusters II"
+     },
+     {
+      "id": "frozenempire",
+      "title": "Ghostbusters: Frozen Empire",
+      "year": 2024,
+      "branch": "Back to the Firehouse: Frozen Empire",
+      "why": "Its prologue is set in 1904, but the story picks up after Afterlife.",
+      "setLabel": "Three years after Afterlife"
+     },
+     {
+      "id": "gb16",
+      "title": "Ghostbusters (2016)",
+      "year": 2016,
+      "branch": "Ghostbusters (2016): A Separate Reboot",
+      "why": "Not part of the main story; it starts over in its own world.",
+      "setLabel": "Reboot: present-day New York"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Ghostbusters movies in?",
+    "a": "Ghostbusters (1984), Ghostbusters II (1989), Ghostbusters: Afterlife (2021) and Ghostbusters: Frozen Empire (2024). Ghostbusters (2016) is a separate reboot, so watch it whenever you like."
+   },
+   {
+    "q": "How many Ghostbusters movies are there?",
+    "a": "Five: Ghostbusters (1984), Ghostbusters II (1989), Ghostbusters (2016), Ghostbusters: Afterlife (2021) and Ghostbusters: Frozen Empire (2024). Four of them tell one story; the 2016 film is a reboot."
+   },
+   {
+    "q": "Is Ghostbusters (2016) connected to Afterlife?",
+    "a": "No. Ghostbusters (2016), also called Ghostbusters: Answer the Call, is a reboot with new characters in its own world. Afterlife is a sequel to Ghostbusters II and ignores it. Several original cast members appear in the 2016 film, but as different characters."
+   },
+   {
+    "q": "Do I need to watch Ghostbusters II before Afterlife?",
+    "a": "It helps but is not essential. Afterlife leans mostly on the first film: Gozer, Zuul, the Keymaster and Ivo Shandor all come from it. Ghostbusters II explains why the team was out of business and gives Dana her son Oscar."
+   },
+   {
+    "q": "How long after Ghostbusters II is Afterlife set?",
+    "a": "About three decades; the films never give an exact gap. Frozen Empire is set three years after Afterlife."
+   },
+   {
+    "q": "Is Ghostbusters: The Video Game canon?",
+    "a": "It is disputed. The 2009 game, set two years after Ghostbusters II, had Dan Aykroyd and Harold Ramis working on the script and most of the original cast voicing it, and Aykroyd called it essentially the third film, but Afterlife and Frozen Empire never mention its events. The same goes for the cartoons The Real Ghostbusters and Extreme Ghostbusters."
+   },
+   {
+    "q": "Do I need to watch Afterlife before Frozen Empire?",
+    "a": "Yes. Frozen Empire follows the same family three years later and assumes you know Callie, Trevor, Phoebe, Gary, Podcast and Lucky."
+   },
+   {
+    "q": "Will there be another Ghostbusters movie?",
+    "a": "Nothing is dated as of December 2026. An animated series, Ghostbusters: Night Shift, is due on Netflix in 2027, and an animated film is in development. October 2026 reports say Sony is developing a live-action film reportedly titled Ghostbusters: Nightmare on 34th Street, but Sony has not confirmed it."
+   }
+  ],
+  "trailers": {
+   "gb84": {
+    "yt": "wQAljlSmjC8",
+    "ch": "Ghostbusters"
+   },
+   "gb2": {
+    "yt": "weIqC-oUGmA",
+    "ch": "Ghostbusters"
+   },
+   "gb16": {
+    "yt": "w3ugHP-yZXw",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "afterlife": {
+    "yt": "ahZFCF--uRY",
+    "ch": "Sony Pictures Entertainment"
+   },
+   "frozenempire": {
+    "yt": "6hjlyknlTaw",
+    "ch": "Ghostbusters"
+   }
+  }
  }
 }
