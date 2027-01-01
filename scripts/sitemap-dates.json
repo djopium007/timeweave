@@ -1,6 +1,6 @@
 {
  "/": {
-  "fp": "9f298878829e4ec9",
+  "fp": "f39069eca300acdc",
   "lastmod": "2027-01-01"
  },
  "/queue": {
@@ -171,6 +171,10 @@
   "fp": "57d1186ed6ef2877",
   "lastmod": "2027-01-01"
  },
+ "/monsterverse-movies-in-order": {
+  "fp": "e345c591f797c404",
+  "lastmod": "2027-01-01"
+ },
  "/terminator-timeline": {
   "fp": "84401ce0b2fc51e8",
   "lastmod": "2026-11-08"
@@ -327,6 +331,10 @@
   "fp": "cf369721b56e8d55",
   "lastmod": "2027-01-01"
  },
+ "/monsterverse-timeline": {
+  "fp": "b7407db0e2d10fb1",
+  "lastmod": "2027-01-01"
+ },
  "/posters/die-hard": {
   "fp": "e176adaac4d6ae2f",
   "lastmod": "2026-11-08"
@@ -380,7 +388,7 @@
   "lastmod": "2026-11-08"
  },
  "/all-franchises": {
-  "fp": "3c0e4e6995ba6d78",
+  "fp": "cb04105df68ed011",
   "lastmod": "2027-01-01"
  },
  "/print-guide": {

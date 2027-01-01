@@ -12563,5 +12563,287 @@
     "ch": "Ghostbusters"
    }
   }
+ },
+ "monsterverse": {
+  "id": "monsterverse",
+  "intro": "Five films and two series, all one story. Godzilla (2014) came first, but Kong: Skull Island is set in 1973, and Monarch: Legacy of Monsters goes back to the 1950s. Release order is the easy way in; the chronological order is below.",
+  "orders": {
+   "first": {
+    "note": "Watch the four films in release order first, then Monarch: Legacy of Monsters season 1 before The New Empire and season 2 after it. Netflix's animated Skull Island is optional.",
+    "groups": [
+     {
+      "label": "The first four films",
+      "items": [
+       {
+        "id": "g2014",
+        "title": "Godzilla",
+        "year": 2014,
+        "branch": "G-Day: Godzilla (2014)",
+        "why": "Where the MonsterVerse starts: the MUTOs, G-Day and Monarch out in the open. <b>Everything after builds on it.</b>"
+       },
+       {
+        "id": "skull",
+        "title": "Kong: Skull Island",
+        "year": 2017,
+        "branch": "Skull Island: 1973 and the Early 1990s",
+        "why": "Set in 1973, with a 1944 opening. It introduces Kong and Bill Randa's Monarch, and works fine as the second film."
+       },
+       {
+        "id": "kotm",
+        "title": "Godzilla: King of the Monsters",
+        "year": 2019,
+        "branch": "The Titans Rise: King of the Monsters",
+        "why": "Five years after G-Day: Mothra, Rodan and King Ghidorah, and Godzilla's claim to be king."
+       },
+       {
+        "id": "gvk",
+        "title": "Godzilla vs. Kong",
+        "year": 2021,
+        "branch": "Hollow Earth: Godzilla vs. Kong",
+        "why": "The two films' worlds meet. Kong goes home to the Hollow Earth, and Mechagodzilla arrives."
+       }
+      ]
+     },
+     {
+      "label": "The series and The New Empire",
+      "items": [
+       {
+        "id": "monarch1",
+        "title": "Monarch: Legacy of Monsters (season 1)",
+        "year": 2023,
+        "kind": "tv",
+        "branch": "Monarch: Legacy of Monsters, 2015 to 2017",
+        "why": "Apple TV. Monarch's founding in the 1950s and the Randa family after G-Day. Best after the first four films."
+       },
+       {
+        "id": "gxk",
+        "title": "Godzilla x Kong: The New Empire",
+        "year": 2024,
+        "branch": "The New Empire: Kong's Own Kind",
+        "why": "Kong finds his kind under the Skar King, and Godzilla and Mothra join the fight. The sequel to Godzilla vs. Kong, set some years later."
+       },
+       {
+        "id": "monarch2",
+        "title": "Monarch: Legacy of Monsters (season 2)",
+        "year": 2026,
+        "kind": "tv",
+        "branch": "Monarch: Legacy of Monsters, 2015 to 2017",
+        "why": "Apple TV. Titan X, the Randas and Lee Shaw in 2017, picking up right where season 1 ended."
+       }
+      ]
+     },
+     {
+      "label": "Optional",
+      "items": [
+       {
+        "id": "skullseries",
+        "title": "Skull Island",
+        "year": 2023,
+        "kind": "tv",
+        "branch": "Skull Island: 1973 and the Early 1990s",
+        "why": "Netflix's animated series, one season, set on Kong's island in the early 1990s. Fun, but nothing later depends on it."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "The order they came out, 2014 to 2026. Kong: Skull Island goes back to 1973, and Monarch jumps between the 1950s and the 2010s.",
+    "groups": [],
+    "items": [
+     {
+      "id": "g2014",
+      "title": "Godzilla",
+      "year": 2014,
+      "branch": "G-Day: Godzilla (2014)"
+     },
+     {
+      "id": "skull",
+      "title": "Kong: Skull Island",
+      "year": 2017,
+      "branch": "Skull Island: 1973 and the Early 1990s",
+      "why": "The first prequel: set in 1973."
+     },
+     {
+      "id": "kotm",
+      "title": "Godzilla: King of the Monsters",
+      "year": 2019,
+      "branch": "The Titans Rise: King of the Monsters"
+     },
+     {
+      "id": "gvk",
+      "title": "Godzilla vs. Kong",
+      "year": 2021,
+      "branch": "Hollow Earth: Godzilla vs. Kong"
+     },
+     {
+      "id": "skullseries",
+      "title": "Skull Island",
+      "year": 2023,
+      "kind": "tv",
+      "branch": "Skull Island: 1973 and the Early 1990s"
+     },
+     {
+      "id": "monarch1",
+      "title": "Monarch: Legacy of Monsters (season 1)",
+      "year": 2023,
+      "kind": "tv",
+      "branch": "Monarch: Legacy of Monsters, 2015 to 2017"
+     },
+     {
+      "id": "gxk",
+      "title": "Godzilla x Kong: The New Empire",
+      "year": 2024,
+      "branch": "The New Empire: Kong's Own Kind"
+     },
+     {
+      "id": "monarch2",
+      "title": "Monarch: Legacy of Monsters (season 2)",
+      "year": 2026,
+      "kind": "tv",
+      "branch": "Monarch: Legacy of Monsters, 2015 to 2017"
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order by each entry's main story. Labels use the years and gaps the films and shows give; where the screen gives no exact year or gap, the guides' usual year is added.",
+    "groups": [],
+    "items": [
+     {
+      "id": "skull",
+      "title": "Kong: Skull Island",
+      "year": 2017,
+      "branch": "Skull Island: 1973 and the Early 1990s",
+      "why": "Opens in 1944, then the main story in 1973.",
+      "setLabel": "1973"
+     },
+     {
+      "id": "skullseries",
+      "title": "Skull Island",
+      "year": 2023,
+      "kind": "tv",
+      "branch": "Skull Island: 1973 and the Early 1990s",
+      "why": "The early 1990s date is the showrunner's, not the screen's.",
+      "setLabel": "Early 1990s, about 20 years later"
+     },
+     {
+      "id": "g2014",
+      "title": "Godzilla",
+      "year": 2014,
+      "branch": "G-Day: Godzilla (2014)",
+      "why": "Opens in 1999, then jumps 15 years.",
+      "setLabel": "15 years after 1999 (2014)"
+     },
+     {
+      "id": "monarch1",
+      "title": "Monarch: Legacy of Monsters (season 1)",
+      "year": 2023,
+      "kind": "tv",
+      "branch": "Monarch: Legacy of Monsters, 2015 to 2017",
+      "why": "Its flashbacks start in 1952, before every film here; placed by its present-day story.",
+      "setLabel": "A year after G-Day, to two years later"
+     },
+     {
+      "id": "monarch2",
+      "title": "Monarch: Legacy of Monsters (season 2)",
+      "year": 2026,
+      "kind": "tv",
+      "branch": "Monarch: Legacy of Monsters, 2015 to 2017",
+      "why": "Flashbacks to the 1950s and 1960s again.",
+      "setLabel": "2017, straight after season 1"
+     },
+     {
+      "id": "kotm",
+      "title": "Godzilla: King of the Monsters",
+      "year": 2019,
+      "branch": "The Titans Rise: King of the Monsters",
+      "setLabel": "Five years after G-Day (2019)"
+     },
+     {
+      "id": "gvk",
+      "title": "Godzilla vs. Kong",
+      "year": 2021,
+      "branch": "Hollow Earth: Godzilla vs. Kong",
+      "setLabel": "Years after King of the Monsters (guides say 2024)"
+     },
+     {
+      "id": "gxk",
+      "title": "Godzilla x Kong: The New Empire",
+      "year": 2024,
+      "branch": "The New Empire: Kong's Own Kind",
+      "setLabel": "Some years after Godzilla vs. Kong (guides say 2027)"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the MonsterVerse movies in?",
+    "a": "Release order works best: Godzilla (2014), Kong: Skull Island (2017), Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024). If you want the shows too, watch Monarch: Legacy of Monsters season 1 before The New Empire and season 2 after it."
+   },
+   {
+    "q": "How many MonsterVerse movies are there?",
+    "a": "Five so far: Godzilla (2014), Kong: Skull Island (2017), Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024). There are also two series, Netflix's animated Skull Island (2023) and Apple TV's Monarch: Legacy of Monsters (two seasons, 2023 and 2026). The sixth film, Godzilla x Kong: Supernova, is due on 26 March 2027."
+   },
+   {
+    "q": "What is the MonsterVerse in chronological order?",
+    "a": "Kong: Skull Island (1973), Skull Island (early 1990s), Godzilla (2014), Monarch: Legacy of Monsters seasons 1 and 2 (2015 to 2017, with flashbacks from 1952), Godzilla: King of the Monsters (2019), Godzilla vs. Kong and Godzilla x Kong: The New Empire."
+   },
+   {
+    "q": "Do I need to watch Monarch: Legacy of Monsters?",
+    "a": "No. The films make sense without it. It fills in Monarch's founding in the 1950s and the years after G-Day, and its second season ends by teasing Rodan, so it is worth it if you want the whole story."
+   },
+   {
+    "q": "Where does Kong: Skull Island fit in the timeline?",
+    "a": "It is the earliest film in story order. It opens in 1944 and its main story is in 1973, long before Godzilla (2014), though it came out three years later. Its end-credits scene leads into King of the Monsters."
+   },
+   {
+    "q": "Is Netflix's Skull Island part of the MonsterVerse?",
+    "a": "Yes. The 2023 animated series is set on Kong's island in the early 1990s, about two decades after Kong: Skull Island (the date comes from its showrunner). It ran for one season and is optional."
+   },
+   {
+    "q": "Is the MonsterVerse connected to Godzilla Minus One or the Toho films?",
+    "a": "No. Toho's Japanese Godzilla films, from the 1954 original to Godzilla Minus One, are separate universes. The MonsterVerse is Legendary and Warner Bros.' own continuity, which started with Godzilla (2014)."
+   },
+   {
+    "q": "What is the next MonsterVerse movie?",
+    "a": "Godzilla x Kong: Supernova, directed by Grant Sputore, is due on 26 March 2027. Its December 2026 teaser trailer shows crystal meteors falling around the world. A young Lee Shaw series set in 1984 is also in the works, while Monarch has no third season confirmed as of December 2026."
+   }
+  ],
+  "trailers": {
+   "g2014": {
+    "yt": "vIu85WQTPRc",
+    "ch": "Godzilla: King of the Monsters"
+   },
+   "skull": {
+    "yt": "44LdLqgOpjo",
+    "ch": "Warner Bros."
+   },
+   "kotm": {
+    "yt": "wVDtmouV9kM",
+    "ch": "Warner Bros."
+   },
+   "gvk": {
+    "yt": "odM92ap8_c0",
+    "ch": "Warner Bros."
+   },
+   "gxk": {
+    "yt": "lV1OOlGwExM",
+    "ch": "Warner Bros."
+   },
+   "monarch1": {
+    "yt": "iU4GVdwej78",
+    "ch": "Legendary"
+   },
+   "monarch2": {
+    "yt": "ZgWrFoaisdk",
+    "ch": "Apple TV"
+   },
+   "skullseries": {
+    "yt": "AzVEn9C0Ndw",
+    "ch": "Netflix"
+   }
+  }
  }
 }
