@@ -12845,5 +12845,201 @@
     "ch": "Netflix"
    }
   }
+ },
+ "madmax": {
+  "id": "madmax",
+  "intro": "Five films, and release order is also story order for the first three. The only film out of place is Furiosa, a 2024 prequel that ends the night Fury Road (2015) begins. George Miller treats the films as legends, so the timeline is loose, but the order below works either way.",
+  "orders": {
+   "first": {
+    "note": "Start with the three Mel Gibson films in order, then Fury Road, then Furiosa. Fury Road also works on its own if you want the best one first; Furiosa hits harder once you know where it ends.",
+    "groups": [
+     {
+      "label": "The Mel Gibson films",
+      "items": [
+       {
+        "id": "mm1",
+        "title": "Mad Max",
+        "year": 1979,
+        "branch": "The Last of the Law: Mad Max (1979)",
+        "why": "A cop on the last patrol of a collapsing Australia, and the loss that makes him Mad Max. <b>Start here.</b>"
+       },
+       {
+        "id": "mm2",
+        "title": "Mad Max 2: The Road Warrior",
+        "year": 1981,
+        "branch": "The Road Warrior: Mad Max 2",
+        "why": "Called The Road Warrior in the US. The cities have fallen, and Max helps a refinery break out past Lord Humungus. The one that made the wasteland."
+       },
+       {
+        "id": "thunderdome",
+        "title": "Mad Max Beyond Thunderdome",
+        "year": 1985,
+        "branch": "Bartertown: Beyond Thunderdome",
+        "why": "Years later, after a nuclear war: Bartertown, the Thunderdome and the lost children. The gentlest of the five."
+       }
+      ]
+     },
+     {
+      "label": "Fury Road and its prequel",
+      "items": [
+       {
+        "id": "furyroad",
+        "title": "Mad Max: Fury Road",
+        "year": 2015,
+        "branch": "The Fury Road",
+        "why": "Thirty years on, Tom Hardy takes over as Max, caught up in Furiosa's escape from Immortan Joe. <b>Works as a first Mad Max film too.</b>"
+       },
+       {
+        "id": "furiosa",
+        "title": "Furiosa: A Mad Max Saga",
+        "year": 2024,
+        "branch": "Furiosa's Saga",
+        "why": "The prequel: over a decade of Furiosa's life, from the Green Place to the night Fury Road begins. Best after Fury Road."
+       }
+      ]
+     }
+    ],
+    "items": []
+   },
+   "release": {
+    "note": "The order they came out, 1979 to 2024. Furiosa is the only one set earlier than the film before it.",
+    "groups": [],
+    "items": [
+     {
+      "id": "mm1",
+      "title": "Mad Max",
+      "year": 1979,
+      "branch": "The Last of the Law: Mad Max (1979)"
+     },
+     {
+      "id": "mm2",
+      "title": "Mad Max 2: The Road Warrior",
+      "year": 1981,
+      "branch": "The Road Warrior: Mad Max 2"
+     },
+     {
+      "id": "thunderdome",
+      "title": "Mad Max Beyond Thunderdome",
+      "year": 1985,
+      "branch": "Bartertown: Beyond Thunderdome"
+     },
+     {
+      "id": "furyroad",
+      "title": "Mad Max: Fury Road",
+      "year": 2015,
+      "branch": "The Fury Road"
+     },
+     {
+      "id": "furiosa",
+      "title": "Furiosa: A Mad Max Saga",
+      "year": 2024,
+      "branch": "Furiosa's Saga",
+      "why": "A prequel to Fury Road."
+     }
+    ]
+   },
+   "chrono": {
+    "note": "Story order as the films suggest it. Only the first film states a time on screen; the other labels use the gaps the films imply, and Miller says they were never written as one strict chronology.",
+    "groups": [],
+    "items": [
+     {
+      "id": "mm1",
+      "title": "Mad Max",
+      "year": 1979,
+      "branch": "The Last of the Law: Mad Max (1979)",
+      "why": "The opening caption is the only time the series puts on screen.",
+      "setLabel": "\"A few years from now\""
+     },
+     {
+      "id": "mm2",
+      "title": "Mad Max 2: The Road Warrior",
+      "year": 1981,
+      "branch": "The Road Warrior: Mad Max 2",
+      "why": "Fan guides say about three years after the first film; the film gives no gap.",
+      "setLabel": "After the cities fall"
+     },
+     {
+      "id": "thunderdome",
+      "title": "Mad Max Beyond Thunderdome",
+      "year": 1985,
+      "branch": "Bartertown: Beyond Thunderdome",
+      "why": "Guides say about 15 years after Mad Max 2; the film only shows a nuclear war has happened.",
+      "setLabel": "Years later, after a nuclear war"
+     },
+     {
+      "id": "furiosa",
+      "title": "Furiosa: A Mad Max Saga",
+      "year": 2024,
+      "branch": "Furiosa's Saga",
+      "why": "Covers over a decade of Furiosa's life. Its first trailer said \"45 years after the Collapse\"; how it lines up with the Gibson films is left open.",
+      "setLabel": "Furiosa's childhood to the eve of Fury Road"
+     },
+     {
+      "id": "furyroad",
+      "title": "Mad Max: Fury Road",
+      "year": 2015,
+      "branch": "The Fury Road",
+      "why": "Picks up as Furiosa's run begins. The whole film covers about three days.",
+      "setLabel": "Right after Furiosa ends"
+     }
+    ]
+   }
+  },
+  "faq": [
+   {
+    "q": "What order should I watch the Mad Max movies in?",
+    "a": "Release order works best: Mad Max (1979), Mad Max 2: The Road Warrior (1981), Mad Max Beyond Thunderdome (1985), Mad Max: Fury Road (2015) and Furiosa: A Mad Max Saga (2024). Furiosa is a prequel, but it is best watched after Fury Road."
+   },
+   {
+    "q": "How many Mad Max movies are there?",
+    "a": "Five: Mad Max (1979), Mad Max 2 (1981), Mad Max Beyond Thunderdome (1985), Mad Max: Fury Road (2015) and Furiosa: A Mad Max Saga (2024). George Miller directed all five, sharing Beyond Thunderdome with co-director George Ogilvie."
+   },
+   {
+    "q": "What are the Mad Max movies in chronological order?",
+    "a": "Mad Max, Mad Max 2, Beyond Thunderdome, Furiosa, then Fury Road, which picks up right where Furiosa ends. The first three run in release order, and Furiosa is the only prequel."
+   },
+   {
+    "q": "Is Mad Max 2 the same film as The Road Warrior?",
+    "a": "Yes. Mad Max 2 (1981) was released in the US as The Road Warrior, because the first film was not widely known there. Many releases now call it Mad Max 2: The Road Warrior."
+   },
+   {
+    "q": "Is Fury Road a sequel or a reboot?",
+    "a": "Neither, quite. George Miller has said he never wrote the stories with a chronological connection and called Fury Road \"an episode in the life of Max\". It does not need the earlier films, and some details, like the girl in Max's visions and his Interceptor, do not match them."
+   },
+   {
+    "q": "Is Tom Hardy's Max the same character as Mel Gibson's?",
+    "a": "The films treat him as the same Max Rockatansky, a former cop haunted by the people he lost, but they never line up his age or past. A fan theory says Hardy's Max is the grown-up Feral Kid from Mad Max 2; Miller has rejected it, pointing to the Kid's own narration, in which he becomes chief of the Great Northern Tribe."
+   },
+   {
+    "q": "Should I watch Furiosa before Fury Road?",
+    "a": "You can, since it is the earlier story, but Fury Road first is the usual advice. Furiosa's ending leads straight into Fury Road, and knowing where she ends up gives the prequel its weight."
+   },
+   {
+    "q": "Is there going to be another Mad Max movie?",
+    "a": "Nothing is announced as of December 2026. Miller has a script called Mad Max: The Wasteland, about Max in the year before Fury Road, and in June 2026 Puck reported he was pitching one last Mad Max film and possibly a TV series after Warner Bros. passed, with Amazon, Universal and Sony interested."
+   }
+  ],
+  "trailers": {
+   "mm1": {
+    "yt": "pnfAa9i9LYM",
+    "ch": "Amazon MGM Studios"
+   },
+   "mm2": {
+    "yt": "4ZOg5L-flNI",
+    "ch": "Warner Bros. Rewind"
+   },
+   "thunderdome": {
+    "yt": "YOol44WGats",
+    "ch": "Warner Bros. Rewind"
+   },
+   "furyroad": {
+    "yt": "hEJnMQG9ev8",
+    "ch": "Warner Bros."
+   },
+   "furiosa": {
+    "yt": "XJMuhwVlca4",
+    "ch": "Warner Bros."
+   }
+  }
  }
 }

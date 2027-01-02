@@ -1,7 +1,7 @@
 {
  "/": {
-  "fp": "f39069eca300acdc",
-  "lastmod": "2027-01-01"
+  "fp": "6fcb260c0489b351",
+  "lastmod": "2027-01-02"
  },
  "/queue": {
   "fp": "805140cf5a699781",
@@ -175,6 +175,10 @@
   "fp": "e345c591f797c404",
   "lastmod": "2027-01-01"
  },
+ "/mad-max-movies-in-order": {
+  "fp": "865e9714d939e0b0",
+  "lastmod": "2027-01-02"
+ },
  "/terminator-timeline": {
   "fp": "84401ce0b2fc51e8",
   "lastmod": "2026-11-08"
@@ -335,6 +339,10 @@
   "fp": "b7407db0e2d10fb1",
   "lastmod": "2027-01-01"
  },
+ "/mad-max-timeline": {
+  "fp": "770f407b6c31c4ac",
+  "lastmod": "2027-01-02"
+ },
  "/posters/die-hard": {
   "fp": "e176adaac4d6ae2f",
   "lastmod": "2026-11-08"
@@ -388,8 +396,8 @@
   "lastmod": "2026-11-08"
  },
  "/all-franchises": {
-  "fp": "cb04105df68ed011",
-  "lastmod": "2027-01-01"
+  "fp": "bbd85f34637ea438",
+  "lastmod": "2027-01-02"
  },
  "/print-guide": {
   "fp": "8ecddf270ab0bf95",
